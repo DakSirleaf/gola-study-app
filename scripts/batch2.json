@@ -1,0 +1,15 @@
+[
+  {
+    "id": "49",
+    "recall": "LEAST WT GAIN ANTIPSYCHOTICS... ABILIFY, GEODON, LATUDA",
+    "question": "Which atypical antipsychotic has the least weight gain risk?",
+    "options": [
+      "Zyprexa (Olanzapine).",
+      "Clozaril (Clozapine).",
+      "Aripiprazole (Abilify).",
+      "Risperdal (Risperidone)."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Aripiprazole, ziprasidone, lurasidone: weight-neutral atypicals; partial D2 agonism reduces metabolic effects. (APA)"
+  }
+]

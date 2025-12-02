@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "101",
+    "recall": "NEW PROVIDER MANY ERRORS",
+    "question": "New PMHNP identifies numerous documentation errors. First step:",
+    "options": [
+      "Mandatory teaching.",
+      "Assess and evaluate errors.",
+      "Report staff immediately.",
+      "Discipline staff."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Quality improvement: assess → plan → implement → evaluate (PDSA cycle). (TJC)"
+  },
+  {
+    "id": "102",
+    "recall": "RETROSPECTIVE AUDIT",
+    "question": "Retrospective audit involves:",
+    "options": [
+      "Reviewing current charts.",
+      "Reviewing discharged patient charts against criteria.",
+      "Staff interviews.",
+      "Patient surveys."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Retrospective audit: post-discharge chart review comparing documentation to standards."
+  },
+  {
+    "id": "103",
+    "recall": "INTERPROFESSIONAL COLLABORATION",
+    "question": "To ensure proper interprofessional coordination, PMHNP should:",
+    "options": [
+      "Ask manager to delegate.",
+      "Be actively involved and collaborate directly.",
+      "Avoid involvement.",
+      "Assign to senior nurse."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Interprofessional collaboration requires direct engagement, not delegation."
+  },
+  {
+    "id": "104",
+    "recall": "ANOREXIA PATIENT DIET PLAN",
+    "question": "For anorexia patient needing nutrition plan, PMHNP should:",
+    "options": [
+      "Delegate entirely to dietician.",
+      "Collaborate with interdisciplinary team.",
+      "Allow patient full control.",
+      "Ask family to create goals."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Eating disorders require team approach: PMHNP, dietitian, therapist, medical provider. (APA)"
+  },
+  {
+    "id": "105",
+    "recall": "BP 155/99 NO SYMPTOMS",
+    "question": "Patient has BP 155/99 with no symptoms. PMHNP should:",
+    "options": [
+      "Recheck in 2 weeks.",
+      "Do nothing.",
+      "Notify collaborating provider.",
+      "Send to ER."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Stage 2 hypertension requires medical collaboration for evaluation and management. (AHA)"
+  },
+  {
+    "id": "106",
+    "recall": "COLLABORATE WITH OB",
+    "question": "To expand perinatal mental health services, PMHNP should:",
+    "options": [
+      "Wait for referrals.",
+      "Collaborate with OB to integrate services.",
+      "Send brochures only.",
+      "Avoid collaboration."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Integrated care models improve perinatal mental health outcomes and access. (SAMHSA)"
+  },
+  {
+    "id": "107",
+    "recall": "OUD DISCHARGE FAX LABS",
+    "question": "Labs return after patient with OUD discharged to rehab. PMHNP action:",
+    "options": [
+      "Hand to patient.",
+      "Discard.",
+      "Fax to rehab facility with consent.",
+      "Wait for next visit."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Continuity of care requires sharing results with receiving facility per HIPAA-compliant process."
+  },
+  {
+    "id": "108",
+    "recall": "SAFETY FIRST",
+    "question": "When asked what to do FIRST in crisis, PMHNP priority:",
+    "options": [
+      "Educate.",
+      "Therapeutic techniques.",
+      "Assess safety.",
+      "Refer out."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Safety assessment always first: suicide/homicide risk, medical stability, abuse/neglect."
+  },
+  {
+    "id": "109",
+    "recall": "ANTIDEPRESSANT OVERDOSE WRIST CUT",
+    "question": "Patient overdosed and has wrist lacerations. First action:",
+    "options": [
+      "Psychiatric interview.",
+      "Explore suicide reasons.",
+      "Assess airway, breathing, circulation, and bleeding.",
+      "Call security."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Medical stabilization precedes psychiatric evaluation: ABC assessment, stop bleeding, toxicology."
+  },
+  {
+    "id": "110",
+    "recall": "15 YEAR OLD RAPED",
+    "question": "A 15-year-old reports rape. First action:",
+    "options": [
+      "Interview mother alone.",
+      "Interview both together.",
+      "Interview patient privately.",
+      "Ask mother for details."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Adolescent confidentiality and trauma-informed care: private interview, assess immediate safety, evidence preservation. (CDC)"
+  },
+  {
+    "id": "111",
+    "recall": "INTERVIEW IN PRIVATE BUT ACCESSIBLE",
+    "question": "Where should PMHNP interview potentially aggressive patient?",
+    "options": [
+      "Locked room.",
+      "Fully isolated area.",
+      "Private room near staff with clear exit.",
+      "Group setting."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Safety protocol: privacy with proximity to help, unobstructed exit, remove potential weapons."
+  },
+  {
+    "id": "112",
+    "recall": "PATIENT PLANS TO BURN GROUP HOME",
+    "question": "Patient plans to burn down group home. PMHNP should:",
+    "options": [
+      "Explore delusion.",
+      "Contract for safety.",
+      "Notify staff and law enforcement.",
+      "Wait for follow-up."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Duty to protect: imminent threat to identifiable victims requires breaking confidentiality (Tarasoff)."
+  },
+  {
+    "id": "113",
+    "recall": "3 YEAR OLD TOUCHES BREASTS MASTURBATES",
+    "question": "3-year-old masturbates and touches women's breasts. Assessment:",
+    "options": [
+      "Sexual abuse.",
+      "Trauma indicator.",
+      "Age-appropriate exploration.",
+      "Conduct disorder."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Ages 2-5: normal curiosity about bodies, self-soothing; concerning if excessive, public, or sexualized acts."
+  },
+  {
+    "id": "114",
+    "recall": "12 YEAR OLD ISOLATE FAILING SCHOOL",
+    "question": "12-year-old struggling socially and academically is in which Erikson stage?",
+    "options": [
+      "Autonomy vs Shame.",
+      "Industry vs Inferiority.",
+      "Identity vs Role Confusion.",
+      "Initiative vs Guilt."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Industry vs Inferiority (6-12 years): developing competence; failure leads to inadequacy feelings."
+  },
+  {
+    "id": "115",
+    "recall": "CN FOR MASTICATION",
+    "question": "Which cranial nerve controls mastication (chewing)?",
+    "options": [
+      "CN III (Oculomotor).",
+      "CN V (Trigeminal).",
+      "CN VII (Facial).",
+      "CN IX (Glossopharyngeal)."
+    ],
+    "correctAnswer": 1,
+    "rationale": "CN V: motor to muscles of mastication; sensory to face."
+  },
+  {
+    "id": "116",
+    "recall": "CN FOR PUFFING CHEEKS",
+    "question": "Which cranial nerve enables puffing out cheeks?",
+    "options": [
+      "CN V.",
+      "CN VII (Facial).",
+      "CN IX.",
+      "CN XII (Hypoglossal)."
+    ],
+    "correctAnswer": 1,
+    "rationale": "CN VII: controls facial expression muscles including buccinator (cheek puffing)."
+  },
+  {
+    "id": "117",
+    "recall": "SCALES",
+    "question": "Patient: HAM-D=28, PHQ-9=22, COWS=13, GAD-7=3. Interpretation?",
+    "options": [
+      "Mild depression, mild withdrawal, severe anxiety.",
+      "Severe depression, moderate opioid withdrawal, minimal anxiety.",
+      "Minimal depression, severe withdrawal, severe anxiety.",
+      "Moderate depression, moderate anxiety."
+    ],
+    "correctAnswer": 1,
+    "rationale": "HAM-D ≥24=severe; PHQ-9 ≥20=severe; COWS 13=moderate withdrawal; GAD-7 <5=minimal anxiety. Know cutoffs: PHQ-9 (5,10,15,20), GAD-7 (5,10,15), COWS (5-12=mild, 13-24=moderate, 25-36=severe), HAM-D (8-13=mild, 14-18=moderate, 19-22=severe, ≥23=very severe)."
+  },
+  {
+    "id": "118",
+    "recall": "11 YEAR OLD SMOKING",
+    "question": "11-year-old started smoking. Most appropriate intervention?",
+    "options": [
+      "Ignore; minimal long-term effects.",
+      "Provide developmentally appropriate education on health risks.",
+      "Refer to inpatient substance treatment.",
+      "Tell parents to punish."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Age-appropriate health education more effective than punishment for early substance experimentation."
+  },
+  {
+    "id": "119",
+    "recall": "REGLAN DECREASES ABSORPTION",
+    "question": "Patient on metoclopramide reports antipsychotic \"not working.\" Cause?",
+    "options": [
+      "Reglan increases dopamine.",
+      "Reglan accelerates gastric emptying, decreasing absorption time.",
+      "Reglan blocks liver metabolism.",
+      "Reglan causes serotonin blockade."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Metoclopramide increases GI motility, reducing oral medication absorption time and bioavailability. (FDA)"
+  },
+  {
+    "id": "120",
+    "recall": "REGLAN EPS",
+    "question": "Metoclopramide (Reglan) may cause which acute side effect?",
+    "options": [
+      "Hyperprolactinemia only.",
+      "Extrapyramidal symptoms.",
+      "Weight loss.",
+      "Hypersomnia."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Metoclopramide: dopamine antagonist causing acute EPS (dystonia, akathisia) and chronic TD. (FDA)"
+  },
+  {
+    "id": "121",
+    "recall": "JUSTICE",
+    "question": "Which ethical principle involves fairness and equitable resource distribution?",
+    "options": [
+      "Autonomy.",
+      "Beneficence.",
+      "Justice.",
+      "Fidelity."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Justice: fairness, equal treatment, equitable access regardless of ability to pay. (Belmont Report)"
+  },
+  {
+    "id": "122",
+    "recall": "AMYGDALA",
+    "question": "Brain structure most associated with emotional triggers and smoking relapse cues:",
+    "options": [
+      "Hippocampus.",
+      "Amygdala.",
+      "Cerebellum.",
+      "Pons."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Amygdala: processes emotional memory, fear conditioning, addiction cue reactivity."
+  },
+  {
+    "id": "123",
+    "recall": "TOURETTE NEUROTRANSMITTER",
+    "question": "Tourette syndrome most strongly linked to dysregulation in which neurotransmitter?",
+    "options": [
+      "GABA.",
+      "Dopamine.",
+      "Glutamate.",
+      "Serotonin."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Excess dopaminergic activity in basal ganglia contributes to tics; D2 antagonists reduce symptoms."
+  },
+  {
+    "id": "124",
+    "recall": "ANXIETY LIMBIC SYSTEM",
+    "question": "Which brain structure plays major role in anxiety via memory and contextual fear?",
+    "options": [
+      "Thalamus.",
+      "Hippocampus.",
+      "Medulla.",
+      "Basal ganglia."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Hippocampus: stores fear-related memories and context; amygdala processes immediate fear response."
+  },
+  {
+    "id": "125",
+    "recall": "LEWY BODY DEMENTIA",
+    "question": "Characteristic symptom of Lewy body dementia?",
+    "options": [
+      "Hypersexuality.",
+      "Visual hallucinations.",
+      "Word-finding difficulty only.",
+      "Enhanced executive function."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Lewy body dementia: visual hallucinations, fluctuating cognition, parkinsonism; extreme antipsychotic sensitivity. (DSM-5-TR)"
+  },
+  {
+    "id": "126",
+    "recall": "HOMICIDAL IDEATION RISK",
+    "question": "Condition with highest risk for homicidal behavior?",
+    "options": [
+      "Borderline personality disorder.",
+      "Major depression.",
+      "Substance use disorder.",
+      "Generalized anxiety."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Substance intoxication: #1 risk factor for violence; schizophrenia #2 (especially with command hallucinations)."
+  },
+  {
+    "id": "127",
+    "recall": "ANOREXIC BMI 14 ADMIT",
+    "question": "Patient with anorexia and BMI 14. Priority action?",
+    "options": [
+      "Start outpatient therapy.",
+      "Nutrition class.",
+      "Admit for medical stabilization.",
+      "Weekly therapy."
+    ],
+    "correctAnswer": 2,
+    "rationale": "BMI <15, cardiac instability, or severe electrolyte abnormalities require inpatient admission. (APA)"
+  },
+  {
+    "id": "128",
+    "recall": "ASSAULT PATIENT SAFETY",
+    "question": "Patient reports recent assault. PMHNP should FIRST:",
+    "options": [
+      "Explore sexual history.",
+      "Ensure immediate safety and provide reassurance.",
+      "Begin trauma-focused CBT.",
+      "Ask for full assault description."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Trauma-informed care: safety first, then evidence preservation, medical care, crisis intervention. (SAMHSA)"
+  },
+  {
+    "id": "129",
+    "recall": "DEPAKOTE ABDOMINAL PAIN",
+    "question": "Patient on Depakote reports abdominal pain. Most important lab?",
+    "options": [
+      "HCG.",
+      "Liver function tests.",
+      "CBC.",
+      "Creatine kinase."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Valproic acid: hepatotoxicity risk; abdominal pain requires urgent LFT assessment. (FDA)"
+  },
+  {
+    "id": "130",
+    "recall": "LITHIUM TOXICITY",
+    "question": "Patient lithium level returns 2.1 mEq/L. First action?",
+    "options": [
+      "Reduce dose slightly.",
+      "Increase fluid restriction.",
+      "Stop lithium immediately.",
+      "Order psychotherapy."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Lithium >1.5 mEq/L = toxicity; discontinue, hydrate, monitor renal function, consider hemodialysis. (FDA)"
+  },
+  {
+    "id": "131",
+    "recall": "AGRANULOCYTOSIS",
+    "question": "Patient has sore mouth, fever, malaise. Most likely medication?",
+    "options": [
+      "Aripiprazole.",
+      "Olanzapine.",
+      "Clozapine.",
+      "Ziprasidone."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Clozapine: agranulocytosis risk (1-2%); presents with oral ulcers, fever, infection; requires ANC monitoring. (FDA)"
+  },
+  {
+    "id": "132",
+    "recall": "THOUGHT CONTENT",
+    "question": "Which MSE category includes suicidal ideation, homicidal ideation, paranoia, and delusions?",
+    "options": [
+      "Appearance.",
+      "Cognition.",
+      "Thought content.",
+      "Thought process."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Thought content: \"what\" patient thinks (SI/HI, delusions, obsessions); process: \"how\" they think."
+  },
+  {
+    "id": "133",
+    "recall": "THOUGHT PROCESS",
+    "question": "Which MSE domain includes tangentiality, circumstantiality, flight of ideas, and perseveration?",
+    "options": [
+      "Thought content.",
+      "Thought process.",
+      "Judgment.",
+      "Insight."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Thought process: form/organization of thinking (tangential, circumstantial, loose, blocked)."
+  },
+  {
+    "id": "134",
+    "recall": "CHILD MASTURBATING",
+    "question": "Child masturbates frequently with no distress or trauma indicators. Assessment?",
+    "options": [
+      "Sexual abuse.",
+      "Normal phallic stage development.",
+      "Conduct disorder.",
+      "Oppositional behavior."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Ages 3-6: Freud phallic stage; normal genital curiosity. Concerning if excessive, coercive, painful, or trauma signs present."
+  },
+  {
+    "id": "135",
+    "recall": "FORMAL OPERATIONAL STAGE",
+    "question": "Child in Piaget formal operational stage can BEST complete which task?",
+    "options": [
+      "Sorting shapes by color.",
+      "Pretend play with dolls.",
+      "Understanding conservation of volume.",
+      "Designing science experiment with hypothesis testing."
+    ],
+    "correctAnswer": 3,
+    "rationale": "Formal operational (age 12+): abstract reasoning, hypothetical thinking, scientific problem-solving."
+  },
+  {
+    "id": "136",
+    "recall": "FRONTAL LOBE PERSONALITY",
+    "question": "Damage to frontal lobe most likely causes disturbances in:",
+    "options": [
+      "Visual processing.",
+      "Personality and behavior regulation.",
+      "Heart rate and breathing.",
+      "Sensory discrimination."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Frontal lobe: personality, impulse control, social behavior, planning. Damage causes disinhibition, apathy, personality changes."
+  },
+  {
+    "id": "137",
+    "recall": "CEREBELLUM",
+    "question": "Damage to cerebellum most likely causes:",
+    "options": [
+      "Impaired judgment and impulsivity.",
+      "Ataxia and impaired coordination.",
+      "Visual field deficits.",
+      "Aphasia."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Cerebellum: balance, motor coordination, gait. Damage causes ataxia, tremor, wide-based gait."
+  },
+  {
+    "id": "138",
+    "recall": "IV ATIVAN VS IM",
+    "question": "Highly anxious, tachycardic patient with elevated BP in ER. Most appropriate intervention?",
+    "options": [
+      "IM Ativan.",
+      "IV Ativan.",
+      "Oral Ativan.",
+      "Wait and reassess."
+    ],
+    "correctAnswer": 1,
+    "rationale": "IV lorazepam: fastest onset, allows titration for rapid stabilization in autonomic hyperarousal. (FDA)"
+  },
+  {
+    "id": "139",
+    "recall": "FIBROMYALGIA MEDICATION",
+    "question": "Most appropriate medication class for fibromyalgia?",
+    "options": [
+      "Benzodiazepines.",
+      "Opioids.",
+      "Tricyclic antidepressants.",
+      "Antipsychotics."
+    ],
+    "correctAnswer": 2,
+    "rationale": "TCAs (amitriptyline), SNRIs (duloxetine), gabapentinoids evidence-based for fibromyalgia. Avoid benzos/opioids."
+  },
+  {
+    "id": "140",
+    "recall": "BRIEF SUPPORTIVE THERAPY",
+    "question": "Patient in acute crisis after job loss with severe anxiety. Best immediate approach?",
+    "options": [
+      "Long-term psychodynamic therapy.",
+      "Brief supportive therapy.",
+      "Exposure therapy.",
+      "Interpersonal psychotherapy."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Crisis intervention: stabilization, reassurance, immediate coping support, not long-term exploration."
+  },
+  {
+    "id": "141",
+    "recall": "ANTIPSYCHOTIC MONITORING",
+    "question": "Essential monitoring for patient on atypical antipsychotics?",
+    "options": [
+      "TSH and B12.",
+      "Lipid panel, fasting glucose/A1C, and weight.",
+      "CK and prolactin only.",
+      "CBC only."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Metabolic monitoring: baseline, 3 months, then annually: weight, BMI, waist, glucose, lipids. (APA)"
+  },
+  {
+    "id": "142",
+    "recall": "TRENDELENBURG SIGN",
+    "question": "Patient demonstrates positive Trendelenburg sign during gait. PMHNP should:",
+    "options": [
+      "Prescribe benzodiazepine.",
+      "Reassure patient it is benign.",
+      "Refer to orthopedics or physical therapy.",
+      "Order head CT."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Trendelenburg gait: gluteus medius weakness/hip abductor dysfunction; requires orthopedic/rehab evaluation."
+  },
+  {
+    "id": "143",
+    "recall": "CHILD DISCLOSURE",
+    "question": "Child discloses cousin \"plays with her in this way.\" PMHNP first action?",
+    "options": [
+      "Ignore unless physical injury.",
+      "Explore with cousin present.",
+      "Involve parent and assess for possible abuse.",
+      "Tell child to avoid cousin."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Unclear sexualized interaction: parental involvement, safety assessment, possible mandated reporting."
+  },
+  {
+    "id": "144",
+    "recall": "SODOMIZED CHILD",
+    "question": "Child reports being sodomized by brother. Priority action?",
+    "options": [
+      "Encourage family mediation.",
+      "Schedule family meeting with both.",
+      "Ensure child not left alone with brother and initiate mandated reporting.",
+      "Ask brother to apologize."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Child sexual abuse: immediate safety, separation from perpetrator, mandated reporting. (CDC)"
+  },
+  {
+    "id": "145",
+    "recall": "SET LIMITS",
+    "question": "Patient becomes verbally aggressive, disrespectful, lashing out. Most appropriate intervention?",
+    "options": [
+      "Ignore behavior.",
+      "Confront angrily.",
+      "Set clear behavioral limits.",
+      "Discharge immediately."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Limit-setting maintains safety, structure, therapeutic boundaries during escalation."
+  },
+  {
+    "id": "146",
+    "recall": "THERAPEUTIC COMMUNICATION",
+    "question": "Therapeutic technique: \"Did I say something to upset you?\"",
+    "options": [
+      "Giving approval.",
+      "Confrontation.",
+      "Seeking clarification.",
+      "Minimizing."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Clarification explores feelings/reactions without judgment; validates patient experience."
+  },
+  {
+    "id": "147",
+    "recall": "ACT VS RECOVERY MODEL",
+    "question": "Statement correctly differentiating ACT from Recovery Model?",
+    "options": [
+      "ACT focuses on hope; Recovery focuses on case management.",
+      "Recovery stresses integrated services; ACT emphasizes self-actualization.",
+      "ACT is integrated multidisciplinary service; Recovery emphasizes hope, purpose, empowerment.",
+      "Both use identical principles."
+    ],
+    "correctAnswer": 2,
+    "rationale": "ACT: intensive, integrated, community-based services. Recovery: hope, empowerment, self-direction, meaning. (SAMHSA)"
+  },
+  {
+    "id": "148",
+    "recall": "SCHIZOPHRENIFORM TRANSITION",
+    "question": "Schizophreniform patient showing persistent symptoms suggesting schizophrenia transition. Next step?",
+    "options": [
+      "Wait another month.",
+      "Refer to mental health social worker for case management.",
+      "Enroll in group exercise only.",
+      "Discontinue all treatment."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Early coordinated specialty care: case management, psychoeducation, social support improve outcomes."
+  },
+  {
+    "id": "149",
+    "recall": "ASD VS ADJUSTMENT DISORDER",
+    "question": "Statement distinguishing acute stress disorder from adjustment disorder?",
+    "options": [
+      "ASD symptoms last ≥6 months.",
+      "Adjustment disorder requires trauma.",
+      "ASD occurs after trauma, lasts 3 days-1 month; adjustment follows stressor, lasts ≤6 months.",
+      "Adjustment includes dissociation; ASD never does."
+    ],
+    "correctAnswer": 2,
+    "rationale": "ASD: trauma-based, 3 days to 1 month. Adjustment: non-traumatic stressor, within 3 months, ≤6 months duration. (DSM-5-TR)"
+  },
+  {
+    "id": "150",
+    "recall": "PARKINSON LIKE SYMPTOMS",
+    "question": "Patient on antipsychotics develops Parkinson-like symptoms. Mechanism?",
+    "options": [
+      "Excess serotonin.",
+      "Dopamine depletion due to D2 blockade.",
+      "Excess acetylcholine.",
+      "Glutamate deficiency."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Antipsychotics block D2 receptors causing relative dopamine depletion; treat with anticholinergics (benztropine). (FDA)"
+  },
+  {
+    "id": "151",
+    "recall": "PCP FALSE POSITIVE",
+    "question": "UDS positive for PCP but patient denies use. Which medication causes false positive?",
+    "options": [
+      "Zoloft.",
+      "Effexor (venlafaxine).",
+      "Lithium.",
+      "Lexapro."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Venlafaxine/metabolite ODV triggers false PCP immunoassays. Also: bupropion→amphetamines, trazodone→amphetamines."
+  },
+  {
+    "id": "152",
+    "recall": "UNILATERAL WEAKNESS",
+    "question": "Unilateral weakness with negative stroke workup. Brain region most associated?",
+    "options": [
+      "Cerebellum.",
+      "Motor cortex (frontal lobe).",
+      "Occipital lobe.",
+      "Hippocampus."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Unilateral weakness: contralateral motor cortex involvement (primary motor strip, frontal lobe)."
+  },
+  {
+    "id": "153",
+    "recall": "2 YEAR OLD LEAD",
+    "question": "2-year-old recently moved, presents with irritability. Most appropriate first step?",
+    "options": [
+      "Begin psychotherapy.",
+      "Assess serum lead levels.",
+      "Start stimulant medication.",
+      "Refer for autism testing."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Behavior changes + recent move: possible older housing lead exposure causing irritability, developmental delay. (CDC)"
+  },
+  {
+    "id": "154",
+    "recall": "AUTISM 22 MONTH OLD",
+    "question": "22-month-old: no speech, avoids eye contact, no smile, lines up toys. Most likely diagnosis?",
+    "options": [
+      "Childhood language disorder.",
+      "Autism spectrum disorder.",
+      "Intellectual disability.",
+      "Reactive attachment disorder."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Early ASD signs: no social smile, poor eye contact, no joint attention, repetitive lining-up behavior. (DSM-5-TR)"
+  },
+  {
+    "id": "155",
+    "recall": "LITHIUM INDOCIN LAMICTAL",
+    "question": "Patient on lithium and lamotrigine starts indomethacin. PMHNP concern?",
+    "options": [
+      "Lamictal toxicity.",
+      "Lithium toxicity.",
+      "Rash on chest.",
+      "Nausea only."
+    ],
+    "correctAnswer": 1,
+    "rationale": "NSAIDs reduce renal lithium clearance causing dangerous toxicity; avoid combination. (FDA)"
+  },
+  {
+    "id": "156",
+    "recall": "ZIMBABWE THINKING TOO MUCH",
+    "question": "Zimbabwean patient reports \"thinking too much.\" Most appropriate interpretation?",
+    "options": [
+      "Delusions of thought broadcasting.",
+      "Cognitive decline.",
+      "Anxiety or stress-related condition.",
+      "Manic flight of ideas."
+    ],
+    "correctAnswer": 2,
+    "rationale": "African cultural idiom: \"thinking too much\" describes anxiety, worry, somatic stress; not psychosis."
+  },
+  {
+    "id": "157",
+    "recall": "ORBITOFRONTAL IMPULSIVITY",
+    "question": "Impaired impulse control most associated with dysfunction in:",
+    "options": [
+      "Occipital lobe.",
+      "Orbitofrontal cortex.",
+      "Hippocampus.",
+      "Medulla."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Orbitofrontal cortex: inhibition, decision-making, social behavior. Damage causes impulsivity."
+  },
+  {
+    "id": "158",
+    "recall": "CLOCK DRAWING EXECUTIVE",
+    "question": "Clock-drawing test impairment most associated with:",
+    "options": [
+      "Temporal lobe.",
+      "Dorsolateral prefrontal cortex.",
+      "Brainstem.",
+      "Occipital cortex."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Clock-drawing tests executive function (planning, organization): dorsolateral prefrontal cortex."
+  },
+  {
+    "id": "159",
+    "recall": "ATIVAN THEN GEODON",
+    "question": "Severely agitated patient received Ativan 2mg with no improvement. Next step?",
+    "options": [
+      "Repeat Ativan 2mg orally.",
+      "Provide supportive therapy.",
+      "Administer IM ziprasidone (Geodon).",
+      "Discharge patient."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Benzodiazepine failure: IM atypical antipsychotic (Geodon, Zyprexa) appropriate. Avoid IM Zyprexa+benzo combo. (FDA)"
+  },
+  {
+    "id": "160",
+    "recall": "MAOI WASHOUT",
+    "question": "How long to wait after stopping MAOI before initiating SSRI?",
+    "options": [
+      "3 days.",
+      "1 week.",
+      "2 weeks.",
+      "6 weeks."
+    ],
+    "correctAnswer": 2,
+    "rationale": "MAOI washout: 14 days prevents serotonin syndrome. Fluoxetine requires 5-6 weeks due to long half-life. (FDA)"
+  },
+  {
+    "id": "161",
+    "recall": "GENDER DYSPHORIA ADOLESCENT",
+    "question": "15-year-old expresses gender dysphoria, asks not to tell parents. Best response?",
+    "options": [
+      "Inform parents immediately.",
+      "Respect confidentiality and explore feelings.",
+      "Tell her she cannot choose until adulthood.",
+      "Ask parents to be present."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Adolescent confidentiality protected unless safety risk; gender identity discussion confidential. Gender-affirming care."
+  },
+  {
+    "id": "162",
+    "recall": "ENCOPRESIS",
+    "question": "Child presents with encopresis. First step?",
+    "options": [
+      "Punish child for accidents.",
+      "Start stimulant laxatives immediately.",
+      "Assess parent understanding of condition.",
+      "Refer for behavioral therapy only."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Parents often misunderstand encopresis; education and knowledge assessment required before intervention."
+  },
+  {
+    "id": "163",
+    "recall": "PTSD CORE SYMPTOMS",
+    "question": "Core symptom cluster of PTSD?",
+    "options": [
+      "Euphoria.",
+      "Intrusive memories and nightmares.",
+      "Grandiosity.",
+      "Elevated libido."
+    ],
+    "correctAnswer": 1,
+    "rationale": "PTSD clusters: intrusion (flashbacks, nightmares), avoidance, negative mood/cognition, hyperarousal. (DSM-5-TR)"
+  },
+  {
+    "id": "164",
+    "recall": "BIPOLAR MANIA",
+    "question": "Patient: decreased sleep, pressured speech, elevated mood, impulsive spending. Diagnosis?",
+    "options": [
+      "Generalized anxiety disorder.",
+      "Bipolar I disorder, manic episode.",
+      "Schizoid personality disorder.",
+      "Major depressive disorder."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Mania hallmarks: elevated mood, decreased need for sleep, pressured speech, impulsive/risky behavior. (DSM-5-TR)"
+  },
+  {
+    "id": "165",
+    "recall": "AUTONOMY",
+    "question": "Patient states \"No one ever asks me what I want.\" Which ethical principle?",
+    "options": [
+      "Justice.",
+      "Autonomy.",
+      "Nonmaleficence.",
+      "Fidelity."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Autonomy: patient participation in decision-making, respect for preferences, informed consent."
+  },
+  {
+    "id": "166",
+    "recall": "AUTISM CRITERIA",
+    "question": "DSM-5 criteria for Autism Spectrum Disorder?",
+    "options": [
+      "Delusions, hallucinations, disorganized speech.",
+      "Social communication deficits AND restricted/repetitive behaviors.",
+      "Memory loss and executive dysfunction.",
+      "Motor tics and vocal tics."
+    ],
+    "correctAnswer": 1,
+    "rationale": "ASD requires TWO domains: (1) social communication deficits AND (2) restricted/repetitive behaviors. (DSM-5-TR)"
+  },
+  {
+    "id": "167",
+    "recall": "BULIMIA VS ANOREXIA",
+    "question": "Statement differentiating bulimia from anorexia?",
+    "options": [
+      "Bulimia includes binge eating without compensatory behaviors.",
+      "Anorexia patients maintain normal weight.",
+      "Bulimia: normal/overweight BMI; anorexia: significantly low weight.",
+      "Anorexia involves binge eating exclusively."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Key: anorexia=underweight; bulimia=normal/overweight; binge eating disorder=bingeing without compensation. (DSM-5-TR)"
+  },
+  {
+    "id": "168",
+    "recall": "BRAIN CHANGES THROUGH ADOLESCENCE",
+    "question": "Which neurodevelopmental process is MOST characteristic of adolescence?",
+    "options": [
+      "Rapid hippocampal growth.",
+      "Increased cerebellar myelination only.",
+      "Synaptic pruning of unused neural connections.",
+      "Complete frontal lobe maturation."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Adolescence: synaptic pruning increases neural efficiency; frontal lobe matures by ~age 25."
+  },
+  {
+    "id": "169",
+    "recall": "77-YEAR-OLD REFLECTING ON LIFE ACHIEVEMENTS AND REGRETS",
+    "question": "A 77-year-old reflecting on life achievements and regrets is in which Erikson stage?",
+    "options": [
+      "Industry vs Inferiority.",
+      "Autonomy vs Shame.",
+      "Integrity vs Despair.",
+      "Initiative vs Guilt."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Integrity vs Despair (65+ years): life review forming sense of fulfillment or regret. (Erikson Developmental Theory)"
+  },
+  {
+    "id": "170",
+    "recall": "BOWEN FAMILY THERAPY",
+    "question": "In Bowen Family Systems Therapy, self-differentiation refers to:",
+    "options": [
+      "Maintaining rigid emotional boundaries.",
+      "Separating one's emotional functioning from the family system.",
+      "Avoiding communication.",
+      "Punishing maladaptive behaviors."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Self-differentiation: maintaining identity while emotionally connected to family system."
+  },
+  {
+    "id": "171",
+    "recall": "THERAPY FOCUS",
+    "question": "Humanistic therapy focuses primarily on:",
+    "options": [
+      "Insight through unconscious interpretation.",
+      "Challenging cognitive distortions.",
+      "Self-growth, self-actualization, and unconditional positive regard.",
+      "Behavioral conditioning."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Humanistic therapy: self-actualization, unconditional positive regard, client-centered growth."
+  },
+  {
+    "id": "172",
+    "recall": "THERAPY MEANING AND RESPONSIBILITY",
+    "question": "Which statement best describes existential therapy?",
+    "options": [
+      "It focuses on behavioral reinforcement and punishment.",
+      "It emphasizes meaning-making, freedom, responsibility, and facing existential anxiety.",
+      "It analyzes unconscious conflicts.",
+      "It focuses solely on skills training."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Existential therapy: meaning-making, freedom, responsibility, confronting existential anxiety."
+  },
+  {
+    "id": "173",
+    "recall": "FAMILY THERAPY TECHNIQUE",
+    "question": "Structural family therapy uses which technique to understand relational patterns?",
+    "options": [
+      "Exposure hierarchy.",
+      "Thought logs.",
+      "Family mapping and genograms.",
+      "Free association."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Structural therapy: maps hierarchy, boundaries, subsystems, alliances via genograms."
+  },
+  {
+    "id": "174",
+    "recall": "TOOL FOR DELIRIUM ASSESSMENT",
+    "question": "Which tool is commonly used to assess delirium in older adults?",
+    "options": [
+      "MMSE.",
+      "CAM (Confusion Assessment Method).",
+      "MoCA.",
+      "GAD-7."
+    ],
+    "correctAnswer": 1,
+    "rationale": "CAM: acute onset, inattention, disorganized thinking, altered consciousness assess delirium."
+  },
+  {
+    "id": "175",
+    "recall": "8-YEAR-OLD FUNCTIONAL DIFFICULTY IDENTIFY AND RECALL OBJECTS",
+    "question": "An 8-year-old with functional difficulty is asked to identify objects and recall them later. This test primarily assesses:",
+    "options": [
+      "Judgment.",
+      "Executive functioning.",
+      "Ability to learn and retain new information.",
+      "Social reciprocity."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Immediate + delayed recall tests new learning and short-term memory retention."
+  },
+  {
+    "id": "176",
+    "recall": "PATIENT RIGIDITY FEVER CONFUSION AFTER ANTIPSYCHOTIC",
+    "question": "A patient presents with rigidity, fever, autonomic instability, and confusion after antipsychotic use. Which labs support NMS diagnosis?",
+    "options": [
+      "Low potassium and high glucose.",
+      "Increased CPK and WBC.",
+      "Elevated bilirubin and AST/ALT.",
+      "Decreased hemoglobin and hematocrit."
+    ],
+    "correctAnswer": 1,
+    "rationale": "NMS: elevated CPK (rhabdomyolysis) and WBC (leukocytosis); plus fever, rigidity, autonomic instability."
+  },
+  {
+    "id": "177",
+    "recall": "MEDICATION FOR OPIOID WITHDRAWAL MANAGEMENT",
+    "question": "Which medication is FDA-approved for opioid withdrawal management?",
+    "options": [
+      "Methadone only.",
+      "Naltrexone.",
+      "Suboxone (buprenorphine/naloxone).",
+      "Naloxone alone."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Buprenorphine/naloxone (Suboxone): FDA-approved for opioid withdrawal and maintenance. (FDA)"
+  },
+  {
+    "id": "178",
+    "recall": "ADOLESCENT INCREASED RISK-TAKING BEHAVIOR",
+    "question": "Which brain process contributes to adolescents' increased risk-taking behavior?",
+    "options": [
+      "Fully mature frontal cortex.",
+      "Synaptic pruning outpacing frontal lobe maturity.",
+      "Reduced dopamine receptors.",
+      "Excess serotonin production."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Limbic system matures faster than prefrontal cortex; pruning increases efficiency but creates imbalance."
+  },
+  {
+    "id": "179",
+    "recall": "14-YEAR-OLD MALE BREAST ENLARGEMENT",
+    "question": "A 14-year-old boy presents with breast enlargement. What is the MOST likely explanation?",
+    "options": [
+      "Klinefelter syndrome.",
+      "Normal pubertal gynecomastia.",
+      "Hyperprolactinemia.",
+      "Breast cancer."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Pubertal gynecomastia affects up to 65% of adolescent males; self-resolves in 6-24 months."
+  },
+  {
+    "id": "180",
+    "recall": "MACROCYTIC ANEMIA WITH NEUROPATHY",
+    "question": "Which deficiency causes macrocytic anemia with neuropathy?",
+    "options": [
+      "Iron deficiency.",
+      "Vitamin B12 deficiency.",
+      "Vitamin C deficiency.",
+      "Calcium deficiency."
+    ],
+    "correctAnswer": 1,
+    "rationale": "B12 deficiency causes macrocytosis with neuropathy; folate causes macrocytosis without neuropathy."
+  },
+  {
+    "id": "181",
+    "recall": "DEMENTIA TYPE COMPARISON",
+    "question": "Which finding is MOST characteristic of Alzheimer's dementia rather than Lewy body dementia?",
+    "options": [
+      "Prominent visual hallucinations early in the illness.",
+      "Parkinsonian features before cognitive decline.",
+      "Gradual memory impairment as the primary symptom.",
+      "Severe fluctuations in attention."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Alzheimer's: memory-first presentation. Lewy body: hallucinations, fluctuation, parkinsonism. (DSM-5-TR)"
+  },
+  {
+    "id": "182",
+    "recall": "ANOREXIA CARDIAC ASSESSMENT",
+    "question": "A patient with anorexia nervosa presents with BMI 14. In addition to labs, what cardiac test is MOST essential?",
+    "options": [
+      "Stress test.",
+      "EKG/ECG.",
+      "Echocardiogram.",
+      "Holter monitor."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Severe malnutrition increases QT prolongation risk; hypokalemia can cause sudden cardiac death. (APA)"
+  },
+  {
+    "id": "183",
+    "recall": "PATIENT FATIGUE WEIGHT GAIN COLD INTOLERANCE CONSTIPATION",
+    "question": "A patient presents with fatigue, weight gain, cold intolerance, and constipation. Which lab should the PMHNP order FIRST?",
+    "options": [
+      "T3 level.",
+      "TSH level.",
+      "Prolactin level.",
+      "Cortisol level."
+    ],
+    "correctAnswer": 1,
+    "rationale": "TSH is most sensitive initial test for hypothyroidism; elevated when thyroid underactive."
+  },
+  {
+    "id": "184",
+    "recall": "HYPOTHYROIDISM LAB PATTERN",
+    "question": "Which lab pattern is MOST consistent with primary hypothyroidism?",
+    "options": [
+      "Low TSH, low T4.",
+      "Elevated TSH, low free T4.",
+      "Elevated T4, normal TSH.",
+      "Normal TSH, low T3."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Primary hypothyroidism: thyroid fails → T4/T3 drop → pituitary compensates with elevated TSH."
+  },
+  {
+    "id": "185",
+    "recall": "10-YEAR-OLD DIFFICULTY SUSTAINING ATTENTION EASILY DISTRACTED INTERRUPTS OTHERS",
+    "question": "A 10-year-old has difficulty sustaining attention, is easily distracted, and frequently interrupts others. These symptoms must be present for at least:",
+    "options": [
+      "1 month.",
+      "3 months.",
+      "6 months.",
+      "1 year."
+    ],
+    "correctAnswer": 2,
+    "rationale": "ADHD requires ≥6 months of symptoms in two or more settings. (DSM-5-TR)"
+  },
+  {
+    "id": "186",
+    "recall": "CHILD ARGUES REFUSES RULES ANNOYS OTHERS",
+    "question": "A child frequently argues with adults, refuses to comply with rules, and deliberately annoys others but does NOT destroy property or hurt animals. Most likely diagnosis?",
+    "options": [
+      "Conduct disorder.",
+      "Oppositional defiant disorder.",
+      "Intermittent explosive disorder.",
+      "ADHD."
+    ],
+    "correctAnswer": 1,
+    "rationale": "ODD: defiance, irritability, arguing without aggression or violation of others' rights. (DSM-5-TR)"
+  },
+  {
+    "id": "187",
+    "recall": "12-YEAR-OLD SUDDEN ANGER EPISODES HITTING KICKING THROWING OBJECTS",
+    "question": "A 12-year-old frequently has sudden episodes of intense anger resulting in hitting, kicking, or throwing objects. The episodes are out of proportion to the trigger. Most likely diagnosis?",
+    "options": [
+      "Conduct disorder.",
+      "Intermittent explosive disorder.",
+      "Oppositional defiant disorder.",
+      "ADHD."
+    ],
+    "correctAnswer": 1,
+    "rationale": "IED: impulsive, aggressive outbursts not premeditated; disproportionate to provocation. (DSM-5-TR)"
+  },
+  {
+    "id": "188",
+    "recall": "PATIENT INCREASED ACTIVITY DECREASED SLEEP IMPULSIVE BEHAVIORS 5 DAYS",
+    "question": "A patient has increased goal-directed activity, decreased need for sleep, and impulsive risky behaviors for 5 days. Diagnosis?",
+    "options": [
+      "Hypomania.",
+      "Anxiety disorder.",
+      "Cyclothymia.",
+      "Schizoaffective disorder."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Hypomania: 4+ days elevated/irritable mood without marked impairment or hospitalization. (DSM-5-TR)"
+  },
+  {
+    "id": "189",
+    "recall": "PATIENT AVOIDS LOCATION OF PAST CAR ACCIDENT",
+    "question": "A patient avoids driving and refuses to go near the location of a past car accident. This behavior is BEST classified as which PTSD symptom cluster?",
+    "options": [
+      "Intrusive symptoms.",
+      "Avoidance.",
+      "Hyperarousal.",
+      "Negative mood/cognition."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Avoidance of trauma reminders: core PTSD diagnostic criterion; requires ≥1 avoidance behavior. (DSM-5-TR)"
+  },
+  {
+    "id": "190",
+    "recall": "SYSTEM DYSREGULATION PERSISTENT ANXIETY",
+    "question": "Dysregulation of which system is MOST associated with persistent anxiety disorders?",
+    "options": [
+      "Somatic nervous system.",
+      "Limbic system.",
+      "Endocrine pancreas.",
+      "Parietal association cortex."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Limbic system (amygdala, hippocampus, cingulate) mediates emotional responses; dysregulation causes chronic anxiety."
+  },
+  {
+    "id": "191",
+    "recall": "SECOND HIGHEST HOMICIDAL BEHAVIOR RISK AFTER SUBSTANCE USE",
+    "question": "Which patient population has the SECOND highest risk for homicidal behavior after substance use disorders?",
+    "options": [
+      "PTSD.",
+      "Schizophrenia.",
+      "ADHD.",
+      "Depression."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Violence risk: #1 substance use; #2 schizophrenia (especially paranoid delusions/command hallucinations)."
+  },
+  {
+    "id": "192",
+    "recall": "CHRONIC ANXIETY REDUCED INHIBITORY CONTROL",
+    "question": "Chronic anxiety disorders are associated with reduced inhibitory control from which brain region?",
+    "options": [
+      "Occipital cortex.",
+      "Prefrontal cortex.",
+      "Cerebellum.",
+      "Brainstem."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Prefrontal cortex normally downregulates amygdala activation; dysfunction increases anxiety and fear responses."
+  },
+  {
+    "id": "193",
+    "recall": "NATIVE AMERICAN BELIEFS MENTAL HEALTH INTERPRETATION",
+    "question": "Which belief may influence mental health interpretation among Native American patients?",
+    "options": [
+      "Mental illness reflects personal weakness.",
+      "Illness may reflect imbalance with nature or the environment.",
+      "Spiritual experiences should always be interpreted as psychosis.",
+      "Looking directly into eyes is mandatory."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Many Native American traditions view wellness as harmony with nature; imbalance causes distress."
+  },
+  {
+    "id": "194",
+    "recall": "HISPANIC PATIENT FAMILY INVOLVED TREATMENT DECISIONS",
+    "question": "A Hispanic patient states, \"My family must be involved in all treatment decisions.\" What cultural value does this represent?",
+    "options": [
+      "Acculturation.",
+      "Familismo.",
+      "Cultural assimilation.",
+      "Cognitive rigidity."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Familismo: loyalty, responsibility, shared decision-making within extended family structure."
+  },
+  {
+    "id": "195",
+    "recall": "PATIENT HOMICIDAL IDEATION BURN GROUP HOME",
+    "question": "A patient believes his group home is poisoning him and states, \"I'm thinking about burning the place down.\" What must the PMHNP assess FIRST?",
+    "options": [
+      "Insight level.",
+      "Degree of paranoia.",
+      "Access to means, plan, and intent.",
+      "Coping skills."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Homicidal ideation requires immediate lethality assessment: plan, means, intent before intervention."
+  },
+  {
+    "id": "196",
+    "recall": "PATIENT OVERLY DETAILED RESPONSES EVENTUALLY ANSWERS",
+    "question": "A patient gives overly detailed responses but eventually answers the question. What thought process is this?",
+    "options": [
+      "Tangential.",
+      "Circumstantial.",
+      "Flight of ideas.",
+      "Blocking."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Circumstantial: over-detailed but eventually reaches point; tangential never returns to point."
+  },
+  {
+    "id": "197",
+    "recall": "TRENDELENBURG SIGN CLINICAL PROBLEM",
+    "question": "A patient with a positive Trendelenburg sign demonstrates what clinical problem?",
+    "options": [
+      "Cerebellar gait disturbance.",
+      "Weakness of hip abductors (gluteus medius).",
+      "Weak quadriceps.",
+      "Foot drop."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Trendelenburg sign: hip dips on opposite side during single-leg stance; indicates gluteus medius weakness."
+  },
+  {
+    "id": "198",
+    "recall": "ASIAN PATIENT ENERGY FLOW TAI CHI BREATHING EXERCISES",
+    "question": "A patient of Asian background explains that emotional balance requires restoring \"energy flow\" through practices such as Tai Chi and breathing exercises. What is the PMHNP's BEST response?",
+    "options": [
+      "Explain that these practices have no medical benefit.",
+      "Encourage the patient to discontinue these rituals.",
+      "Acknowledge these practices as culturally meaningful and integrate them into the treatment plan.",
+      "Replace these practices with Western meditation only."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Asian health concepts often involve Qi/energy balance; integrating safe cultural practices enhances rapport."
+  },
+  {
+    "id": "199",
+    "recall": "PTSD HYPERAROUSAL CLUSTER",
+    "question": "A patient with PTSD experiences irritability, exaggerated startle response, and insomnia. Which PTSD symptom cluster does this represent?",
+    "options": [
+      "Intrusion symptoms.",
+      "Avoidance symptoms.",
+      "Hyperarousal symptoms.",
+      "Negative alterations in mood."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Hyperarousal: irritability, hypervigilance, exaggerated startle, insomnia, concentration difficulty (DSM-5-TR)."
+  },
+  {
+    "id": "200",
+    "recall": "PTSD INTRUSION CLUSTER",
+    "question": "A patient describes recurrent flashbacks, nightmares, and intrusive memories of a traumatic event. Which PTSD symptom cluster does this represent?",
+    "options": [
+      "Intrusion symptoms.",
+      "Avoidance symptoms.",
+      "Hyperarousal symptoms.",
+      "Negative alterations in cognition."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Intrusion symptoms: flashbacks, nightmares, distressing memories, psychological/physiological reactivity (DSM-5-TR)."
+  }
+]

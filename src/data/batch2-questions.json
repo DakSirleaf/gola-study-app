@@ -1,0 +1,977 @@
+[
+  {
+    "id": "26",
+    "recall": "PT ON RISPERDAL 10 MONTHS... STARTED REGLAN... BE CAREFUL ABOUT? TD / EPS",
+    "question": "Patient on Risperdal starts Reglan. High risk for:",
+    "options": [
+      "Renal failure.",
+      "Tardive Dyskinesia / EPS.",
+      "Hypertension.",
+      "Sedation."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Concurrent dopamine antagonists (Risperdal + Reglan) significantly increase TD/EPS risk. (FDA/Pharmacology)"
+  },
+  {
+    "id": "27",
+    "recall": "SSRI AND PANTOPRAZOLE EFFECT",
+    "question": "Patient on SSRI (e.g., Citalopram) starts Pantoprazole. Risk?",
+    "options": [
+      "Hyponatremia / Increased SSRI levels.",
+      "Serotonin Syndrome.",
+      "Ulcers.",
+      "Decreased efficacy."
+    ],
+    "correctAnswer": 0,
+    "rationale": "PPIs inhibit SSRI metabolism (CYP2C19); both increase hyponatremia risk via SIADH. (FDA)"
+  },
+  {
+    "id": "28",
+    "recall": "PT ON LITHIUM... WORRIED ABOUT? 4+ PROTEIN",
+    "question": "Lithium patient has 4+ proteinuria. Assess:",
+    "options": [
+      "Liver.",
+      "Renal function.",
+      "Thyroid.",
+      "Heart."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Proteinuria indicates lithium-induced nephrotoxicity; assess renal function immediately."
+  },
+  {
+    "id": "29",
+    "recall": "PREGNANT WOMEN ON ZOLOFT, ACCUTANE... D/C ACCUTANE",
+    "question": "Pregnant patient on Zoloft and Accutane. Priority?",
+    "options": [
+      "Stop Zoloft.",
+      "Stop Accutane.",
+      "Stop both.",
+      "Continue both."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Isotretinoin (Accutane) Category X: severe teratogen causing craniofacial/cardiac/CNS defects. (FDA)"
+  },
+  {
+    "id": "30",
+    "recall": "PHOSPHODIESTERASE5 INHIBITORS... ABSORBED RAPIDLY",
+    "question": "A 65-year-old patient with ED asks about sildenafil onset. The PMHNP should explain:",
+    "options": [
+      "Takes 4-6 hours to work.",
+      "Works within 30-60 minutes on empty stomach.",
+      "Must be taken daily for 2 weeks first.",
+      "Works immediately upon administration."
+    ],
+    "correctAnswer": 1,
+    "rationale": "PDE-5 inhibitors rapidly absorbed; peak effect 30-60 minutes, delayed by food. (FDA)"
+  },
+  {
+    "id": "31",
+    "recall": "DESMOPRESSIN (DDAVP)... MAKES LESS URINE",
+    "question": "A child with nocturnal enuresis is prescribed desmopressin. Mechanism of action?",
+    "options": [
+      "Increases bladder capacity.",
+      "Decreases urine production by enhancing water reabsorption.",
+      "Relaxes detrusor muscle.",
+      "Blocks alpha receptors in bladder neck."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Desmopressin (synthetic ADH) promotes renal water reabsorption, concentrating urine and reducing volume. (FDA)"
+  },
+  {
+    "id": "32",
+    "recall": "TEENAGER WITH DKA LEAVE WITHOUT PSYCH EVAL... COLLABORATE WITH ER",
+    "question": "Teen with DKA wants to leave. Action?",
+    "options": [
+      "Discharge.",
+      "Collaborate with ER to assess safety/suicide risk.",
+      "Call security.",
+      "Restrain."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Adolescent DKA requires psychiatric evaluation; may indicate suicide attempt via insulin manipulation or eating disorder."
+  },
+  {
+    "id": "33",
+    "recall": "GIVING OFF LABEL MED TO A 10 YEAR OLD... FULL DISCLOSURE TO GUARDIAN",
+    "question": "Prescribing off-label to a child requires:",
+    "options": [
+      "FDA approval.",
+      "Full disclosure/Informed consent from guardian.",
+      "Ethics committee review.",
+      "No special action."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Off-label prescribing requires full disclosure of risks/benefits and documented guardian consent. (FDA/Medical Ethics)"
+  },
+  {
+    "id": "34",
+    "recall": "KNOW SEROTONIN SYNDROME AND NMS LABS, SYMPTOMS AND TREATMENT",
+    "question": "Differentiating NMS from Serotonin Syndrome?",
+    "options": [
+      "NMS = Rigidity; SS = Hyperreflexia/Clonus.",
+      "NMS = Diarrhea.",
+      "SS = High CK.",
+      "NMS = Dilated pupils."
+    ],
+    "correctAnswer": 0,
+    "rationale": "NMS: lead-pipe rigidity, bradykinesia, elevated CK; Serotonin Syndrome: hyperreflexia, clonus, mydriasis. Both present with hyperthermia and autonomic instability but differ in neuromuscular findings."
+  },
+  {
+    "id": "35",
+    "recall": "PERSON WITH EPS WILL MOST LIKELY EXPERIENCE...",
+    "question": "Acute EPS increases risk for:",
+    "options": [
+      "TD.",
+      "NMS.",
+      "Seizures.",
+      "Stroke."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Acute EPS sensitivity predicts increased risk for developing tardive dyskinesia."
+  },
+  {
+    "id": "36",
+    "recall": "NATIVE AMERICAN PATIENT KEEPING HEALING STICK... STAFF DID NOT AGREE... TEACHES CULTURAL COMPETENCY",
+    "question": "Staff conflict over a patient's cultural healing object. NP role?",
+    "options": [
+      "Enforce hospital policy.",
+      "Teach staff cultural competency.",
+      "Transfer patient.",
+      "Confiscate object."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Cultural competence education necessary; honor culturally important healing practices when safe."
+  },
+  {
+    "id": "37",
+    "recall": "HISPANIC PATIENT LOST PARENT... STOMACH ACHE... VALIDATE EXPERIENCE",
+    "question": "Grieving Hispanic patient presents with somatic pain. Action?",
+    "options": [
+      "GI referral.",
+      "Validate experience/Provide culturally specific care.",
+      "Dismiss symptoms.",
+      "Order CT scan."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Culturally validate somatic expressions of grief; avoid premature medical workup unless red flags."
+  },
+  {
+    "id": "38",
+    "recall": "PART OF BRAIN RESPONSIBLE FOR IMPULSIVITY IN ADHD... PREFRONTAL CORTEX",
+    "question": "Brain region linked to ADHD impulsivity?",
+    "options": [
+      "Cerebellum.",
+      "Prefrontal Cortex.",
+      "Occipital lobe.",
+      "Brainstem."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Prefrontal cortex: executive function, impulse control; structural/functional deficits found in ADHD."
+  },
+  {
+    "id": "39",
+    "recall": "EATING DISORDERS... ANOREXIA WT BMI 14.5 NEED HOSPITALIZATION",
+    "question": "Admission criteria for Anorexia?",
+    "options": [
+      "BMI < 15 / 14.5.",
+      "BMI 17.",
+      "Amenorrhea.",
+      "Anxiety."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Anorexia hospitalization criteria: BMI <15, cardiac instability, severe electrolyte abnormalities, acute suicidality. (APA)"
+  },
+  {
+    "id": "40",
+    "recall": "AUTISTIC CHILD NOT FOLLOWING INSTRUCTION, MIRROR NEURON",
+    "question": "Deficits in imitation and empathy in Autism are linked to:",
+    "options": [
+      "Mirror Neurons.",
+      "Dopamine.",
+      "Serotonin.",
+      "Glial cells."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Mirror neuron dysfunction hypothesized to contribute to autism social/imitation deficits."
+  },
+  {
+    "id": "41",
+    "recall": "PREVENT OSTEOPOROSIS... WEIGHT BEARING EXERCISE",
+    "question": "Prevention of osteoporosis involves:",
+    "options": [
+      "Swimming.",
+      "Weight-bearing exercise.",
+      "Bed rest.",
+      "Vitamin C."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Weight-bearing exercise (walking, resistance training) prevents osteoporosis by increasing bone density."
+  },
+  {
+    "id": "42",
+    "recall": "CLOCK DRAWING... RIGHT HEMISPHERE / PARIETAL",
+    "question": "Clock drawing deficit indicates damage to:",
+    "options": [
+      "Frontal.",
+      "Right Parietal Lobe/Hemisphere.",
+      "Temporal.",
+      "Brainstem."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Clock drawing tests right parietal lobe visuospatial construction and executive function."
+  },
+  {
+    "id": "43",
+    "recall": "META ANALYSES... LEVELS OF EVIDENCE",
+    "question": "Top of EBP hierarchy?",
+    "options": [
+      "RCT.",
+      "Meta-analysis/Systematic Review.",
+      "Cohort.",
+      "Opinion."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Evidence hierarchy: systematic reviews/meta-analyses highest, expert opinion lowest."
+  },
+  {
+    "id": "44",
+    "recall": "CHILD ON AMPHETAMINE DEVELOPS TICS... SWITCH TO GUANFACINE",
+    "question": "Child on stimulant develops tics. Switch to:",
+    "options": [
+      "Ritalin.",
+      "Adderall.",
+      "Guanfacine/Clonidine.",
+      "Wellbutrin."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Stimulant-induced tics: switch to guanfacine/clonidine (alpha-2 agonists) which treat ADHD and tics."
+  },
+  {
+    "id": "45",
+    "recall": "DEPRESSED LADY MARITAL CONFLICTS... 3 TO 4 MONTHS... INTERPERSONAL THERAPY",
+    "question": "Therapy for depression with marital conflict (short term)?",
+    "options": [
+      "Psychoanalysis.",
+      "IPT (Interpersonal Therapy).",
+      "DBT.",
+      "Exposure."
+    ],
+    "correctAnswer": 1,
+    "rationale": "IPT: time-limited (12-16 weeks) therapy targeting interpersonal conflicts and role transitions."
+  },
+  {
+    "id": "46",
+    "recall": "YOUNG LADY CONCERNED ABOUT WEIGHT... WHICH MED? LAMICTAL",
+    "question": "Mood stabilizer with low weight gain risk?",
+    "options": [
+      "Lithium.",
+      "Depakote.",
+      "Zyprexa.",
+      "Lamictal."
+    ],
+    "correctAnswer": 3,
+    "rationale": "Lamictal (lamotrigine): weight-neutral mood stabilizer with minimal metabolic effects."
+  },
+  {
+    "id": "47",
+    "recall": "BRAIN PARTS - AMYGDALA",
+    "question": "Brain part for fear/aggression?",
+    "options": [
+      "Amygdala.",
+      "Hippocampus.",
+      "Thalamus.",
+      "Cortex."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Amygdala: processes fear, aggression, emotional memory; part of limbic system."
+  },
+  {
+    "id": "48",
+    "recall": "20 YEARS OLD... \"CANNOT MAKE FRIEND\"... IDENTITY VS ROLE CONFUSION",
+    "question": "20yo \"Can't make friends.\" Erikson stage?",
+    "options": [
+      "Industry vs Inferiority.",
+      "Identity vs Role Confusion.",
+      "Intimacy vs Isolation.",
+      "Trust vs Mistrust."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Erikson's Identity vs Role Confusion (12-18 years): establishing sense of self, values, beliefs, and future direction. Failure results in role confusion and inability to form stable sense of identity. Though age 20 typically falls in Intimacy vs Isolation stage (18-40 years, focus on forming intimate relationships), persistent inability to make friends suggests unresolved identity confusion affecting relationship capacity. Identity formation is prerequisite for intimacy per Erikson's sequential developmental model. (Erikson's Developmental Theory)"
+  },
+  {
+    "id": "49",
+    "recall": "LEAST WT GAIN ANTIPSYCHOTICS",
+    "question": "Which atypical antipsychotic has the least weight gain risk?",
+    "options": [
+      "Olanzapine (Zyprexa).",
+      "Clozapine (Clozaril).",
+      "Aripiprazole (Abilify).",
+      "Risperidone (Risperdal)."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Aripiprazole, ziprasidone, lurasidone: weight-neutral atypicals with minimal metabolic effects. (APA)"
+  },
+  {
+    "id": "50",
+    "recall": "THERAPY FOR PTSD",
+    "question": "Evidence-based therapy specifically for PTSD nightmares?",
+    "options": [
+      "Image Rehearsal Therapy (IRT).",
+      "Cognitive Behavioral Therapy.",
+      "Psychoanalysis.",
+      "Group therapy."
+    ],
+    "correctAnswer": 0,
+    "rationale": "IRT and EMDR target trauma-related nightmares; cognitive rescripting reduces frequency. (APA)"
+  },
+  {
+    "id": "51",
+    "recall": "ALCOHOL WITHDRAWAL HEPATIC",
+    "question": "Preferred benzodiazepine for alcohol withdrawal in liver disease?",
+    "options": [
+      "Diazepam (Valium).",
+      "Lorazepam (Ativan).",
+      "Chlordiazepoxide (Librium).",
+      "Clonazepam (Klonopin)."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Lorazepam undergoes glucuronidation, not hepatic oxidation; safe in liver impairment. (ASAM)"
+  },
+  {
+    "id": "52",
+    "recall": "CIWA SCORE BENZO",
+    "question": "CIWA-Ar score indicating need for PRN benzodiazepine?",
+    "options": [
+      "4.",
+      "8.",
+      "20.",
+      "30."
+    ],
+    "correctAnswer": 1,
+    "rationale": "CIWA ≥8: moderate withdrawal requiring PRN benzo; ≥15 requires scheduled dosing. (ASAM)"
+  },
+  {
+    "id": "53",
+    "recall": "8 YEARS OLD PLAY WITH TOYS (SEX)",
+    "question": "An 8-year-old demonstrates sexual acts with dolls. Immediate action?",
+    "options": [
+      "Call parent for conference.",
+      "Report to Child Protective Services.",
+      "Ignore as normal play.",
+      "Refer to therapy only."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Sexualized play in prepubescent child: indicator of sexual abuse; mandated reporting. (CDC)"
+  },
+  {
+    "id": "54",
+    "recall": "TEGRETOL AND ERYTHROMYCIN",
+    "question": "Patient on Tegretol (carbamazepine) starts erythromycin. Expected interaction?",
+    "options": [
+      "Decrease Tegretol dose.",
+      "Increase Tegretol dose.",
+      "Discontinue erythromycin.",
+      "No dose adjustment needed."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Erythromycin inhibits CYP3A4, increasing carbamazepine levels; reduce Tegretol dose to prevent toxicity. (FDA)"
+  },
+  {
+    "id": "55",
+    "recall": "APPRECIATIVE INQUIRY",
+    "question": "Appreciative Inquiry organizational change model focuses on:",
+    "options": [
+      "Root cause analysis of errors.",
+      "Organizational strengths and successes.",
+      "Financial deficits.",
+      "Disciplinary procedures."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Appreciative Inquiry: strength-based approach emphasizing what works, not problems."
+  },
+  {
+    "id": "56",
+    "recall": "RECOVERY MODEL",
+    "question": "Core principle of the Recovery Model?",
+    "options": [
+      "Medication compliance.",
+      "Hope and patient empowerment.",
+      "Provider-directed treatment.",
+      "Cure of mental illness."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Recovery Model: hope-oriented, patient-centered, emphasizes personal growth beyond symptom control. (SAMHSA)"
+  },
+  {
+    "id": "57",
+    "recall": "FAMILY THERAPY: TRIANGULATION",
+    "question": "In Bowen Family Systems, triangulation refers to:",
+    "options": [
+      "Involving third person to stabilize a two-person conflict.",
+      "Family enmeshment.",
+      "Mirroring emotions.",
+      "Projection identification."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Triangulation: two-person system recruits third party to reduce anxiety and tension."
+  },
+  {
+    "id": "58",
+    "recall": "BRAIN PARTS... EXECUTIVE FUNCTION",
+    "question": "Brain region responsible for executive functions (planning, organizing, decision-making)?",
+    "options": [
+      "Occipital lobe.",
+      "Dorsolateral prefrontal cortex.",
+      "Cerebellum.",
+      "Temporal lobe."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Dorsolateral prefrontal cortex: planning, working memory, cognitive flexibility, executive control."
+  },
+  {
+    "id": "59",
+    "recall": "ACUTE DYSTONIA",
+    "question": "First-line treatment for acute dystonic reaction?",
+    "options": [
+      "Haloperidol.",
+      "Benztropine (Cogentin).",
+      "Lorazepam.",
+      "Lithium."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Benztropine or diphenhydramine: anticholinergic reversal of acute dystonia within minutes. (FDA)"
+  },
+  {
+    "id": "60",
+    "recall": "KAVA KAVA",
+    "question": "Kava should be avoided with which medication class due to additive sedation?",
+    "options": [
+      "SSRIs.",
+      "Benzodiazepines.",
+      "Acetaminophen.",
+      "NSAIDs."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Kava + CNS depressants (benzos, alcohol): additive sedation, respiratory depression risk. (FDA)"
+  },
+  {
+    "id": "61",
+    "recall": "FIBROMYALGIA",
+    "question": "FDA-approved first-line pharmacotherapy for fibromyalgia?",
+    "options": [
+      "Duloxetine (Cymbalta) or Pregabalin (Lyrica).",
+      "Benzodiazepines.",
+      "Haloperidol.",
+      "Lithium."
+    ],
+    "correctAnswer": 0,
+    "rationale": "FDA-approved: duloxetine, milnacipran (SNRIs), pregabalin; reduce pain and improve function. (FDA)"
+  },
+  {
+    "id": "62",
+    "recall": "MAN WIFE DIES... SAY GOOD ABOUT HER",
+    "question": "Widower remembers only positive qualities of deceased wife. Defense mechanism?",
+    "options": [
+      "Denial.",
+      "Idealization.",
+      "Projection.",
+      "Splitting."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Idealization: exaggerating positive attributes to cope with loss or ambivalence."
+  },
+  {
+    "id": "63",
+    "recall": "RISPERDAL METABOLIC",
+    "question": "Monitoring for metabolic syndrome on antipsychotics includes measuring:",
+    "options": [
+      "Head circumference.",
+      "Waist circumference.",
+      "Arm span.",
+      "Height only."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Metabolic monitoring: waist circumference, BMI, fasting glucose, lipids per APA guidelines. (APA)"
+  },
+  {
+    "id": "64",
+    "recall": "LITHIUM AND INDOCIN",
+    "question": "Patient on lithium starts ibuprofen (NSAID). Expected effect on lithium?",
+    "options": [
+      "Lithium levels increase.",
+      "Lithium levels decrease.",
+      "Must discontinue NSAID.",
+      "No interaction."
+    ],
+    "correctAnswer": 0,
+    "rationale": "NSAIDs reduce renal lithium clearance, increasing levels; monitor closely, consider dose reduction. (FDA)"
+  },
+  {
+    "id": "65",
+    "recall": "MMSE THOUGHT PROCESS VS CONTENT",
+    "question": "Suicidal ideation is classified as:",
+    "options": [
+      "Thought process.",
+      "Thought content.",
+      "Insight.",
+      "Judgment."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Thought content: \"what\" patient thinks (delusions, SI/HI); process: \"how\" they think."
+  },
+  {
+    "id": "66",
+    "recall": "REGLAN",
+    "question": "Long-term metoclopramide (Reglan) use increases risk for:",
+    "options": [
+      "Tardive dyskinesia.",
+      "Renal calculi.",
+      "Dermatitis.",
+      "Gout."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Metoclopramide: dopamine antagonist; FDA black box warning for TD with prolonged use. (FDA)"
+  },
+  {
+    "id": "67",
+    "recall": "SERIAL 7",
+    "question": "Serial 7s test (subtracting 7 from 100) assesses:",
+    "options": [
+      "Long-term memory.",
+      "Concentration and attention.",
+      "Language fluency.",
+      "Visuospatial ability."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Serial 7s: tests sustained attention, working memory, calculation ability."
+  },
+  {
+    "id": "68",
+    "recall": "CHILD WEIGHT LOSS",
+    "question": "Irritable toddler with anorexia and developmental regression. Priority screening?",
+    "options": [
+      "Lead level.",
+      "Iron.",
+      "Zinc.",
+      "Magnesium."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Lead toxicity: anorexia, irritability, developmental delays; screen high-risk children. (CDC)"
+  },
+  {
+    "id": "69",
+    "recall": "THOUGHT DISORDER",
+    "question": "Proverb interpretation tests:",
+    "options": [
+      "Abstract thinking.",
+      "Serial calculation.",
+      "Recall memory.",
+      "Object naming."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Proverbs assess abstract vs concrete thinking; impaired in schizophrenia, dementia, autism."
+  },
+  {
+    "id": "70",
+    "recall": "PREVENT ODD TO CONDUCT",
+    "question": "Evidence-based intervention to prevent progression from ODD to Conduct Disorder?",
+    "options": [
+      "Stimulant medication.",
+      "Parent Management Training.",
+      "Residential placement.",
+      "Detention programs."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Parent Management Training: evidence-based behavioral intervention preventing CD progression. (APA)"
+  },
+  {
+    "id": "71",
+    "recall": "CHILD INPATIENT PARENTS CONCERNED",
+    "question": "When should discharge planning and parent education begin for pediatric inpatient?",
+    "options": [
+      "At discharge.",
+      "Upon admission.",
+      "After discharge.",
+      "Not necessary."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Discharge planning begins at admission; early family engagement improves outcomes, reduces readmission. (TJC)"
+  },
+  {
+    "id": "72",
+    "recall": "ANTISOCIAL PERSONALITY D/O",
+    "question": "Individuals with Antisocial Personality Disorder have elevated risk for:",
+    "options": [
+      "Suicide only.",
+      "Interpersonal violence and homicide.",
+      "Panic disorder.",
+      "Psychotic disorder."
+    ],
+    "correctAnswer": 1,
+    "rationale": "ASPD: disregard for rights of others, aggression, impulsivity; high violence risk. (DSM-5-TR)"
+  },
+  {
+    "id": "73",
+    "recall": "HIV DEMENTIA EARLY SIGNS",
+    "question": "Earliest cognitive symptom of HIV-Associated Neurocognitive Disorder (HAND)?",
+    "options": [
+      "Amnesia.",
+      "Psychomotor slowing and impaired concentration.",
+      "Aphasia.",
+      "Apraxia."
+    ],
+    "correctAnswer": 1,
+    "rationale": "HAND: subcortical dementia with early slowing, attention deficits; cortical signs (aphasia) rare. (CDC)"
+  },
+  {
+    "id": "74",
+    "recall": "PSEUDO DEMENTIA",
+    "question": "Depression mimicking dementia (pseudodementia) is characterized by:",
+    "options": [
+      "Insidious onset, \"near-miss\" answers.",
+      "Rapid onset, \"I don't know\" responses, reversible.",
+      "Irreversible cognitive decline.",
+      "Lewy bodies on autopsy."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Pseudodementia: rapid onset, effort-dependent, \"don't know\" answers; reverses with depression treatment."
+  },
+  {
+    "id": "75",
+    "recall": "RISK FOR SUICIDE",
+    "question": "Highest demographic risk for completed suicide?",
+    "options": [
+      "Adolescent female.",
+      "Elderly White male, divorced/widowed.",
+      "Married Hispanic male.",
+      "Young mother."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Suicide risk: elderly White males, divorced/widowed, firearms access, substance use. (CDC)"
+  },
+  {
+    "id": "76",
+    "recall": "NEW ONSET BIPOLAR ADOLESCENT",
+    "question": "First intervention for newly diagnosed Bipolar Disorder in adolescent?",
+    "options": [
+      "Start mood stabilizer immediately.",
+      "Psychoeducation for patient and family.",
+      "Immediate hospitalization.",
+      "Psychotherapy only."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Psychoeducation foundational: illness understanding, medication adherence, relapse prevention, family involvement. (APA)"
+  },
+  {
+    "id": "77",
+    "recall": "PT SHOUTS SHE WAS RAPED",
+    "question": "Agitated patient shouts she was raped. Immediate priority?",
+    "options": [
+      "Call police immediately.",
+      "Reassure patient she is in a safe environment.",
+      "Administer sedation.",
+      "Ignore and walk away."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Trauma-informed care: establish safety first, then assess for acute injuries/evidence collection. (SAMHSA)"
+  },
+  {
+    "id": "78",
+    "recall": "DISCREPANCY CLINICAL TRIALS... CHILDREN PLACEBO",
+    "question": "Key difference in pediatric vs adult antidepressant trials?",
+    "options": [
+      "Children show higher placebo response rates.",
+      "Children show reduced placebo response rates.",
+      "No difference in placebo rates.",
+      "Adults cannot receive placebo."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Pediatric depression trials: higher placebo response (30-50%) complicates drug efficacy demonstration. (FDA)"
+  },
+  {
+    "id": "79",
+    "recall": "EPS",
+    "question": "Dopamine pathway responsible for extrapyramidal symptoms (EPS)?",
+    "options": [
+      "Mesolimbic pathway.",
+      "Nigrostriatal pathway.",
+      "Tuberoinfundibular pathway.",
+      "Mesocortical pathway."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Nigrostriatal pathway: motor control; D2 blockade causes EPS (dystonia, akathisia, parkinsonism)."
+  },
+  {
+    "id": "80",
+    "recall": "CHILD SAW SHOOTING... FEARFUL",
+    "question": "Child witnessed shooting 2 weeks ago, now has pervasive worry about death. Likely diagnosis?",
+    "options": [
+      "Generalized Anxiety Disorder.",
+      "Acute Stress Disorder.",
+      "PTSD.",
+      "Major Depressive Disorder."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Acute Stress Disorder: trauma symptoms 3 days to 1 month post-event; PTSD if >1 month. (DSM-5-TR)"
+  },
+  {
+    "id": "81",
+    "recall": "CHILD SEES MONSTERS",
+    "question": "A 4-year-old reports seeing \"monsters\" at night. Assessment?",
+    "options": [
+      "Normal developmental fear.",
+      "Early-onset schizophrenia.",
+      "PTSD.",
+      "Intellectual disability."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Ages 3-6: normal developmental fears (dark, monsters, separation); magical thinking common."
+  },
+  {
+    "id": "82",
+    "recall": "WAKES UP SCREAMING... SLEEP PROBLEM",
+    "question": "Child with night terrors (sleep terrors). Important assessment factor?",
+    "options": [
+      "Family history of parasomnias.",
+      "Abuse history.",
+      "Diet.",
+      "School performance."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Night terrors: strong genetic component; assess family history of parasomnias, sleep disorders."
+  },
+  {
+    "id": "83",
+    "recall": "VETERAN SAD REMEMBERS EVENT",
+    "question": "Veteran reports sadness when remembering deceased friend but functions well. Treatment?",
+    "options": [
+      "Antidepressant and trauma therapy.",
+      "Supportive therapy, encourage pre-war activities.",
+      "Exposure therapy.",
+      "Psychiatric hospitalization."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Uncomplicated grief: supportive care, normalize emotions, encourage functioning and social connection."
+  },
+  {
+    "id": "84",
+    "recall": "HERPES 3 WEEKS",
+    "question": "Patient distressed 3 weeks after herpes diagnosis, difficulty coping. Diagnosis?",
+    "options": [
+      "Adjustment Disorder.",
+      "Major Depression.",
+      "PTSD.",
+      "Generalized Anxiety Disorder."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Adjustment Disorder: emotional/behavioral symptoms within 3 months of identifiable stressor. (DSM-5-TR)"
+  },
+  {
+    "id": "85",
+    "recall": "NURSE ATTACKED 3 WEEKS AGO",
+    "question": "Nurse assaulted 3 weeks ago with intrusive memories, hypervigilance. Diagnosis?",
+    "options": [
+      "Acute Stress Disorder.",
+      "PTSD.",
+      "Adjustment Disorder.",
+      "Generalized Anxiety Disorder."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Acute Stress Disorder: trauma symptoms 3 days to 1 month; becomes PTSD if persists >1 month. (DSM-5-TR)"
+  },
+  {
+    "id": "86",
+    "recall": "PATIENT 2000 CALORIE BUT STAFF GIVING FOOD",
+    "question": "Risk when rapidly refeeding severely malnourished anorexia patient?",
+    "options": [
+      "Refeeding syndrome.",
+      "Hyperkalemia.",
+      "Hyperphosphatemia.",
+      "Metabolic alkalosis."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Refeeding syndrome: hypophosphatemia, hypokalemia, hypomagnesemia; cardiac/respiratory failure risk; slow refeeding essential. (APA)"
+  },
+  {
+    "id": "87",
+    "recall": "GIRL SCHIZOTYPAL",
+    "question": "Best intervention for adolescent with Schizotypal Personality Disorder and social deficits?",
+    "options": [
+      "Social skills training.",
+      "Antipsychotic monotherapy.",
+      "Social isolation.",
+      "ECT."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Schizotypal PD: social skills training addresses interpersonal deficits; low-dose antipsychotics for perceptual distortions. (APA)"
+  },
+  {
+    "id": "88",
+    "recall": "LISDEXAMFETAMINE (VYVANSE) FOR BINGE EATING",
+    "question": "FDA-approved medication for Binge Eating Disorder?",
+    "options": [
+      "Lisdexamfetamine (Vyvanse).",
+      "Amphetamine/dextroamphetamine (Adderall).",
+      "Methylphenidate (Ritalin).",
+      "Atomoxetine (Strattera)."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Vyvanse: only FDA-approved medication for moderate-to-severe Binge Eating Disorder. (FDA)"
+  },
+  {
+    "id": "89",
+    "recall": "HUNTINGTONS",
+    "question": "Genetic counseling for Huntington's Disease (autosomal dominant). Risk to offspring?",
+    "options": [
+      "25%.",
+      "50%.",
+      "100%.",
+      "0%."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Autosomal dominant inheritance: 50% risk per offspring regardless of gender."
+  },
+  {
+    "id": "90",
+    "recall": "SURGEON EDUCATE PRE OP",
+    "question": "Providing preoperative education to patients is a:",
+    "options": [
+      "Ethical obligation.",
+      "Optional courtesy.",
+      "Legal liability.",
+      "Nursing responsibility only."
+    ],
+    "correctAnswer": 0,
+    "rationale": "Informed consent requires provider education about risks, benefits, alternatives."
+  },
+  {
+    "id": "91",
+    "recall": "ANEMIA",
+    "question": "Macrocytic anemia is most commonly caused by:",
+    "options": [
+      "Iron deficiency.",
+      "Vitamin B12 or folate deficiency.",
+      "Thalassemia.",
+      "Lead poisoning."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Macrocytic (large RBCs) = B12/folate deficiency; Microcytic (small RBCs) = iron deficiency."
+  },
+  {
+    "id": "92",
+    "recall": "GENDER IDENTITY REQUEST",
+    "question": "Patient assigned female at birth requests to be called \"John.\" PMHNP should:",
+    "options": [
+      "Use legal name only.",
+      "Consult parents first.",
+      "Respect chosen name and pronouns.",
+      "Delay until after therapy."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Gender-affirming care: respect chosen names/pronouns; reduces distress and builds therapeutic alliance."
+  },
+  {
+    "id": "93",
+    "recall": "ASIAN CULTURAL BELIEF",
+    "question": "Asian patient avoids eye contact and defers decisions to family. PMHNP interprets this as:",
+    "options": [
+      "Depression and low self-esteem.",
+      "Lack of understanding.",
+      "Culturally appropriate respect and collectivism.",
+      "Treatment resistance."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Many Asian cultures: avoiding eye contact shows respect; collectivist decision-making is normative."
+  },
+  {
+    "id": "94",
+    "recall": "NATIVE AMERICANS SUICIDE",
+    "question": "Cultural factor contributing to elevated Native American suicide rates includes:",
+    "options": [
+      "Genetic impulsivity.",
+      "Worldview of death as natural/spiritual balance plus historical trauma.",
+      "Complete lack of stigma.",
+      "Religious prohibition of help-seeking."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Holistic nature-based cosmology combined with historical trauma (land loss, forced assimilation) increases risk. (CDC)"
+  },
+  {
+    "id": "95",
+    "recall": "CULTURAL COMPETENCE",
+    "question": "When assessing culturally specific behaviors like singing rituals before sleep, first step:",
+    "options": [
+      "Redirect to standard sleep hygiene.",
+      "Assess if behavior is culture-bound syndrome or normative ritual.",
+      "Discontinue ritual.",
+      "Provide CBT-I without addressing culture."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Cultural assessment precedes intervention; distinguish pathology from cultural practice."
+  },
+  {
+    "id": "96",
+    "recall": "PATIENT HAS RING",
+    "question": "Patient wears culturally significant ring; staff requests removal. PMHNP should:",
+    "options": [
+      "Remove per policy.",
+      "Lock in nurse station.",
+      "Educate staff about cultural significance.",
+      "Ask family to take home."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Respect culturally significant objects unless safety risk; education promotes cultural competence."
+  },
+  {
+    "id": "97",
+    "recall": "CHILD IS DYING",
+    "question": "When a child is actively dying, PMHNP should:",
+    "options": [
+      "Limit parental presence.",
+      "Allow parents to be with child.",
+      "Encourage parents to leave.",
+      "Move child to another room."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Family-centered palliative care: parental presence supports grieving and closure."
+  },
+  {
+    "id": "98",
+    "recall": "INTERPRETER",
+    "question": "Non-English-speaking patient presents with isolation. PMHNP should:",
+    "options": [
+      "Allow family to interpret.",
+      "Request certified interpreter.",
+      "Use yes/no questions only.",
+      "Observe without interview."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Certified interpreters ensure accuracy, confidentiality; family interpreters inappropriate per standards. (TJC)"
+  },
+  {
+    "id": "99",
+    "recall": "HISPANIC PATIENT LOST LOVED ONE",
+    "question": "Hispanic patient presents with stomachache after loss. PMHNP should:",
+    "options": [
+      "Order abdominal imaging.",
+      "Suspect malingering.",
+      "Validate somatic expression of grief.",
+      "Tell patient pain is unrelated."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Somatic grief expression culturally typical; assess for culture-bound syndromes (susto, ataque de nervios)."
+  },
+  {
+    "id": "100",
+    "recall": "NIGERIAN TEEN SOMATIC SYMPTOMS",
+    "question": "Nigerian teen with vague somatic complaints after immigration likely has:",
+    "options": [
+      "Factitious disorder.",
+      "Culture-bound syndrome.",
+      "Malingering.",
+      "Panic disorder."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Somatic presentations common in cultural transition; \"brain fag syndrome\" seen in West African contexts."
+  }
+]

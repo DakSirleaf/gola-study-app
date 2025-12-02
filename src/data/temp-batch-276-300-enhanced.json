@@ -1,0 +1,352 @@
+[
+  {
+    "id": "276",
+    "recall": "DISSEMINATED ENCEPHALOMYELITIS ASSESS ASYMMETRY",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 28-year-old patient presents to the emergency department with acute confusion, fever, and difficulty walking that developed over 48 hours. The patient reports a recent upper respiratory infection two weeks ago. The PMHNP on the consultation-liaison team is asked to evaluate the patient, who is being worked up for acute disseminated encephalomyelitis (ADEM). What should be the PMHNP's FIRST assessment priority?",
+    "options": [
+      "Assess for symmetrical deep tendon reflexes bilaterally",
+      "Assess for asymmetry in motor function or sensation",
+      "Evaluate for visual hallucinations using structured interview",
+      "Conduct cardiac auscultation for arrhythmias"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Acute disseminated encephalomyelitis (ADEM) is a monophasic autoimmune demyelinating disease of the central nervous system that typically follows viral infection or vaccination. The hallmark neurological finding is asymmetrical motor or sensory deficits due to multifocal CNS white matter lesions affecting different regions unequally. Option B is correct because detecting asymmetry in motor strength, sensation, or reflexes helps confirm ADEM and localizes CNS involvement. Option A is incorrect—symmetrical reflexes would suggest a systemic process rather than focal CNS demyelination. Option C is incorrect because visual hallucinations are not a primary feature of ADEM; visual deficits (optic neuritis) may occur but hallucinations suggest psychiatric or toxic etiology. Option D is incorrect as cardiac abnormalities are not characteristic of ADEM; neurological assessment takes priority. Early recognition of ADEM is critical as treatment with high-dose corticosteroids or IVIG can prevent permanent neurological damage. (Source: DSM-5-TR differentiates delirium from neurological disorders; APA Practice Guidelines emphasize medical workup before psychiatric diagnosis)"
+  },
+  {
+    "id": "277",
+    "recall": "MORO REFLEX DISAPPEARS 4 MONTHS",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP conducting a well-child developmental screening evaluates a 5-month-old infant brought by concerned parents reporting the baby 'startles excessively.' During the neurological examination, the PMHNP observes a persistent Moro (startle) reflex. The Moro reflex normally disappears by what age?",
+    "options": [
+      "1 month of age",
+      "2 months of age",
+      "4 months of age",
+      "8 months of age"
+    ],
+    "correctAnswer": 2,
+    "rationale": "The Moro reflex is a primitive reflex present at birth characterized by abduction and extension of arms followed by adduction in response to sudden head extension or loud noise. This reflex typically integrates and disappears by 3-4 months of age as the infant's neurological system matures and voluntary motor control develops. Option C is correct—persistence beyond 4 months suggests potential neurological abnormality requiring further evaluation. Option A is incorrect; at 1 month the Moro reflex should be fully present and robust. Option B is incorrect; at 2 months the reflex is still expected and normal. Option D is incorrect; by 8 months the absence of Moro reflex is well-established, and persistence would indicate significant developmental delay or neurological impairment (cerebral palsy, brain injury). PMHNPs must recognize primitive reflex integration milestones as part of comprehensive developmental assessment, particularly when evaluating children for neurodevelopmental disorders like autism spectrum disorder or intellectual disability. Persistent primitive reflexes warrant neurological referral and developmental intervention. (Source: CDC Developmental Milestones, ANA Standards for Child and Adolescent Psychiatric-Mental Health Nursing Practice)"
+  },
+  {
+    "id": "278",
+    "recall": "GRASP REFLEX 2 YEAR OLD ABNORMAL",
+    "domain": "Diagnosis and Treatment",
+    "question": "During a developmental assessment at an outpatient pediatric mental health clinic, a PMHNP evaluates a 2-year-old child referred for developmental concerns. When the PMHNP places a finger in the child's palm, the child exhibits a strong grasp reflex. What does this finding indicate?",
+    "options": [
+      "Normal developmental milestone appropriate for age",
+      "Sign of advanced motor development and giftedness",
+      "Neurological abnormality requiring comprehensive evaluation",
+      "Normal trauma response to unfamiliar clinical setting"
+    ],
+    "correctAnswer": 2,
+    "rationale": "The palmar grasp reflex is a primitive reflex present at birth that normally integrates and disappears by 5-6 months of age as cortical inhibition develops and voluntary hand control emerges. Option C is correct—persistence of grasp reflex in a 2-year-old (18 months beyond expected integration) indicates neurological abnormality such as cerebral palsy, developmental delay, or other CNS pathology requiring immediate pediatric neurology referral and developmental assessment. Option A is incorrect; this reflex should have disappeared over a year ago. Option B is incorrect; retained primitive reflexes never indicate giftedness—they always represent neurological dysfunction interfering with normal development. Option D is incorrect; primitive reflexes are involuntary brainstem-mediated responses unaffected by emotional state or environmental stress. The PMHNP must recognize that retained primitive reflexes are red flags for neurodevelopmental disorders and may co-occur with autism spectrum disorder, intellectual disability, or motor disorders. Comprehensive evaluation should include neuroimaging, genetic testing, and developmental assessment tools. (Source: DSM-5-TR diagnostic criteria for Neurodevelopmental Disorders; CDC's 'Learn the Signs. Act Early' developmental monitoring guidelines)"
+  },
+  {
+    "id": "279",
+    "recall": "ADHD PARENT ANXIOUS STOP TEACHING ADDRESS ANXIETY",
+    "domain": "Advanced Practice Skills",
+    "question": "A PMHNP is providing psychoeducation to the mother of a 7-year-old newly diagnosed with ADHD. While explaining stimulant medication side effects and behavioral management strategies, the PMHNP notices the mother becoming visibly anxious—fidgeting, avoiding eye contact, and asking the same questions repeatedly. What should the PMHNP do NEXT?",
+    "options": [
+      "Continue teaching all planned content to ensure comprehensive education",
+      "Stop teaching immediately and address the parent's anxiety",
+      "Increase the child's stimulant dose to reduce parental stress",
+      "Contact Child Protective Services regarding parental mental health concerns"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Therapeutic communication and patient-centered care require the PMHNP to recognize and respond to emotional states that interfere with learning. High anxiety activates the sympathetic nervous system, impairing attention, memory consolidation, and information processing. Option B is correct—stopping teaching to validate and address the mother's anxiety demonstrates therapeutic presence, builds trust, and creates optimal conditions for learning. The PMHNP should use anxiety-reduction techniques (deep breathing, normalization, breaking information into smaller chunks) before resuming education. Option A is incorrect because continuing despite visible anxiety violates patient-centered care principles and wastes time—the parent cannot effectively process or retain information in a high-anxiety state. Option C is absurd and unethical—the child's medication should never be adjusted based on parental stress. Option D is inappropriate and premature; parental anxiety during a challenging medical discussion does not indicate abuse or neglect. Effective psychoeducation requires assessing emotional readiness and adapting teaching pace to the learner's capacity. (Source: ANA Standards of Practice emphasize individualized, holistic care; health literacy research demonstrates anxiety impairs comprehension)"
+  },
+  {
+    "id": "280",
+    "recall": "CHILD EXCESS CALORIES STAFF DIETICIAN MANAGER",
+    "domain": "Advanced Practice Skills",
+    "question": "A PMHNP working in a residential psychiatric treatment facility for adolescents discovers that a 14-year-old patient with a history of obesity is consistently receiving excessive caloric portions at meals. Investigation reveals that staff members, trying to be kind, are giving the patient extra servings despite the established nutritional care plan. What should the PMHNP do?",
+    "options": [
+      "Ignore the situation as it reflects staff compassion",
+      "Report staff members directly to Human Resources for disciplinary action",
+      "Meet with the registered dietician and discuss the concern with the unit manager",
+      "Independently reduce the child's meal portions without consultation"
+    ],
+    "correctAnswer": 2,
+    "rationale": "This scenario involves a breach of the established treatment plan requiring interdisciplinary collaboration and systems-level correction. Option C is correct—meeting with the dietician ensures evidence-based nutritional planning, while discussing with the manager addresses staff education needs and policy enforcement without punitive action. This approach protects patient safety, maintains therapeutic milieu, and corrects the systemic issue. Option A is incorrect because well-intentioned actions that violate treatment plans harm patients—obesity in adolescents increases risk for diabetes, cardiovascular disease, and psychiatric comorbidities including depression. 'Kindness' that undermines medical care is negligent. Option B is incorrect because immediately escalating to HR is punitive without attempting education and process improvement first; this damages team relationships and bypasses the unit manager's supervisory role. Option D is incorrect and potentially dangerous—unilateral dietary changes without dietician consultation could cause nutritional deficiency or disordered eating. The PMHNP scope of practice includes team coordination and ensuring care plan adherence. (Source: ANA Standards emphasize collaboration; The Joint Commission requires interdisciplinary care coordination; Academy of Nutrition and Dietetics guidelines for pediatric obesity management)"
+  },
+  {
+    "id": "281",
+    "recall": "T TEST COMPARE MEANS TWO GROUPS",
+    "domain": "Scientific Foundation",
+    "question": "A PMHNP researcher is conducting a randomized controlled trial comparing cognitive-behavioral therapy (CBT) versus treatment-as-usual for adolescents with generalized anxiety disorder. The primary outcome is mean change in GAD-7 scores from baseline to 12 weeks. Which statistical test is most appropriate to compare the two groups?",
+    "options": [
+      "Independent samples t-test to compare means between the two groups",
+      "One-way ANOVA to compare three or more groups",
+      "Pearson correlation coefficient to measure relationship strength",
+      "Cronbach's alpha to evaluate scale reliability"
+    ],
+    "correctAnswer": 0,
+    "rationale": "The independent samples t-test is the appropriate parametric statistical test for comparing means of a continuous outcome variable (GAD-7 score change) between two independent groups (CBT vs. treatment-as-usual). Option A is correct because the research question asks whether mean anxiety reduction differs between two groups, which is precisely what a t-test evaluates. Option B is incorrect—one-way ANOVA is used when comparing means across three or more independent groups; using ANOVA for two groups is technically possible but unnecessarily complex and reduces statistical power. Option C is incorrect because Pearson correlation examines the linear relationship between two continuous variables (e.g., age and symptom severity), not group differences. Option D is incorrect because Cronbach's alpha assesses internal consistency reliability of multi-item scales, not group comparisons. PMHNPs engaged in evidence-based practice or research must understand fundamental statistical methods to critically appraise literature and contribute to psychiatric nursing science. For paired (dependent) samples comparing the same group at two time points, a paired t-test would be appropriate instead. (Source: Polit & Beck 'Nursing Research: Generating and Assessing Evidence for Nursing Practice'; APA Publication Manual statistical reporting guidelines)"
+  },
+  {
+    "id": "282",
+    "recall": "ANTIBIOTIC ANTIPSYCHOTIC INTERACTION DECREASE DOSE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 45-year-old patient with schizophrenia has been stable on olanzapine 20 mg daily for six months with good symptom control and no side effects. The patient develops a severe sinus infection and the primary care provider prescribes a 14-day course of ciprofloxacin. What should the PMHNP do regarding the antipsychotic medication?",
+    "options": [
+      "Increase olanzapine dose to maintain therapeutic levels",
+      "Decrease olanzapine dose temporarily to prevent toxicity",
+      "Discontinue ciprofloxacin and prescribe a different antibiotic",
+      "Continue both medications without any changes"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Ciprofloxacin is a moderate CYP1A2 inhibitor, and olanzapine is primarily metabolized by CYP1A2. When ciprofloxacin inhibits this enzyme, olanzapine metabolism decreases, causing serum levels to rise significantly (up to 30-40% increase), increasing risk of adverse effects including sedation, orthostatic hypotension, metabolic changes, and QTc prolongation. Option B is correct—proactively reducing olanzapine dose (typically by 25-30%) during the antibiotic course prevents toxicity while maintaining therapeutic efficacy. Option A is incorrect and dangerous—increasing the dose would cause severe toxicity when combined with a CYP1A2 inhibitor. Option C is incorrect because ciprofloxacin may be medically necessary for the infection, and the interaction can be managed through dose adjustment rather than changing antibiotics; additionally, PMHNPs should coordinate with but not override the primary care provider's infectious disease management. Option D is incorrect because failing to adjust for known drug interactions violates the standard of care and places the patient at unnecessary risk. After the antibiotic is completed, olanzapine should be returned to the original dose. Other strong CYP1A2 inhibitors include fluvoxamine and fluoroquinolones. (Source: Stahl's Essential Psychopharmacology Prescriber's Guide; FDA prescribing information for olanzapine; Flockhart's Drug Interaction Table)"
+  },
+  {
+    "id": "283",
+    "recall": "WORKING PHASE THERAPY IDENTIFY GOALS",
+    "domain": "Psychotherapy and Related Theories",
+    "question": "A PMHNP has been conducting weekly psychotherapy with a 32-year-old patient for three months. The therapeutic relationship is well-established, and the patient is actively engaged in treatment. The patient reports ongoing anxiety and insomnia despite initial progress. According to Peplau's phases of the nurse-patient relationship, what is the appropriate intervention during the working phase?",
+    "options": [
+      "Terminate therapy due to lack of sustained progress",
+      "Identify and refine treatment goals while implementing interventions to promote insight",
+      "Return to the orientation phase to re-establish the therapeutic contract",
+      "Immediately refer to another provider without further work"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Peplau's Interpersonal Relations Theory describes four phases of the therapeutic nurse-patient relationship: orientation, identification, exploitation (working), and resolution. The working (exploitation) phase is characterized by active problem-solving, goal achievement, and developing insight through interventions. Option B is correct—during the working phase, the PMHNP and patient collaboratively identify specific treatment goals (e.g., anxiety reduction, sleep hygiene), implement evidence-based interventions (CBT for anxiety, behavioral strategies for insomnia), and work toward insight and behavior change. Setbacks or ongoing symptoms are expected and require goal refinement, not termination. Option A is incorrect because premature termination due to incomplete progress violates therapeutic principles—the working phase often involves setbacks, resistance, and iterative goal adjustment. Three months of therapy is relatively brief for complex psychiatric conditions. Option C is incorrect because returning to orientation is unnecessary when therapeutic alliance is established; orientation involves introductions, establishing trust, and defining roles—already accomplished. Option D is incorrect and abandons the patient; referral should only occur if the PMHNP lacks competency for the condition or therapeutic impasse cannot be resolved. The working phase may last months to years depending on patient needs. (Source: Hildegard Peplau's 'Interpersonal Relations in Nursing'; ANA Standards for Psychiatric-Mental Health Nursing emphasize therapeutic use of self)"
+  },
+  {
+    "id": "284",
+    "recall": "IV DRUG USE COGNITIVE DECLINE HIV TEST",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 52-year-old patient presents to the outpatient mental health clinic with a six-month history of progressive memory problems, difficulty concentrating, and slowed thinking. The patient has a 20-year history of intravenous heroin use, currently in recovery for two years. What diagnostic test should the PMHNP prioritize?",
+    "options": [
+      "Non-contrast CT scan of the head",
+      "HIV antibody and viral load testing",
+      "Serum vitamin B12 and folate levels",
+      "Complete blood count with differential"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The combination of long-term IV drug use and progressive cognitive decline should immediately raise suspicion for HIV-associated neurocognitive disorder (HAND), a direct consequence of HIV infection of the central nervous system. Option B is correct—HIV testing is the priority because: (1) IV drug use is a major HIV transmission route; (2) HAND affects 40-50% of people with HIV and presents with executive dysfunction, memory impairment, and psychomotor slowing; (3) early HIV diagnosis enables antiretroviral therapy (ART) initiation, which can halt or reverse cognitive decline; (4) untreated HIV causes progressive neurodegeneration. Option A is incorrect as a first-line test—while CT can identify structural brain abnormalities (masses, bleeds, atrophy), it lacks sensitivity for early HIV-related changes and does not establish the underlying diagnosis. CT may be ordered after HIV testing. Option C is incorrect because although B12 deficiency causes cognitive impairment, it is less likely than HIV given the IV drug use history; B12 testing should be part of a comprehensive workup but is not the priority. Option D is incorrect because CBC might show HIV-related cytopenias but does not diagnose HIV; it is supplementary. PMHNPs must maintain high clinical suspicion for HIV in at-risk populations and integrate medical screening into psychiatric assessment. (Source: DSM-5-TR diagnostic criteria for Major/Mild Neurocognitive Disorder Due to HIV Infection; CDC HIV testing guidelines; APA Practice Guidelines for HIV/AIDS)"
+  },
+  {
+    "id": "285",
+    "recall": "ANTACIDS REDUCE ANTIPSYCHOTIC ABSORPTION 2 HOURS",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP is prescribing risperidone to a 38-year-old patient with schizophrenia who also takes over-the-counter antacids (calcium carbonate) for chronic heartburn. What patient education should the PMHNP provide regarding medication administration?",
+    "options": [
+      "Take antacids and risperidone together to improve absorption",
+      "Avoid taking antacids within 2 hours of taking risperidone",
+      "Double the risperidone dose to overcome the interaction",
+      "Discontinue antacids permanently while taking antipsychotics"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Antacids (calcium carbonate, aluminum hydroxide, magnesium hydroxide) increase gastric pH and can significantly reduce the absorption of certain antipsychotic medications through chelation and altered dissolution. Option B is correct—separating antacid administration from antipsychotic administration by at least 2 hours (preferably taking antipsychotics first, then antacids 2 hours later) prevents this pharmacokinetic interaction while allowing the patient to manage both conditions. This timing ensures the antipsychotic is absorbed in the small intestine before antacid effects occur. Option A is incorrect and dangerous—taking them together maximizes the negative interaction, reducing antipsychotic bioavailability by up to 30-50%, leading to subtherapeutic levels and psychotic symptom relapse. Option C is incorrect because arbitrarily increasing doses without monitoring is unsafe and does not address the absorption mechanism; unpredictable absorption could cause toxicity if the patient misses antacid doses. Option D is incorrect and unnecessary—antacids may be medically indicated for GERD or peptic ulcer disease; the interaction can be managed through timing rather than discontinuation. The PMHNP should also consider alternative GERD treatments (H2 blockers, PPIs) that do not interfere with antipsychotic absorption, or long-acting injectable antipsychotics that bypass GI absorption entirely. (Source: FDA prescribing information for oral antipsychotics; Stahl's Essential Psychopharmacology; pharmacokinetic drug interaction literature)"
+  },
+  {
+    "id": "286",
+    "recall": "75 YEAR OLD DISORIENTED HALLUCINATIONS UTI FIRST",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP in a skilled nursing facility is called to evaluate a 75-year-old resident with dementia who has suddenly become disoriented, is wandering the hallways at night, and reports seeing 'children playing in the room.' The patient has no recent medication changes. What should the PMHNP do FIRST?",
+    "options": [
+      "Increase the patient's antipsychotic medication dose",
+      "Order urinalysis and urine culture",
+      "Initiate treatment with an SSRI for new-onset psychosis",
+      "Begin comprehensive dementia staging with neuropsychological testing"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Acute changes in mental status in elderly patients should always prompt immediate evaluation for medical causes before attributing symptoms to psychiatric illness—this is a fundamental principle of psychiatric assessment. Option B is correct because urinary tract infection (UTI) is the most common cause of delirium in older adults, particularly those with pre-existing dementia. The sudden onset (wandering, disorientation, hallucinations) represents delirium superimposed on dementia. UTI in elderly patients often presents without classic symptoms (dysuria, fever) and manifests primarily as acute confusion. Urinalysis/culture confirms infection and guides antibiotic selection; treating the UTI typically resolves delirium within 24-48 hours. Option A is incorrect and dangerous—increasing antipsychotics for delirium caused by medical illness delays appropriate treatment, worsens confusion (anticholinergic effects), and increases fall risk and mortality. The FDA black box warning for antipsychotics in elderly dementia patients emphasizes using only after medical causes are excluded. Option C is incorrect because SSRIs do not treat delirium or acute psychosis and would not address the underlying medical condition. Option D is incorrect because neuropsychological testing is inappropriate during acute delirium and would not identify the reversible medical cause. The PMHNP must also assess for other delirium causes: medication effects, metabolic disturbances, hypoxia, stroke, or pain. (Source: DSM-5-TR diagnostic criteria for Delirium; American Geriatrics Society Beers Criteria; APA Practice Guidelines for delirium)"
+  },
+  {
+    "id": "287",
+    "recall": "GRIEF IDEALIZATION DEFENSE MECHANISM",
+    "domain": "Psychotherapy and Related Theories",
+    "question": "A 58-year-old female patient in grief counseling six months after her husband's death describes him as 'absolutely perfect, never did anything wrong, the most wonderful man who ever lived.' When the PMHNP gently explores the relationship, the patient becomes defensive and insists there were never any conflicts or difficulties in their 30-year marriage. What defense mechanism is the patient demonstrating?",
+    "options": [
+      "Projection—attributing unacceptable feelings to others",
+      "Idealization—attributing exaggerated positive qualities to manage loss",
+      "Intellectualization—using excessive reasoning to avoid emotions",
+      "Regression—returning to earlier developmental functioning"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Defense mechanisms are unconscious psychological processes that protect the ego from anxiety, and different defenses are common during grief and bereavement. Option B is correct—idealization involves attributing unrealistically positive, perfect qualities to another person, often to avoid ambivalent or painful feelings about the relationship. By viewing the deceased as flawless, the patient avoids confronting complicated feelings (anger, guilt, disappointment) that are normal in all relationships and particularly challenging to process after death. Idealization in grief temporarily protects against overwhelming emotional pain but can impede healthy grief resolution if persistent. Therapeutic intervention involves gentle reality testing and creating safe space to explore ambivalent feelings. Option A is incorrect—projection involves attributing one's own unacceptable thoughts or feelings to others (e.g., 'You're angry at me' when the person is actually angry). Option C is incorrect—intellectualization uses excessive abstract thinking to avoid emotional experience (e.g., lecturing about grief stages rather than feeling sadness). Option D is incorrect—regression involves reverting to childlike behaviors or earlier coping patterns (e.g., becoming dependent, throwing tantrums). All defense mechanisms exist on a continuum from adaptive to pathological. The PMHNP should recognize idealization as normal in early grief but address it if it prevents integration of loss. (Source: Freud's psychoanalytic theory; DSM-5-TR 'Defense Mechanisms' glossary; Worden's 'Grief Counseling and Grief Therapy'; Kübler-Ross grief framework)"
+  },
+  {
+    "id": "288",
+    "recall": "FOSTER CARE MINIMAL EMOTION RAD",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 4-year-old child recently placed in foster care is brought to the PMHNP for evaluation. The foster mother reports the child shows minimal emotional expression, rarely smiles, does not seek comfort when distressed, and shows limited interest in food or play. The child's history includes severe neglect during the first two years of life with multiple caregiver changes. What is the most likely diagnosis?",
+    "options": [
+      "Autism spectrum disorder",
+      "Reactive attachment disorder",
+      "Separation anxiety disorder",
+      "Posttraumatic stress disorder"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Reactive attachment disorder (RAD) is a trauma and stressor-related disorder resulting from severe social neglect and absence of adequate caregiving during critical early developmental periods (before age 5). Option B is correct because the clinical presentation matches DSM-5-TR criteria for RAD: (1) consistent pattern of inhibited, emotionally withdrawn behavior toward caregivers (minimal emotional expression, not seeking comfort); (2) persistent social and emotional disturbance (limited positive affect, unexplained irritability); (3) history of severe insufficient care (neglect, multiple caregiver changes); (4) symptoms present before age 5. The limited interest in food and play reflects the pervasive emotional withdrawal characteristic of RAD. Option A is incorrect—while autism involves social communication deficits and restricted interests, the history of severe early neglect and recent onset in foster care points to RAD; autism symptoms are present from early development regardless of caregiving quality, and children with autism typically have normal attachment to caregivers when given opportunity. Option C is incorrect—separation anxiety involves excessive distress when separated from attachment figures, not emotional withdrawal and inability to form attachments. Option D is incorrect—while the child likely experienced trauma, PTSD presents with intrusive symptoms (nightmares, flashbacks), avoidance, hyperarousal, and negative mood changes, not the attachment-specific deficits seen here. Treatment for RAD focuses on stable, nurturing caregiving and trauma-informed attachment-based interventions. (Source: DSM-5-TR diagnostic criteria for Reactive Attachment Disorder; AAP clinical report on RAD; trauma-informed care guidelines)"
+  },
+  {
+    "id": "289",
+    "recall": "AUTISM MIRROR NEURONS IMPAIRED",
+    "domain": "Scientific Foundation",
+    "question": "A PMHNP is conducting a developmental evaluation of a 5-year-old child with autism spectrum disorder. The parents report the child has difficulty understanding others' emotions and imitating social behaviors. What neurobiological mechanism is hypothesized to contribute to these social cognition deficits in autism?",
+    "options": [
+      "Excessive serotonin production in the raphe nuclei",
+      "Impaired mirror neuron system activity",
+      "Decreased dopamine in the mesolimbic pathway",
+      "Elevated oxytocin receptor expression"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The mirror neuron system is a network of neurons that activate both when an individual performs an action and when they observe the same action performed by others. This system is theorized to underlie social cognition, imitation, empathy, and theory of mind—all areas of deficit in autism spectrum disorder. Option B is correct because research using fMRI and EEG studies has demonstrated reduced mirror neuron activity in individuals with autism, particularly in regions involved in imitation, emotion recognition, and intention understanding (inferior frontal gyrus, inferior parietal lobule). This 'broken mirror' hypothesis suggests impaired mirror neuron function contributes to difficulty understanding others' perspectives and imitating social behaviors. Option A is incorrect—while some studies show elevated serotonin in autism, this relates more to repetitive behaviors and anxiety rather than social cognition deficits. Option C is incorrect—dopamine dysregulation is associated with reward processing and motivation but is not the primary mechanism for social cognition deficits in autism; low dopamine is more characteristic of Parkinson's disease and depression. Option D is incorrect—individuals with autism often have reduced (not elevated) oxytocin signaling; oxytocin is prosocial and enhances social bonding, so decreased levels would worsen social deficits. Intranasal oxytocin is being researched as a potential autism treatment. Understanding neurobiological mechanisms helps PMHNPs provide accurate psychoeducation and appreciate the neurodevelopmental basis of autism. (Source: Neuroscience research on mirror neurons and autism; DSM-5-TR neurodevelopmental disorder etiology; Stahl's Essential Psychopharmacology)"
+  },
+  {
+    "id": "290",
+    "recall": "OSTEOPOROSIS PREVENTION WEIGHT BEARING EXERCISE",
+    "domain": "Advanced Practice Skills",
+    "question": "A 55-year-old female patient taking long-term valproic acid for bipolar disorder expresses concerns about bone health, as her mother was recently diagnosed with osteoporosis. What health promotion recommendation should the PMHNP provide to reduce osteoporosis risk?",
+    "options": [
+      "Avoid all weight-bearing exercise to prevent fractures",
+      "Increase caffeine intake to stimulate bone metabolism",
+      "Engage in regular weight-bearing exercise, ensure adequate calcium and vitamin D intake, and avoid smoking",
+      "Discontinue calcium supplementation as it is unnecessary"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Osteoporosis prevention is critical for psychiatric patients as many psychotropic medications (anticonvulsants, SSRIs, antipsychotics) increase fracture risk through various mechanisms including reduced bone mineral density, sedation, orthostatic hypotension, and falls. Option C is correct and represents evidence-based osteoporosis prevention: (1) weight-bearing exercise (walking, resistance training) stimulates osteoblast activity and increases bone density; (2) adequate calcium (1000-1200 mg daily) and vitamin D (800-1000 IU daily) are essential for bone mineralization; (3) smoking cessation is crucial as smoking accelerates bone loss through multiple mechanisms. Additionally, the PMHNP should monitor vitamin D levels, consider DEXA scan screening, and be aware that valproic acid interferes with vitamin D metabolism, further increasing osteoporosis risk. Option A is dangerously incorrect—weight-bearing exercise strengthens bones and prevents osteoporosis; avoiding exercise increases bone loss and fracture risk. Option B is incorrect—excessive caffeine (>3 cups coffee daily) increases calcium excretion and bone loss; moderation is recommended. Option D is incorrect and harmful—calcium is essential for bone health, especially in patients on bone-depleting medications. The PMHNP's scope includes health promotion, medication side effect management, and preventing medical comorbidities. (Source: National Osteoporosis Foundation guidelines; FDA warnings on psychotropics and bone health; ANA Standards emphasize holistic health promotion)"
+  },
+  {
+    "id": "291",
+    "recall": "FRONTAL LOBE INJURY INAPPROPRIATE SOCIAL BEHAVIOR",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 42-year-old patient with a history of traumatic brain injury from a motor vehicle accident sustained significant frontal lobe damage. The patient is referred to the PMHNP for ongoing behavioral management. What symptom is the patient MOST likely to exhibit?",
+    "options": [
+      "Persistent auditory hallucinations commanding harm",
+      "Inappropriate social behavior and poor impulse control",
+      "Progressive bilateral vision loss",
+      "Gait ataxia and coordination problems"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The frontal lobes, particularly the prefrontal cortex, are responsible for executive functions including impulse control, social judgment, emotional regulation, planning, and inhibition of inappropriate behaviors. Damage to this region produces a characteristic syndrome of behavioral and personality changes. Option B is correct—frontal lobe injury typically manifests as disinhibition, inappropriate social comments, impulsivity, poor judgment, emotional lability, and personality changes (irritability, apathy). Patients may make offensive remarks, violate social norms, engage in risky behaviors, or show reduced empathy—sometimes called 'frontal lobe syndrome' or 'pseudopsychopathic' personality. The classic historical case is Phineas Gage, whose frontal lobe injury caused dramatic personality changes. Option A is incorrect—auditory hallucinations originate from temporal lobe pathology or dopaminergic dysregulation (psychotic disorders), not frontal injury. Frontal damage may cause executive dysfunction but not hallucinations. Option C is incorrect—vision loss results from occipital lobe damage or optic pathway lesions, not frontal lobe injury. Option D is incorrect—ataxia and coordination problems result from cerebellar damage, not frontal lobe injury. The PMHNP managing frontal lobe injury should implement behavioral strategies, environmental modifications, and potentially medications (SSRIs for emotional lability, stimulants for apathy) while setting realistic expectations for recovery. (Source: Neuropsychology literature on frontal lobe syndromes; DSM-5-TR 'Personality Change Due to Another Medical Condition'; brain-behavior relationships)"
+  },
+  {
+    "id": "292",
+    "recall": "MENTAL HEALTH BUSINESS PRIORITIZE QUALITY",
+    "domain": "Advanced Practice Skills",
+    "question": "A PMHNP is establishing a private outpatient psychiatric practice and must make decisions about business operations, scheduling, and service delivery. What should be the PMHNP's primary priority when developing the practice model?",
+    "options": [
+      "Maximizing the quantity of patient visits per day to increase revenue",
+      "Ensuring high-quality, evidence-based care delivery and patient safety",
+      "Minimizing documentation time to see more patients",
+      "Avoiding collaboration with other providers to maintain autonomy"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The ANA Code of Ethics and Standards of Practice establish that the patient's wellbeing and safety are the primary commitments of nursing practice, superseding business or financial considerations. Option B is correct—quality of care must be the foundation of any psychiatric practice, including: evidence-based treatment, adequate visit length for comprehensive assessment, medication safety monitoring, therapeutic relationship development, appropriate documentation, and coordination of care. High-quality care drives patient outcomes, professional satisfaction, and sustainable practice growth through reputation and retention. Option A is incorrect and violates ethical practice—prioritizing quantity over quality leads to rushed assessments, medication errors, missed diagnoses, poor therapeutic alliance, burnout, and malpractice risk. While financial viability is necessary, it must not compromise care quality. The 'hamster wheel' model of brief medication checks without comprehensive care is professionally unfulfilling and clinically inadequate. Option C is incorrect—thorough documentation is legally required, protects against malpractice claims, and ensures continuity of care; rushing documentation creates liability and fragments care. Option D is incorrect—collaboration with therapists, primary care, and specialists improves outcomes and is expected practice; autonomy does not mean isolation. Successful psychiatric practice balances quality care, ethical standards, financial sustainability, and professional satisfaction. (Source: ANA Code of Ethics Provision 1 'patient as primary commitment'; ANA Standards of Psychiatric-Mental Health Nursing Practice; AANP quality improvement guidelines)"
+  },
+  {
+    "id": "293",
+    "recall": "INCAPACITATED NO FAMILY ETHICS COMMITTEE",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A PMHNP is treating a 68-year-old patient with severe dementia and psychosis who lacks decision-making capacity. The patient has no living family members, no advance directives, and no designated healthcare proxy. The treatment team disagrees about initiating antipsychotic medication given the FDA black box warning. What should the PMHNP do?",
+    "options": [
+      "Make treatment decisions independently based on clinical judgment",
+      "Consult the hospital ethics committee for guidance",
+      "Assign a family friend as guardian without legal approval",
+      "Begin antipsychotic treatment without any consent process"
+    ],
+    "correctAnswer": 1,
+    "rationale": "When patients lack decision-making capacity and have no surrogate decision-maker, complex ethical and legal questions arise regarding consent, beneficence, and autonomy. Option B is correct—ethics committees provide structured interdisciplinary review of ethically challenging cases, offering guidance on surrogate decision-making, capacity assessment, treatment appropriateness, and legal options (court-appointed guardianship). Ethics consultation ensures the patient's best interests are protected while navigating conflicting clinical opinions and balancing benefits versus risks of treatment. This demonstrates ethical practice and professional responsibility. Option A is incorrect and potentially illegal—PMHNPs cannot unilaterally make major treatment decisions for incapacitated patients without proper consent; this violates patient autonomy and informed consent requirements. Even in emergencies, proper documentation and justification are required. Option C is incorrect and illegal—only courts can appoint legal guardians; healthcare providers cannot informally designate decision-makers. Friends may provide collateral information but have no legal authority unless court-appointed. Option D is incorrect and constitutes battery—administering psychotropic medication without informed consent (from patient or legal surrogate) violates patient rights except in psychiatric emergencies posing imminent danger. Given the controversy around antipsychotics in dementia (increased mortality risk), pursuing guardianship or ethics review is appropriate rather than rushing treatment. State laws vary on emergency treatment and surrogate hierarchies. (Source: ANA Code of Ethics Provision 1.4 on patient rights; informed consent legal requirements; bioethics principles of autonomy, beneficence, non-maleficence)"
+  },
+  {
+    "id": "294",
+    "recall": "CHILD BIPOLAR PSYCHOTHERAPY FIRST LINE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 10-year-old child presents with symptoms suggestive of bipolar disorder, including mood dysregulation, irritability, and periods of decreased need for sleep. The parents are seeking treatment recommendations. What should be the FIRST-line treatment approach?",
+    "options": [
+      "High-dose selective serotonin reuptake inhibitor (SSRI) monotherapy",
+      "Immediate initiation of lithium or valproic acid",
+      "Evidence-based psychotherapy (family-focused therapy, CBT) with close monitoring before medication",
+      "Stimulant medication for energy dysregulation"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Evidence-based guidelines for pediatric bipolar disorder emphasize psychosocial interventions as foundational treatment, with pharmacotherapy reserved for moderate-to-severe presentations or inadequate response to therapy. Option C is correct—psychotherapy should be first-line for children with bipolar symptoms because: (1) family-focused therapy (FFT) and cognitive-behavioral therapy have demonstrated efficacy for mood regulation and family functioning; (2) pediatric bipolar diagnosis is complex and requires careful longitudinal assessment; (3) mood stabilizers carry significant risks in developing children (metabolic effects, hepatotoxicity, teratogenicity concerns for future); (4) psychotherapy addresses family dynamics, emotion regulation skills, and psychoeducation without medication risks. Medication is added if symptoms are severe, impairing functioning, or unresponsive to therapy. Option A is incorrect and dangerous—SSRIs alone can trigger manic episodes in bipolar disorder and are contraindicated as monotherapy; they may be used cautiously with mood stabilizers for bipolar depression but not first-line in children. Option B is incorrect—while mood stabilizers are appropriate for confirmed moderate-severe pediatric bipolar disorder, immediately jumping to pharmacotherapy without attempting therapy violates the principle of least restrictive intervention in children. Lithium and valproate require extensive monitoring (levels, metabolic panels, thyroid, liver function). Option D is incorrect—stimulants treat ADHD, not bipolar disorder, and may worsen mood dysregulation or trigger mania. (Source: APA Practice Guidelines for Bipolar Disorder; AACAP Practice Parameters for Pediatric Bipolar Disorder; American Academy of Pediatrics psychopharmacology guidelines)"
+  },
+  {
+    "id": "295",
+    "recall": "IMMIGRANT LANGUAGE BARRIER TRAINED INTERPRETER",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A newly immigrated 35-year-old patient from Somalia who speaks minimal English presents to the mental health clinic with anxiety symptoms. The patient is accompanied by her teenage daughter who offers to interpret. What should the PMHNP do?",
+    "options": [
+      "Speak more loudly and slowly in English",
+      "Accept the daughter's offer to interpret to expedite the visit",
+      "Request a trained medical interpreter, either in-person or via telephone/video",
+      "Provide only written instructions in English for the patient to read"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Title VI of the Civil Rights Act and The Joint Commission standards mandate providing language access services to patients with limited English proficiency (LEP) to ensure equal access to healthcare and patient safety. Option C is correct—professional medical interpreters are trained in medical terminology, cultural mediation, confidentiality, and impartiality, ensuring accurate communication and culturally appropriate care. They prevent miscommunication that could lead to misdiagnosis, medication errors, or poor treatment adherence. Qualified interpreters can be accessed in-person, by telephone, or video and must be used for all clinical encounters with LEP patients. Option A is incorrect and offensive—speaking loudly does not overcome language barriers and suggests cultural insensitivity. The patient needs translation, not amplification. Option B is incorrect and violates standards of care—using family members, especially children, as interpreters creates multiple problems: (1) family members lack medical training and may mistranslate; (2) confidentiality is compromised—psychiatric patients may not disclose sensitive information (trauma, abuse, substance use) with family present; (3) role reversal places inappropriate burden on children; (4) family members may filter or edit information based on their own perspectives or shame. Option D is incorrect because written materials require literacy in English, which many LEP patients lack; written instructions do not enable therapeutic dialogue or assessment. Healthcare organizations must provide free interpreter services; cost is not an excuse. (Source: Title VI Civil Rights Act; TJC language access standards; ANA Standards emphasize culturally competent care; CLAS Standards for culturally and linguistically appropriate services)"
+  },
+  {
+    "id": "296",
+    "recall": "ALZHEIMER EARLIEST SIGN MEMORY IMPAIRMENT",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP is conducting a cognitive assessment of a 72-year-old patient whose adult children report concerns about forgetfulness over the past year. The patient has no history of psychiatric illness. What is typically the earliest clinical sign of Alzheimer's disease?",
+    "options": [
+      "Visual or auditory hallucinations",
+      "Progressive motor decline and rigidity",
+      "Short-term memory impairment affecting daily functioning",
+      "Expressive aphasia and language production deficits"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Alzheimer's disease is a progressive neurodegenerative disorder characterized by accumulation of beta-amyloid plaques and tau protein tangles, beginning in the hippocampus and entorhinal cortex—brain regions critical for memory formation. Option C is correct—the earliest and most consistent symptom of Alzheimer's disease is short-term (recent) memory impairment, particularly for new information and recent events. Patients forget recent conversations, misplace items, repeat questions, and have difficulty learning new information, while remote (long-term) memories remain relatively preserved initially. This memory loss progresses to interfere with daily functioning (managing finances, medications, appointments), distinguishing it from normal age-related forgetfulness. The DSM-5-TR criteria for Major Neurocognitive Disorder due to Alzheimer's require insidious onset and gradual cognitive decline, with learning and memory as the predominant domains affected. Option A is incorrect—hallucinations occur in later-stage Alzheimer's or suggest Lewy body dementia, where visual hallucinations are an early core feature. Option B is incorrect—motor decline and rigidity are characteristic of Parkinson's disease dementia or frontotemporal dementia, not Alzheimer's. Alzheimer's patients maintain motor function until advanced stages. Option D is incorrect—language deficits (anomia, word-finding difficulty) occur in Alzheimer's but are typically not the earliest symptom; they emerge as the disease progresses to temporal and parietal regions. Primary progressive aphasia represents a distinct frontotemporal dementia variant. Early detection enables treatment with cholinesterase inhibitors (donepezil) or NMDA antagonists (memantine) that may slow progression. (Source: DSM-5-TR diagnostic criteria for Neurocognitive Disorder Due to Alzheimer's Disease; Alzheimer's Association clinical guidelines; NIA-AA research framework)"
+  },
+  {
+    "id": "297",
+    "recall": "MALPRACTICE CASE EHR DOCUMENTATION EXAMINED",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A PMHNP is named as a defendant in a malpractice lawsuit alleging failure to assess suicide risk before a patient's suicide attempt. During the legal discovery process, what documentation will be most closely examined as evidence of the care provided?",
+    "options": [
+      "The PMHNP's verbal recollection of the visit during deposition",
+      "The electronic health record (EHR) documentation from the visit",
+      "The patient's own beliefs about what was discussed",
+      "The PMHNP's personal notes kept at home"
+    ],
+    "correctAnswer": 1,
+    "rationale": "In malpractice litigation, the medical record serves as the primary legal evidence of care provided, clinical decision-making, and fulfillment of the standard of care. Option B is correct—the EHR documentation is the definitive legal record that will be scrutinized by plaintiff attorneys, defense attorneys, and expert witnesses to determine whether appropriate assessment, diagnosis, treatment, and documentation occurred. The legal principle is 'if it wasn't documented, it wasn't done.' Thorough EHR documentation of suicide risk assessment (including specific questions asked, patient responses, risk factors evaluated, protective factors identified, clinical judgment, and safety planning) provides legal protection by demonstrating adherence to standard of care. Option A is incorrect—while verbal testimony during deposition is part of discovery, memories fade and can be challenged; the contemporaneous written record carries far more weight than recollection months or years later. Saying 'I always assess suicide risk' without documentation is legally insufficient. Option C is incorrect—patient beliefs may be considered but do not establish what clinical assessment occurred; patients may not remember or accurately report clinical discussions. Option D is incorrect and problematic—personal notes kept outside the official medical record are discoverable in litigation and may create inconsistencies or suggest attempt to hide information; all clinical documentation should be in the EHR. The PMHNP must maintain complete, accurate, timely documentation including assessment findings, clinical reasoning, differential diagnosis, treatment plan, patient education, and follow-up plans. Risk management principle: 'Document to communicate and protect.' (Source: Medical malpractice legal standards; ANA documentation guidelines; TJC medical record requirements; PMHNP risk management best practices)"
+  },
+  {
+    "id": "298",
+    "recall": "DIABETIC NEUROPATHIC PAIN GABAPENTIN",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 60-year-old patient with type 2 diabetes and major depressive disorder reports burning, tingling pain in both feet that worsens at night. Neurological examination confirms decreased sensation and diminished ankle reflexes. The primary care provider diagnosed diabetic peripheral neuropathy. Which medication should the PMHNP consider as first-line treatment for neuropathic pain?",
+    "options": [
+      "Fluoxetine (Prozac) 20 mg daily",
+      "Gabapentin (Neurontin) starting at 300 mg and titrating up",
+      "Haloperidol (Haldol) 5 mg twice daily",
+      "Diphenhydramine (Benadryl) 50 mg at bedtime"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Diabetic peripheral neuropathy is a common complication of diabetes causing neuropathic pain due to nerve damage from chronic hyperglycemia. Neuropathic pain requires medications that modulate neural pain signaling rather than traditional analgesics. Option B is correct—gabapentin (and pregabalin) are first-line FDA-approved treatments for diabetic neuropathic pain. Gabapentin binds to voltage-gated calcium channels (alpha-2-delta subunit), reducing neurotransmitter release and decreasing pain signal transmission. Starting dose is typically 300 mg daily, titrated to 900-3600 mg/day in divided doses based on efficacy and tolerability. Common side effects include sedation and dizziness; dose reduction is needed in renal impairment. Other first-line options include duloxetine (SNRI with FDA approval for diabetic neuropathy) or tricyclic antidepressants (amitriptyline, nortriptyline). Option A is incorrect—while duloxetine (SNRI) is effective for neuropathic pain, fluoxetine (SSRI) lacks efficacy for pain; SSRIs selectively inhibit serotonin reuptake without the norepinephrine activity needed for pain modulation. Option C is incorrect and inappropriate—haloperidol is an antipsychotic for psychosis, not pain; it would not relieve neuropathic pain and causes significant side effects (EPS, sedation, metabolic effects). Option D is incorrect—diphenhydramine is an antihistamine for allergies/sleep with no mechanism of action for neuropathic pain; it may worsen cognition in older adults (anticholinergic effects) and should be avoided per Beers Criteria. The PMHNP should also ensure optimal diabetes management and assess for depression, which frequently co-occurs with chronic pain. (Source: FDA-approved indications for gabapentin; ADA guidelines for diabetic neuropathy management; Stahl's Essential Psychopharmacology; pain management guidelines)"
+  },
+  {
+    "id": "299",
+    "recall": "STAFF READINESS FOR CHANGE WRITTEN SURVEYS",
+    "domain": "Advanced Practice Skills",
+    "question": "A PMHNP has been appointed to lead implementation of a new trauma-informed care initiative across a large psychiatric hospital. Before developing the implementation plan, the PMHNP wants to assess staff readiness for this organizational change. What is the most effective method to assess staff readiness?",
+    "options": [
+      "Assume all staff are ready and proceed with implementation",
+      "Distribute anonymous written surveys assessing attitudes, knowledge, and perceived barriers to change",
+      "Mandate immediate adoption of new protocols without assessment",
+      "Dismiss or transfer staff who express concerns about the change"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Organizational change management theory (Lewin's Change Theory, Kotter's 8-Step Process, ADKAR model) emphasizes that successful change requires assessing readiness, identifying barriers, and addressing resistance before implementation. Option B is correct—anonymous written surveys are an evidence-based tool for assessing readiness for change by measuring: (1) staff knowledge about trauma-informed care; (2) attitudes and beliefs about the change; (3) perceived barriers (time, resources, training needs); (4) organizational culture and leadership support; (5) staff engagement and buy-in. Survey data identifies knowledge gaps requiring education, surfaces concerns to address proactively, and establishes baseline measures for evaluating implementation success. Anonymity encourages honest feedback without fear of repercussion. The PMHNP can use validated instruments like the Organizational Readiness for Implementing Change (ORIC) scale. Option A is incorrect—assuming readiness without assessment leads to implementation failure; unaddressed barriers, inadequate training, and staff resistance undermine change initiatives. Assessment is a critical first step. Option C is incorrect—forcing change without preparation causes staff burnout, poor fidelity to new practices, and passive resistance. Sustainable change requires stakeholder engagement and addressing concerns. Option D is incorrect and creates hostile work environment—dismissing staff for expressing legitimate concerns violates principles of participatory change management and psychological safety. Concerns should be explored and addressed through dialogue, education, and support. Effective change leadership involves assessment, communication, education, stakeholder involvement, and iterative adjustment. (Source: Change management theories; TJC standards for organizational change; IHI quality improvement methodology; ANA leadership competencies)"
+  },
+  {
+    "id": "300",
+    "recall": "NMS FROM RISPERDAL AVOID ZYPREXA",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 35-year-old patient with schizophrenia previously developed neuroleptic malignant syndrome (NMS) while taking risperidone (Risperdal), which was immediately discontinued. The patient's psychotic symptoms are now re-emerging and require antipsychotic treatment. Which antipsychotic should the PMHNP avoid due to increased risk of recurrent NMS?",
+    "options": [
+      "Aripiprazole (Abilify)",
+      "Olanzapine (Zyprexa)",
+      "Clozapine (Clozaril)",
+      "Lurasidone (Latuda)"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Neuroleptic malignant syndrome (NMS) is a rare but life-threatening reaction to antipsychotic medications characterized by hyperthermia, muscle rigidity, autonomic instability, and altered mental status. Patients who have experienced NMS are at elevated risk for recurrence, particularly with structurally similar antipsychotics or those with similar receptor binding profiles. Option B is correct—olanzapine should be avoided because it is structurally and pharmacologically similar to risperidone (both are high-affinity D2 antagonists), creating higher risk of NMS recurrence. Additionally, olanzapine has been associated with relatively higher NMS rates compared to some other second-generation antipsychotics. If antipsychotic treatment is necessary post-NMS, strategies include: (1) waiting at least 2 weeks after NMS resolution; (2) selecting an antipsychotic with different structure and lower D2 affinity (aripiprazole as partial agonist, quetiapine as loose D2 binding, clozapine); (3) starting with very low doses and slow titration; (4) close monitoring for early NMS signs. Option A (aripiprazole) is a safer choice—it is a D2 partial agonist rather than antagonist, with lower NMS risk. Option C (clozapine) may be appropriate despite NMS risk because its unique efficacy for treatment-resistant schizophrenia and relatively lower D2 affinity; however, it requires intensive monitoring (absolute neutrophil count, metabolic effects). Option D (lurasidone) has different receptor profile than risperidone and may be reasonable alternative. The PMHNP must weigh NMS recurrence risk against need for antipsychotic treatment, educate patient/family about NMS warning signs (fever, rigidity, confusion), and monitor CK, vital signs, and mental status closely. (Source: Stahl's Essential Psychopharmacology; FDA warnings on NMS; APA Practice Guidelines for Schizophrenia; psychopharmacology literature on NMS risk factors)"
+  }
+]

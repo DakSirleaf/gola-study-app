@@ -1,0 +1,324 @@
+[
+  {
+    "id": "351",
+    "recall": "SNIFFING ACETONE SEND ER TOXIC",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 16-year-old male is brought to the outpatient psychiatric clinic by his mother after she found him in his room appearing disoriented and stating he feels \"funny\" and dizzy. She reports finding empty nail polish remover containers (acetone) in his room and suspects inhalant use. He admits to sniffing acetone approximately 30 minutes ago. On examination, he appears lethargic with slurred speech, mild tachycardia (HR 110), and slight ataxia. What is the MOST appropriate immediate action by the PMHNP?",
+    "options": [
+      "Provide oral hydration and monitor vital signs in the clinic for 2 hours",
+      "Schedule outpatient substance abuse counseling and discharge home with parent",
+      "Refer to the emergency department immediately for toxicology evaluation",
+      "Initiate outpatient treatment with an SSRI for underlying depression"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Acetone inhalation is a medical emergency requiring immediate emergency department evaluation. Volatile solvents like acetone can cause CNS depression, cardiac arrhythmias, respiratory depression, hepatotoxicity, renal damage, and sudden sniffing death syndrome due to myocardial sensitization. Option C is correct because acute inhalant toxicity requires emergency medical assessment, cardiac monitoring, and supportive care beyond outpatient capabilities. Option A is inadequate—oral fluids do not address potential cardiac, respiratory, or metabolic complications requiring hospital-level monitoring. Option B delays necessary medical intervention and places the patient at risk for life-threatening complications. Option D addresses a potential underlying condition but ignores the acute medical emergency. The American Academy of Pediatrics and SAMHSA guidelines emphasize that acute inhalant intoxication requires emergency medical evaluation to prevent mortality. Outpatient psychiatric providers must recognize medical emergencies and activate appropriate emergency care. (Sources: SAMHSA Treatment Improvement Protocol 45: Detoxification and Substance Abuse Treatment; DSM-5-TR Inhalant Intoxication; Emergency Medicine Guidelines for Volatile Substance Toxicity)"
+  },
+  {
+    "id": "352",
+    "recall": "DECREASED LIBIDO CHECK TESTOSTERONE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 42-year-old male patient presents to the PMHNP with chief complaint of progressively decreased sexual desire over the past 6 months, causing significant distress in his marriage. He denies depressive symptoms, reports normal sleep and energy levels, and has no history of psychiatric illness. He takes no medications and has no chronic medical conditions. His mental status exam is unremarkable. Before diagnosing a primary psychiatric condition, which laboratory test should the PMHNP order FIRST to rule out a common physiological cause?",
+    "options": [
+      "Morning cortisol level to assess for adrenal insufficiency",
+      "Total and free testosterone levels",
+      "Serum progesterone level",
+      "Serum potassium and comprehensive metabolic panel"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Testosterone deficiency (hypogonadism) is a common and treatable medical cause of decreased libido in men that must be ruled out before diagnosing a psychiatric sexual dysfunction disorder. Option B is correct because total and free testosterone levels drawn in the morning (when levels peak) are the appropriate first-line screening tests for male hypogonadism, which affects 20-40% of men over age 40. Low testosterone presents with decreased libido, erectile dysfunction, fatigue, and mood changes. Option A is incorrect—while adrenal insufficiency can affect libido, it typically presents with fatigue, weight loss, hypotension, and hyperpigmentation, which this patient lacks. Option C is incorrect—progesterone is not a primary sex hormone in males and is not routinely assessed for libido concerns. Option D is incorrect—while metabolic panels are part of comprehensive workup, they do not directly assess the most common hormonal cause of decreased male libido. The Endocrine Society Clinical Practice Guidelines recommend testosterone screening for men presenting with sexual dysfunction symptoms. PMHNPs must rule out medical causes before diagnosing psychiatric sexual disorders per DSM-5-TR criteria. (Sources: DSM-5-TR Sexual Dysfunctions; Endocrine Society Clinical Practice Guidelines for Testosterone Therapy; APA Practice Guidelines for Assessment of Sexual Dysfunction)"
+  },
+  {
+    "id": "353",
+    "recall": "KAVA KAVA REDUCES LEVODOPA EFFECTIVENESS",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 68-year-old male with Parkinson's disease controlled on levodopa/carbidopa presents to the PMHNP for anxiety management. He reports taking an herbal supplement recommended by a friend to help with stress. After starting the supplement 3 weeks ago, he has noticed worsening tremor, increased rigidity, and decreased mobility despite adherence to his Parkinson's medication regimen. His neurologist has ruled out disease progression. Which herbal supplement is MOST likely interfering with his levodopa therapy?",
+    "options": [
+      "Ginseng (Panax ginseng)",
+      "Kava kava (Piper methysticum)",
+      "St. John's Wort (Hypericum perforatum)",
+      "Valerian root (Valeriana officinalis)"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Kava kava antagonizes dopamine receptors and can significantly reduce the effectiveness of levodopa therapy, causing worsening of Parkinsonian symptoms. Option B is correct because kava kava contains kavalactones that have dopamine antagonist properties, directly counteracting levodopa's dopaminergic effects in the nigrostriatal pathway. This interaction can manifest as increased tremor, rigidity, bradykinesia, and motor fluctuations. Option A is incorrect—ginseng does not have significant dopamine antagonist properties, though it may interact with other medications through CYP450 effects. Option C is incorrect—St. John's Wort is a CYP3A4 inducer that can reduce levels of many medications but does not directly antagonize dopamine receptors or significantly affect levodopa. Option D is incorrect—valerian root is a GABAergic herb that may cause sedation but does not antagonize dopaminergic pathways. PMHNPs must obtain comprehensive herbal supplement histories and educate patients with Parkinson's disease about dopamine-antagonizing substances. The American Parkinson Disease Association and FDA warn against kava kava use in Parkinson's patients. (Sources: FDA MedWatch Safety Alerts; Stahl's Essential Psychopharmacology—Dopamine Pathways; American Parkinson Disease Association Herbal Supplement Guidelines; Natural Medicines Database—Kava-Levodopa Interaction)"
+  },
+  {
+    "id": "354",
+    "recall": "MOOD STABILIZER LESS WEIGHT GAIN LAMICTAL",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 28-year-old female with bipolar II disorder is being evaluated by the PMHNP for mood stabilizer initiation. She has experienced recurrent depressive episodes with brief hypomanic episodes but no history of mania. Her BMI is 29, and she expresses significant concern about weight gain, stating she discontinued previous psychiatric medications due to 20-pound weight gain. She is currently not on any medications. Which mood stabilizer should the PMHNP recommend as FIRST-LINE therapy given her clinical presentation and concerns?",
+    "options": [
+      "Divalproex sodium (Depakote)",
+      "Lithium carbonate",
+      "Lamotrigine (Lamictal)",
+      "Olanzapine (Zyprexa)"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Lamotrigine is the preferred first-line mood stabilizer for bipolar II disorder, particularly for depressive predominance, and is weight-neutral, making it ideal for patients with weight concerns. Option C is correct because lamotrigine has FDA approval for bipolar maintenance (particularly preventing depressive episodes), demonstrates efficacy in bipolar II disorder, and has a favorable metabolic profile with minimal to no weight gain. Additionally, it does not require routine blood monitoring beyond initial titration. Option A is incorrect—divalproex sodium commonly causes weight gain (average 5-10 pounds), metabolic syndrome, and requires monitoring for hepatotoxicity and thrombocytopenia. Option B is incorrect—lithium frequently causes weight gain (average 10-20 pounds), requires regular blood level monitoring, thyroid and renal function tests, and has more side effects than lamotrigine. Option D is incorrect—olanzapine is an atypical antipsychotic, not a primary mood stabilizer, and causes the most significant weight gain of all atypical antipsychotics (average 10-15 pounds in first 6 months), along with metabolic syndrome risk. APA Practice Guidelines recommend lamotrigine as first-line for bipolar II disorder with depressive predominance, and patient preference for weight-neutral options supports this choice. (Sources: APA Practice Guidelines for Treatment of Bipolar Disorder; FDA Prescribing Information for Lamotrigine; Stahl's Essential Psychopharmacology—Mood Stabilizers; DSM-5-TR Bipolar II Disorder)"
+  },
+  {
+    "id": "355",
+    "recall": "WEIGHT NEUTRAL ANTIPSYCHOTIC LATUDA ABILIFY GEODON",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 35-year-old female with schizophrenia and a history of obesity (BMI 32) presents to the PMHNP after discontinuing risperidone due to 25-pound weight gain over 6 months. She is currently experiencing auditory hallucinations and paranoid delusions requiring antipsychotic treatment. She adamantly refuses to take any medication that causes weight gain, stating it severely impacts her self-esteem and cardiovascular health. Which antipsychotic should the PMHNP recommend as the MOST appropriate choice?",
+    "options": [
+      "Olanzapine (Zyprexa) with metformin co-prescription",
+      "Risperidone (Risperdal) at a lower dose",
+      "Lurasidone (Latuda)",
+      "Clozapine (Clozaril)"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Lurasidone (Latuda) is a weight-neutral second-generation antipsychotic effective for schizophrenia with minimal metabolic side effects, making it appropriate for patients with obesity and weight concerns. Option C is correct because lurasidone, along with ziprasidone (Geodon) and aripiprazole (Abilify), comprises the weight-neutral antipsychotic category. Lurasidone has FDA approval for schizophrenia, demonstrates efficacy for positive symptoms, and has favorable metabolic profile with minimal weight gain, lipid changes, or glucose dysregulation. It requires administration with food (350+ calories) for optimal absorption. Option A is incorrect—olanzapine causes the most significant weight gain among atypicals (15-20+ pounds), highest metabolic syndrome risk, and adding metformin does not eliminate weight gain. Option B is incorrect—dose reduction does not eliminate risperidone's weight gain propensity, and the patient has already failed this medication due to weight gain. Option D is incorrect—clozapine causes severe weight gain (10-20+ pounds), metabolic syndrome, requires extensive monitoring (ANC, metabolic parameters), and is reserved for treatment-resistant schizophrenia after 2+ failed trials. The APA Schizophrenia Guidelines recommend considering patient-specific factors including metabolic risk when selecting antipsychotics. (Sources: APA Practice Guidelines for Treatment of Schizophrenia; FDA Prescribing Information for Lurasidone; Stahl's Essential Psychopharmacology—Antipsychotic Metabolic Effects; American Diabetes Association Consensus Statement on Antipsychotic Drugs and Obesity)"
+  },
+  {
+    "id": "356",
+    "recall": "MOST WEIGHT NEUTRAL ANTIPSYCHOTIC ABILIFY",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP is conducting a psychopharmacology educational session for medical students and is asked which second-generation antipsychotic has the MOST favorable weight profile with the least propensity for weight gain and metabolic side effects. Which medication should the PMHNP identify?",
+    "options": [
+      "Olanzapine (Zyprexa)",
+      "Clozapine (Clozaril)",
+      "Aripiprazole (Abilify)",
+      "Quetiapine (Seroquel)"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Aripiprazole (Abilify) is considered the most weight-neutral antipsychotic with the lowest risk of weight gain and metabolic side effects among second-generation antipsychotics. Option C is correct because aripiprazole is a partial dopamine agonist (rather than antagonist) with unique mechanism of action that minimizes weight gain, has minimal effects on glucose and lipid metabolism, and may even facilitate weight loss in some patients switched from other antipsychotics. Clinical trials demonstrate average weight change of 0-2 pounds, significantly less than other SGAs. Option A is incorrect—olanzapine causes the most significant weight gain (15-20+ pounds), highest risk for metabolic syndrome, diabetes, and dyslipidemia. Option B is incorrect—clozapine causes severe weight gain (10-20+ pounds), significant metabolic side effects, and requires intensive monitoring. Option D is incorrect—quetiapine causes moderate to significant weight gain (5-15 pounds) and metabolic changes, particularly at higher doses. The hierarchy of weight gain risk from lowest to highest is: aripiprazole/ziprasidone/lurasidone (minimal) < risperidone/paliperidone/asenapine (moderate) < quetiapine (moderate-high) < olanzapine/clozapine (highest). FDA prescribing information and APA guidelines support aripiprazole as first choice when metabolic concerns are paramount. (Sources: Stahl's Essential Psychopharmacology—Antipsychotic Comparative Pharmacology; FDA Prescribing Information for Aripiprazole; American Diabetes Association Consensus Statement; APA Practice Guidelines for Schizophrenia Treatment—Metabolic Monitoring)"
+  },
+  {
+    "id": "357",
+    "recall": "MARITAL CONFLICT DEPRESSION SHORT TERM IPT",
+    "domain": "Psychotherapy and Related Theories",
+    "question": "A 38-year-old female presents to the PMHNP with major depressive disorder symptoms including depressed mood, anhedonia, insomnia, and decreased concentration for the past 3 months. She attributes her depression to escalating conflicts with her husband regarding parenting and financial decisions. She requests short-term, focused therapy (3-4 months maximum) due to work and childcare constraints and specifically wants to address the relationship issues contributing to her depression. Which evidence-based psychotherapy approach is MOST appropriate for this patient's presentation and preferences?",
+    "options": [
+      "Prolonged exposure therapy",
+      "Interpersonal therapy (IPT)",
+      "Psychodynamic psychotherapy",
+      "Eye Movement Desensitization and Reprocessing (EMDR)"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Interpersonal therapy (IPT) is the most appropriate choice as it is an evidence-based, time-limited therapy (12-16 weeks) specifically designed to treat depression by addressing interpersonal problems in four domains: role disputes, role transitions, grief, and interpersonal deficits. Option B is correct because this patient's depression is directly related to marital role disputes, which is one of IPT's primary problem areas. IPT is manualized, structured, typically completed in 12-16 sessions, has strong evidence base for treating major depressive disorder, and focuses on current interpersonal relationships rather than past experiences. IPT helps patients understand the bidirectional relationship between mood and interpersonal conflicts and develops communication strategies to resolve disputes. Option A is incorrect—prolonged exposure therapy is a trauma-focused treatment for PTSD, not indicated for depression related to marital conflict. Option C is incorrect—psychodynamic therapy explores unconscious conflicts and past experiences, typically requires longer duration (6+ months to years), and does not meet the patient's preference for brief, focused treatment. Option D is incorrect—EMDR is an evidence-based treatment for trauma/PTSD, not first-line for depression related to relationship conflicts. IPT has comparable efficacy to CBT for depression and is specifically recommended for depression with interpersonal triggers. (Sources: APA Practice Guidelines for Treatment of Major Depressive Disorder; Interpersonal Psychotherapy: A Clinician's Guide by Weissman, Markowitz, & Klerman; DSM-5-TR Major Depressive Disorder Treatment Recommendations; SAMHSA Evidence-Based Practices for Depression)"
+  },
+  {
+    "id": "358",
+    "recall": "ALZHEIMER MMSE 27 TO 26 TYPICAL PROGRESSION",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 72-year-old male with a diagnosis of mild Alzheimer's disease established 14 months ago presents for annual cognitive assessment. His initial Mini-Mental State Examination (MMSE) score was 27/30, and today's MMSE score is 26/30. His wife reports he continues to manage activities of daily living independently but occasionally forgets appointments. How should the PMHNP interpret this one-year cognitive assessment finding?",
+    "options": [
+      "This represents severe dementia requiring immediate nursing home placement",
+      "This score change suggests misdiagnosis and Alzheimer's disease should be ruled out",
+      "This one-point decline is consistent with typical progression of mild Alzheimer's disease",
+      "This represents rapid cognitive decline requiring immediate hospitalization for workup"
+    ],
+    "correctAnswer": 2,
+    "rationale": "A one-point annual decline on the MMSE (from 27 to 26) represents the typical expected progression rate for mild Alzheimer's disease and does not indicate accelerated decline. Option C is correct because research demonstrates that untreated mild Alzheimer's disease typically progresses at a rate of 2-4 points per year on the MMSE (30-point scale), with slower decline in very mild cases (1-2 points/year) and faster decline in moderate-to-severe stages. This patient's one-point decline over 14 months is actually at the slower end of expected progression for mild AD. MMSE scores of 20-26 indicate mild dementia, 10-19 indicate moderate dementia, and <10 indicate severe dementia. Option A is incorrect—a score of 26/30 remains in the mild dementia range, and the patient maintains ADL independence, which does not warrant nursing home placement. Option B is incorrect—this progression rate supports rather than refutes the Alzheimer's diagnosis; atypical patterns would include no decline, rapid decline (>4 points/year), or fluctuating scores. Option D is incorrect—hospitalization is not indicated for expected disease progression without acute medical changes, delirium, safety concerns, or behavioral disturbances. The PMHNP should continue current treatment (cholinesterase inhibitor if prescribed), provide psychoeducation about expected progression, discuss advance care planning, and reassess in 6-12 months. (Sources: DSM-5-TR Neurocognitive Disorder Due to Alzheimer's Disease; Alzheimer's Association Clinical Guidelines; Folstein MMSE Interpretation and Progression Rates; APA Practice Guidelines for Alzheimer's Disease Management)"
+  },
+  {
+    "id": "359",
+    "recall": "FIRST PSYCHOTIC EPISODE INVEGA FIRST LINE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 19-year-old male college student presents to the emergency psychiatric service with his first psychotic episode characterized by auditory hallucinations, paranoid delusions, disorganized speech, and social withdrawal over the past 3 weeks. He has no prior psychiatric history, no substance use detected on urine drug screen, and medical workup is unremarkable. After diagnosis of first-episode psychosis, which medication represents the MOST appropriate first-line pharmacologic treatment?",
+    "options": [
+      "Haloperidol (Haldol)",
+      "Chlorpromazine (Thorazine)",
+      "Citalopram (Celexa)",
+      "Paliperidone (Invega)"
+    ],
+    "correctAnswer": 3,
+    "rationale": "Second-generation antipsychotics (SGAs) such as paliperidone (Invega) are first-line treatment for first-episode psychosis due to superior tolerability, lower risk of extrapyramidal symptoms, and better long-term adherence compared to first-generation antipsychotics. Option D is correct because paliperidone is an SGA with FDA approval for schizophrenia, lower EPS risk than FGAs, once-daily dosing that supports adherence, and available in long-acting injectable formulation for relapse prevention. Early intervention research (RAISE-ETP, OPUS trials) demonstrates that SGAs combined with coordinated specialty care optimize outcomes in first-episode psychosis. Minimizing early adverse experiences with antipsychotics is critical for long-term engagement and treatment adherence. Option A is incorrect—haloperidol is a first-generation antipsychotic (FGA) with high risk of extrapyramidal symptoms (akathisia, dystonia, parkinsonism), which can be distressing and reduce adherence, particularly problematic in treatment-naive first-episode patients. Option B is incorrect—chlorpromazine is a low-potency FGA with high anticholinergic, sedative, and orthostatic effects, plus EPS risk, making it inappropriate for first-line use. Option C is incorrect—citalopram is an SSRI antidepressant without antipsychotic properties and is ineffective for treating psychotic symptoms. APA Practice Guidelines recommend SGAs as first-line for first-episode psychosis, reserving FGAs for cases where SGAs are ineffective or not tolerated. (Sources: APA Practice Guidelines for Treatment of Schizophrenia; FDA Prescribing Information for Paliperidone; RAISE Early Treatment Program Research; Stahl's Essential Psychopharmacology—First-Episode Psychosis Treatment; DSM-5-TR Schizophrenia Spectrum Disorders)"
+  },
+  {
+    "id": "360",
+    "recall": "AFTER EPS INCREASED RISK TARDIVE DYSKINESIA",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 45-year-old female with schizoaffective disorder has been maintained on haloperidol for 3 years. Six months ago, she developed acute dystonia and akathisia (extrapyramidal symptoms) which were managed with benztropine. Her psychotic symptoms remain controlled, but during today's visit the PMHNP recognizes that her history of extrapyramidal symptoms places her at significantly increased risk for developing which long-term neurological complication?",
+    "options": [
+      "Obsessive-compulsive disorder",
+      "Tardive dyskinesia",
+      "Post-traumatic stress disorder",
+      "Hypothyroidism"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Prior extrapyramidal symptoms (EPS) from antipsychotic medications are a significant risk factor for developing tardive dyskinesia (TD), a potentially irreversible movement disorder characterized by involuntary, repetitive movements. Option B is correct because research demonstrates that patients who experience acute EPS (dystonia, akathisia, parkinsonism) have 3-5 times higher risk of developing tardive dyskinesia compared to those without EPS history. Other TD risk factors include: female gender, older age, longer antipsychotic exposure, higher doses, first-generation antipsychotics, diabetes, and mood disorders. TD typically manifests as orofacial dyskinesias (tongue protrusion, lip smacking, chewing movements), choreiform limb movements, or truncal dyskinesias. The mechanism involves chronic dopamine receptor blockade leading to receptor upregulation and supersensitivity. Option A is incorrect—OCD is not caused by antipsychotic medications or EPS; it is a separate anxiety disorder that may co-occur with psychotic disorders. Option C is incorrect—PTSD is a trauma-related disorder unrelated to antipsychotic side effects or EPS. Option D is incorrect—while hypothyroidism can occur with lithium use, it is not associated with antipsychotic-induced EPS. The PMHNP should perform AIMS (Abnormal Involuntary Movement Scale) assessment at baseline and at least every 6 months, educate the patient about TD warning signs, and consider switching to a lower-risk SGA like quetiapine or clozapine. (Sources: APA Practice Guidelines for Tardive Dyskinesia; Stahl's Essential Psychopharmacology—Antipsychotic Adverse Effects; FDA Prescribing Information Warning for Tardive Dyskinesia; American Academy of Neurology TD Practice Guidelines)"
+  },
+  {
+    "id": "361",
+    "recall": "PARKINSON SYMPTOMS NIGROSTRIATAL DOPAMINE DEPLETION",
+    "domain": "Scientific Foundation",
+    "question": "A 58-year-old male with schizophrenia maintained on risperidone 6 mg daily develops Parkinson-like symptoms including resting tremor, bradykinesia, rigidity, and shuffling gait. The PMHNP is educating a nursing student about the neurobiological mechanism underlying these extrapyramidal symptoms. Which explanation is MOST accurate regarding the pathophysiology of antipsychotic-induced parkinsonism?",
+    "options": [
+      "Excessive serotonin activity in the raphe nuclei",
+      "Dopamine depletion in the nigrostriatal pathway due to D2 receptor blockade",
+      "Excessive norepinephrine release in the locus coeruleus",
+      "Increased GABA transmission in the basal ganglia"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Antipsychotic-induced parkinsonism results from dopamine D2 receptor blockade in the nigrostriatal pathway, which is responsible for motor control and movement coordination. Option B is correct because the nigrostriatal pathway connects the substantia nigra to the dorsal striatum (caudate and putamen) and requires adequate dopamine transmission for smooth, coordinated motor function. Antipsychotics block D2 receptors throughout the brain, including therapeutic blockade in the mesolimbic pathway (reducing positive symptoms) and problematic blockade in the nigrostriatal pathway (causing EPS). When >80% of nigrostriatal D2 receptors are blocked, parkinsonian symptoms emerge, mimicking idiopathic Parkinson's disease pathophysiology. High-potency FGAs and some SGAs (risperidone, paliperidone) have higher EPS risk. Option A is incorrect—serotonin excess in raphe nuclei is not the mechanism of parkinsonism; in fact, serotonin 2A antagonism by SGAs may partially mitigate EPS risk. Option C is incorrect—norepinephrine excess causes anxiety, tachycardia, hypertension, not parkinsonian motor symptoms. Option D is incorrect—while GABA is involved in basal ganglia circuits, increased GABA transmission is not the primary mechanism of antipsychotic-induced parkinsonism; dopamine depletion is the direct cause. The PMHNP should consider dose reduction, switching to lower-risk SGA, or adding anticholinergic medication for symptomatic relief. (Sources: Stahl's Essential Psychopharmacology—Dopamine Pathways and Antipsychotic Mechanisms; Neuroanatomy of Movement Disorders; APA Practice Guidelines for Managing Antipsychotic Side Effects; Pharmacology of D2 Receptor Blockade)"
+  },
+  {
+    "id": "362",
+    "recall": "PARKINSONISM ACETYLCHOLINE IMBALANCE EXCESSIVE",
+    "domain": "Scientific Foundation",
+    "question": "A PMHNP is teaching psychopharmacology students about the neurotransmitter imbalance that occurs in antipsychotic-induced parkinsonism and explains why anticholinergic medications (benztropine, trihexyphenidyl) are effective treatments for extrapyramidal symptoms. When dopamine is reduced in the nigrostriatal pathway due to D2 blockade, which neurotransmitter becomes relatively EXCESSIVE, contributing to parkinsonian symptoms?",
+    "options": [
+      "Glutamate",
+      "Acetylcholine",
+      "Serotonin",
+      "Dopamine"
+    ],
+    "correctAnswer": 1,
+    "rationale": "In the nigrostriatal pathway, dopamine and acetylcholine exist in a reciprocal balance, and when dopamine decreases due to antipsychotic D2 blockade, acetylcholine becomes relatively excessive, contributing to parkinsonian motor symptoms. Option B is correct because the striatum contains dopaminergic neurons (from substantia nigra) and cholinergic interneurons that normally balance each other. Dopamine normally inhibits cholinergic activity; when antipsychotics block D2 receptors, this inhibition is removed, resulting in unopposed acetylcholine excess. This cholinergic-dopaminergic imbalance manifests as tremor, rigidity, bradykinesia, and dystonia. Anticholinergic medications (benztropine, trihexyphenidyl) restore balance by reducing the relative acetylcholine excess, thereby alleviating EPS symptoms. Option A is incorrect—while glutamate is involved in basal ganglia circuits, it is not the neurotransmitter that becomes relatively excessive in parkinsonism; glutamate excess is more relevant to excitotoxicity and neurodegenerative processes. Option C is incorrect—serotonin does not become excessive in antipsychotic-induced parkinsonism; in fact, serotonin 2A antagonism by SGAs helps reduce EPS risk. Option D is incorrect—dopamine is decreased, not excessive, which is the fundamental problem causing parkinsonism. Understanding this dopamine-acetylcholine balance is essential for PMHNPs to rationally select anticholinergic treatments for EPS and to recognize that anticholinergics address symptoms but do not prevent tardive dyskinesia. (Sources: Stahl's Essential Psychopharmacology—Neurotransmitter Interactions in Motor Control; Neuropsychopharmacology of Basal Ganglia; APA Guidelines for EPS Management; Pharmacology of Anticholinergic Medications)"
+  },
+  {
+    "id": "363",
+    "recall": "FOSTER CHILD ISOLATION AUTISM SPECTRUM DISORDER",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP evaluates a 6-year-old boy recently placed in foster care. The foster parent reports that the child shows extreme social isolation, rarely makes eye contact, does not respond to his name being called, engages in repetitive hand-flapping behaviors, and has intense preoccupation with spinning objects. He has limited verbal communication (speaks only 5-10 single words) and shows no interest in playing with other children. Developmental history from child protective services indicates these behaviors have been present since age 2-3, predating the foster placement. Which diagnosis is MOST likely?",
+    "options": [
+      "Reactive attachment disorder (RAD)",
+      "Attention-deficit/hyperactivity disorder (ADHD)",
+      "Autism spectrum disorder (ASD)",
+      "Obsessive-compulsive disorder (OCD)"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Autism spectrum disorder (ASD) is characterized by persistent deficits in social communication and interaction, plus restricted, repetitive patterns of behavior, interests, or activities, with onset in early developmental period. Option C is correct because this child displays core ASD features: social isolation and lack of social reciprocity, impaired nonverbal communication (poor eye contact, not responding to name), language delay, restricted interests (spinning objects), and stereotyped movements (hand-flapping). DSM-5-TR criteria require symptoms present in early developmental period (this child since age 2-3), which predates foster placement, and symptoms cause clinically significant impairment. The pervasive nature across social, communication, and behavioral domains points to ASD. Option A is incorrect—reactive attachment disorder requires evidence of insufficient caregiving as the cause (neglect, frequent caregiver changes) and manifests as withdrawn/inhibited emotional responses toward caregivers specifically, but children with RAD typically do not show the restricted/repetitive behaviors, lack of response to name, or language delays characteristic of autism. RAD symptoms should improve with stable, nurturing caregiving, whereas ASD persists. Option B is incorrect—ADHD presents with inattention, hyperactivity, and impulsivity but not with the social communication deficits, lack of eye contact, language delay, or repetitive behaviors seen here. Option D is incorrect—OCD involves intrusive thoughts and compulsive rituals performed to reduce anxiety, not the pervasive social communication deficits and developmental delays of ASD. The PMHNP should refer for comprehensive developmental evaluation and ABA therapy. (Sources: DSM-5-TR Autism Spectrum Disorder Diagnostic Criteria; DSM-5-TR Reactive Attachment Disorder; CDC Autism Guidelines; American Academy of Pediatrics Autism Screening Recommendations)"
+  },
+  {
+    "id": "364",
+    "recall": "PGE1 ALPROSTADIL RAPID ABSORPTION",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 55-year-old male with erectile dysfunction is prescribed alprostadil (prostaglandin E1) urethral suppository as an alternative to oral PDE5 inhibitors which were ineffective. The PMHNP is providing patient education about this medication's pharmacokinetics. Which statement regarding alprostadil absorption should the PMHNP include in the teaching?",
+    "options": [
+      "This medication absorbs slowly over 2-3 hours to produce gradual effect",
+      "Absorption occurs gradually over 30-60 minutes",
+      "This medication absorbs rapidly within 5-10 minutes through urethral tissue",
+      "This medication does not absorb systemically and works only locally"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Alprostadil (prostaglandin E1) administered as intraurethral suppository or intracavernosal injection is rapidly absorbed through the highly vascular urethral or penile tissue, producing erectile response within 5-15 minutes. Option C is correct because the urethral mucosa and corpora cavernosa have rich vascular supply allowing rapid absorption of alprostadil, which then causes smooth muscle relaxation and increased blood flow to produce erection. Peak effect occurs within 5-20 minutes, and duration is 30-60 minutes. Rapid onset allows for planned sexual activity. Option A is incorrect—alprostadil does not take 2-3 hours; this slow absorption would make the medication impractical for erectile dysfunction treatment. Option B is incorrect—while closer to accurate, absorption and onset are faster than 30-60 minutes, occurring within 5-15 minutes. Option D is incorrect—alprostadil does absorb systemically (though systemic absorption is minimal with proper administration), and systemic absorption can cause side effects including hypotension, dizziness, and priapism. The PMHNP should educate about proper administration technique (urethral insertion depth, gentle massage), warn about potential side effects (penile pain, urethral burning, hypotension, priapism lasting >4 hours requires emergency care), and counsel about contraindications (use with other ED treatments, bleeding disorders, anatomical abnormalities). Alprostadil is FDA-approved for ED when oral agents fail or are contraindicated. (Sources: FDA Prescribing Information for Alprostadil; Stahl's Essential Psychopharmacology—Sexual Dysfunction Treatments; American Urological Association Guidelines for Erectile Dysfunction; Pharmacokinetics of Intracavernosal and Intraurethral Alprostadil)"
+  },
+  {
+    "id": "365",
+    "recall": "PGE1 INJECTION ADMINISTERED SLOWLY",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP is training a patient in self-administration of intracavernosal alprostadil (prostaglandin E1) injection for erectile dysfunction. Regarding the technique of injection, which instruction should the PMHNP emphasize to minimize pain and prevent tissue injury?",
+    "options": [
+      "Inject rapidly with quick, forceful plunger depression to minimize discomfort",
+      "Inject slowly and steadily into the corpus cavernosum over 5-10 seconds",
+      "Inject subcutaneously only, avoiding deeper penile tissue",
+      "This medication is taken orally and does not require injection"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Intracavernosal alprostadil must be injected slowly and steadily into the corpus cavernosum to minimize pain, prevent tissue injury, and allow proper medication distribution. Option B is correct because slow injection (over 5-10 seconds) reduces pain, prevents forceful tissue disruption, allows medication to disperse gradually through erectile tissue, and minimizes risk of hematoma formation. The injection site should be on the lateral aspect of the proximal third of the penis, avoiding the dorsal neurovascular bundle and urethra. After injection, gentle pressure for 1-2 minutes prevents bleeding. While absorption is rapid once injected, the administration itself must be slow and controlled. Option A is incorrect—rapid, forceful injection increases pain significantly, can cause tissue trauma and hematoma, and does not improve efficacy. Patient education emphasizing slow, gentle technique improves adherence and reduces adverse experiences. Option C is incorrect—subcutaneous injection is ineffective; the medication must be injected directly into the corpus cavernosum (erectile tissue) for therapeutic effect. Subcutaneous administration would not produce erection and increases systemic absorption and side effects. Option D is incorrect—while oral PDE5 inhibitors exist (sildenafil, tadalafil), this question specifically addresses alprostadil, which is not orally bioavailable and must be administered via intracavernosal injection or intraurethral suppository. The PMHNP must provide hands-on demonstration, have patient perform return demonstration, and counsel about warning signs requiring medical attention (priapism >4 hours, severe pain, bleeding). (Sources: FDA Prescribing Information for Alprostadil Injection; American Urological Association Guidelines for ED Treatment; Intracavernosal Injection Technique Standards; Patient Education for Self-Injection Therapy)"
+  },
+  {
+    "id": "366",
+    "recall": "SURGEON ETHICAL TEACH ALL PATIENTS EQUAL EDUCATION",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A PMHNP working in a collaborative practice with a surgeon observes that the surgeon provides extensive preoperative education about psychiatric medication risks (bleeding, drug interactions, anesthesia concerns) to some patients but not others, based on the surgeon's subjective assessment of which patients \"seem concerned\" or \"ask good questions.\" When the PMHNP expresses concern, the surgeon states this selective approach is more efficient. Which ethical principle should the PMHNP emphasize to address this practice?",
+    "options": [
+      "Only high-risk surgical patients require preoperative psychiatric medication counseling",
+      "All patients must receive equal, comprehensive education regardless of perceived engagement level",
+      "No preoperative psychiatric medication education is required if consent forms are signed",
+      "Delegate all preoperative education to family members to save time"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The ethical principle of justice requires that all patients receive equal access to information, education, and healthcare services without discrimination based on subjective assessments of engagement or perceived educational level. Option B is correct because informed consent is an ethical and legal requirement mandating that all patients receive comprehensive information about risks, benefits, and alternatives to enable autonomous decision-making. Selective education based on provider perception violates justice (treating similar patients differently without clinical justification), autonomy (denying some patients information needed for informed decisions), and beneficence (withholding information that could prevent harm). All patients undergoing surgery while taking psychiatric medications need education about bleeding risks (SSRIs/SNRIs affect platelet function), drug interactions with anesthesia, perioperative medication management, and potential withdrawal effects. Option A is incorrect—all patients, not just those deemed \"high-risk,\" have the right to informed consent and education about their psychiatric medications' surgical implications. Risk stratification does not eliminate the obligation to educate. Option C is incorrect—signed consent forms without adequate education and comprehension do not constitute valid informed consent; patients must understand what they are consenting to. Mere signature does not fulfill ethical or legal requirements. Option D is incorrect—while family involvement is valuable, delegating all education to family members violates patient autonomy, may breach confidentiality, and does not ensure the patient receives direct information needed for informed decision-making. The PMHNP should advocate for standardized preoperative psychiatric medication education for all patients and offer to develop protocols. (Sources: ANA Code of Ethics—Provisions on Justice and Informed Consent; The Joint Commission Standards on Patient Rights and Education; APA Ethics Guidelines; Informed Consent Legal and Ethical Standards)"
+  },
+  {
+    "id": "367",
+    "recall": "HOMICIDAL IDEATION BURN HOUSE NOTIFY STAFF LAW",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A 34-year-old male with paranoid schizophrenia currently residing in a group home presents to the PMHNP for medication management. During the interview, he states with increasing agitation that the group home staff are \"poisoning his food\" and that he has purchased gasoline and plans to \"burn the house down tonight to stop them.\" He provides specific details about his plan and timing. What is the PMHNP's MOST appropriate immediate action?",
+    "options": [
+      "Use therapeutic communication to gently challenge and reality-test his delusional beliefs",
+      "Immediately notify the group home staff and law enforcement about the imminent threat while arranging emergency psychiatric evaluation",
+      "Provide reassurance that no one is poisoning him and schedule a follow-up appointment next week",
+      "Use distraction techniques to redirect his attention away from the violent thoughts"
+    ],
+    "correctAnswer": 1,
+    "rationale": "When a patient expresses imminent, specific homicidal ideation with a plan and identified victims, the PMHNP has a legal and ethical duty to protect potential victims by warning them and notifying law enforcement, while arranging emergency psychiatric evaluation. Option B is correct because Tarasoff duty to protect principles require mental health providers to breach confidentiality when necessary to protect identifiable third parties from serious, imminent harm. This patient has: 1) specific, credible threat (burning house), 2) identified victims (group home residents and staff), 3) detailed plan (purchased gasoline), and 4) stated timeline (tonight). The PMHNP must immediately: notify group home staff to evacuate/protect residents, contact law enforcement about the arson threat and potential violence, and arrange emergency psychiatric evaluation (likely involuntary commitment given danger to others). Documentation of assessment, interventions, and notifications is essential. Option A is incorrect—while therapeutic communication is generally appropriate, it does not address the immediate safety emergency. Attempting to reality-test delusions when a patient is agitated and planning violence is ineffective and delays life-saving interventions. Option C is incorrect—reassurance and outpatient follow-up are grossly inadequate for imminent homicidal threats. Scheduling a future appointment ignores the emergency and places multiple lives at risk. This would constitute negligence and abandonment. Option D is incorrect—distraction techniques do not address the safety emergency or fulfill the duty to protect. The PMHNP cannot ethically or legally ignore credible threats of violence. State mental health laws support emergency detention for danger to others. (Sources: Tarasoff v. Regents of University of California—Duty to Protect; APA Ethics Guidelines on Confidentiality Exceptions; State Mental Health Laws on Duty to Warn/Protect; ANA Code of Ethics—Protection of Patient Rights and Public Safety)"
+  },
+  {
+    "id": "368",
+    "recall": "NATIVE AMERICAN SUICIDE NATURAL BALANCE WORLDVIEW",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A PMHNP working in an Indian Health Service clinic is reviewing the case of a 19-year-old Native American male who died by suicide. During a staff debriefing about cultural factors relevant to suicide risk assessment in Native American youth, which cultural and historical factor should the PMHNP identify as potentially contributing to elevated suicide rates in this population?",
+    "options": [
+      "Native American culture has universally high dopamine levels that increase impulsivity",
+      "Suicide is culturally encouraged and celebrated in Native American communities",
+      "A worldview emphasizing spiritual connection to nature, cyclical life perspectives, and historical trauma from colonization may influence suicide risk",
+      "Native American cultures have no spiritual or religious beliefs that would affect suicide risk"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Native American youth have among the highest suicide rates in the United States, influenced by complex interplay of cultural worldviews, historical trauma, social determinants, and systemic inequities. Option C is correct because many Native American cultures hold worldviews emphasizing spiritual interconnection with nature, cyclical rather than linear time perspectives, and beliefs about life-death transitions that may differ from Western frameworks. Additionally, historical trauma from colonization, forced assimilation, loss of traditional lands and culture, intergenerational trauma from boarding schools, ongoing discrimination, and socioeconomic marginalization contribute significantly to mental health disparities and suicide risk. Culturally competent assessment recognizes these factors while avoiding stereotyping individual patients. Protective factors include cultural identity, traditional spiritual practices, tribal community connection, and culturally adapted interventions. Option A is incorrect—there is no evidence that Native Americans have inherently different dopamine levels; this statement reflects biological essentialism and racial pseudoscience. Suicide risk stems from psychosocial, cultural, and systemic factors, not innate neurochemical differences. Option B is incorrect and deeply offensive—no Native American culture encourages or celebrates suicide. This misconception harmfully stereotypes diverse tribal nations and dismisses legitimate mental health crises. Suicide is viewed as tragic in Native American communities, though cultural understandings of death may differ. Option D is incorrect—Native American cultures have rich spiritual and religious traditions that significantly influence health beliefs, healing practices, and perspectives on life and death. Ignoring these beliefs prevents culturally competent care. PMHNPs must provide culturally humble, trauma-informed care recognizing historical context and structural determinants. (Sources: Indian Health Service Suicide Prevention Guidelines; SAMHSA Cultural Competence Standards; American Indian/Alaska Native Behavioral Health Disparities Research; DSM-5-TR Cultural Formulation; Historical Trauma and Native American Mental Health Literature)"
+  },
+  {
+    "id": "369",
+    "recall": "AUTISTIC NOT RESPOND NAME MIRROR NEURON DEFICIT",
+    "domain": "Scientific Foundation",
+    "question": "A PMHNP is educating pediatric residents about the neurobiological basis of autism spectrum disorder and discusses research findings regarding social communication deficits. The failure of many children with autism to orient or respond when their name is called has been associated with dysfunction in which neurological system?",
+    "options": [
+      "Amygdala volume abnormalities",
+      "Mirror neuron system dysfunction",
+      "Hypothalamic-pituitary-adrenal axis hyperactivity",
+      "Brainstem reticular activating system damage"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The mirror neuron system, which facilitates social cognition, imitation, empathy, and social attention, shows dysfunction in autism spectrum disorder and is implicated in core social communication deficits including failure to respond to name. Option B is correct because mirror neurons fire both when an individual performs an action and when observing others perform the same action, enabling understanding of others' intentions and social learning through imitation. Research using fMRI and EEG demonstrates reduced mirror neuron system activation in individuals with ASD during social observation and imitation tasks. This dysfunction affects: joint attention (sharing focus with others), social orienting (turning toward social stimuli like name-calling), imitation of others' actions, recognition of emotions and facial expressions, and theory of mind (understanding others' mental states). Failure to respond to one's name in autism reflects impaired social orienting and reduced salience of social stimuli. Brain regions involved include inferior frontal gyrus (Broca's area), inferior parietal lobule, and superior temporal sulcus. Option A is incorrect—while amygdala abnormalities (often enlarged in early childhood autism) are implicated in emotional processing and face recognition deficits in ASD, they do not specifically explain failure to respond to name, which is a social attention and orienting deficit better explained by mirror neuron dysfunction. Option C is incorrect—HPA axis hyperactivity relates to stress response and is not the primary mechanism of social communication deficits or name-response failure in autism. Some individuals with ASD may have altered stress responses, but this doesn't explain core social attention deficits. Option D is incorrect—brainstem reticular activating system governs arousal and consciousness, and damage would cause altered consciousness or coma, not the selective social attention deficits seen in autism. (Sources: DSM-5-TR Autism Spectrum Disorder Neurobiology; Mirror Neuron System Research in Autism; Developmental Neuroscience of ASD; Stahl's Essential Psychopharmacology—Neurodevelopmental Disorders)"
+  },
+  {
+    "id": "370",
+    "recall": "MEDICATION WITHOUT CONSENT INFORMED CONSENT VIOLATED",
+    "domain": "Ethics, Legal Principles, and Cultural Care",
+    "question": "A PMHNP completes a psychiatric assessment of a 42-year-old patient presenting with depression, independently selects an SSRI as the treatment plan, and immediately faxes the prescription to the patient's pharmacy without discussing the medication, its risks, benefits, or alternatives with the patient. The patient discovers the prescription when called by the pharmacy for pickup. Which fundamental patient right has the PMHNP violated?",
+    "options": [
+      "Confidentiality and privacy under HIPAA regulations",
+      "Informed consent and autonomous decision-making",
+      "Beneficence and duty to provide beneficial treatment",
+      "Fidelity and maintaining the therapeutic relationship"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Informed consent is a fundamental ethical and legal requirement mandating that patients receive information about proposed treatments and autonomously agree before treatment is initiated. Option B is correct because prescribing medication without patient discussion, agreement, or consent violates the ethical principle of autonomy and the legal doctrine of informed consent. Valid informed consent requires: 1) disclosure of diagnosis, nature of proposed treatment, risks and benefits, alternatives (including no treatment), and provider qualifications; 2) patient comprehension of this information; 3) voluntary decision-making without coercion; and 4) patient capacity to consent. The PMHNP's unilateral decision to prescribe and transmit the prescription without patient involvement denies the patient's right to participate in treatment decisions, violates autonomy, and may constitute battery (unwanted treatment) if the patient takes the medication. Even when providers believe a treatment is beneficial, patients have the right to accept or refuse. Exceptions to informed consent requirements are limited to emergencies threatening life/limb, court-ordered treatment, or when patient lacks capacity and surrogate consent is obtained. Option A is incorrect—while transmitting prescriptions to pharmacies is standard HIPAA-permitted treatment communication, the primary violation is lack of informed consent, not confidentiality breach. Option C is incorrect—while the provider may intend benefit (beneficence), providing treatment without consent violates non-maleficence and autonomy, which take precedence. Paternalistic decision-making (provider knows best) is ethically unacceptable in modern healthcare. Option D is incorrect—while this behavior damages the therapeutic relationship, the primary violation is the legal and ethical requirement for informed consent before treatment. (Sources: ANA Code of Ethics—Patient Autonomy and Informed Consent; The Joint Commission Standards on Patient Rights; Informed Consent Legal Requirements; APA Ethics Code on Informed Consent; State Medical Practice Acts)"
+  },
+  {
+    "id": "371",
+    "recall": "HUNTINGTON DISEASE GENETIC RISK 50 PERCENT",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 17-year-old male presents to the PMHNP with anxiety and depressive symptoms after his father died from Huntington's disease at age 48. He expresses fear that he \"definitely inherited it\" and will \"die the same way.\" The patient asks about his actual genetic risk and whether testing is available. Which statement by the PMHNP is MOST accurate regarding Huntington's disease inheritance?",
+    "options": [
+      "Huntington's disease cannot be inherited from parents to children",
+      "As the child of an affected parent, you have 50% probability of inheriting the genetic mutation",
+      "Genetic testing for Huntington's disease is prohibited by law due to ethical concerns",
+      "Children cannot develop health anxiety about inherited conditions"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Huntington's disease is an autosomal dominant neurodegenerative disorder, meaning each child of an affected parent has exactly 50% probability of inheriting the disease-causing mutation. Option B is correct because Huntington's disease (HD) is caused by CAG trinucleotide repeat expansion in the huntingtin gene (HTT) on chromosome 4, inherited in autosomal dominant pattern. Each child receives one copy of chromosome 4 from each parent; if the affected parent passes the mutated copy, the child will develop HD (complete penetrance). The 50% risk applies regardless of gender, birth order, or whether siblings are affected. HD typically manifests in the fourth-fifth decade with chorea (involuntary movements), psychiatric symptoms (depression, anxiety, psychosis, apathy), and cognitive decline progressing to dementia. Genetic testing can definitively determine mutation carrier status, but requires extensive genetic counseling addressing psychological, familial, insurance, and reproductive implications. The PMHNP should validate the patient's anxiety, provide accurate genetic education, refer to genetic counseling, address current psychiatric symptoms, and discuss that presymptomatic testing is available but optional. Option A is incorrect—HD is indeed heritable through autosomal dominant transmission. This statement is factually false and would provide dangerous misinformation affecting the patient's health decisions and surveillance. Option C is incorrect—genetic testing for HD is legally permitted and available, though it requires specialized genetic counseling due to psychological impact and lack of disease-modifying treatments. The Genetic Information Nondiscrimination Act (GINA) provides some protections against genetic discrimination. Testing minors (under 18) for adult-onset conditions without treatment options is ethically complex and generally discouraged. Option D is incorrect—children and adolescents commonly develop significant anxiety about inherited conditions, particularly after witnessing a parent's illness and death. This patient's anxiety is an understandable psychological response requiring validation and therapeutic intervention, not dismissal. (Sources: DSM-5-TR Neurocognitive Disorder Due to Huntington's Disease; Genetics Home Reference—Huntington's Disease Inheritance; National Society of Genetic Counselors Practice Guidelines; APA Genetic Testing Ethics Guidelines; Huntington's Disease Society of America Resources)"
+  },
+  {
+    "id": "372",
+    "recall": "FRONTAL CORTEX EXECUTIVE FUNCTIONING DORSOLATERAL",
+    "domain": "Scientific Foundation",
+    "question": "A PMHNP is conducting a neuropsychiatric assessment of a 52-year-old patient with suspected frontotemporal dementia who demonstrates significant impairment in planning, organization, working memory, and problem-solving abilities. These executive functioning deficits are primarily associated with dysfunction in which specific region of the frontal cortex?",
+    "options": [
+      "Orbitofrontal cortex",
+      "Dorsolateral prefrontal cortex",
+      "Parietal cortex",
+      "Occipital cortex"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The dorsolateral prefrontal cortex (DLPFC) is the primary brain region responsible for executive functions including planning, organization, working memory, abstract reasoning, cognitive flexibility, and problem-solving. Option B is correct because the DLPFC (Brodmann areas 9 and 46) serves as the brain's \"central executive,\" coordinating complex cognitive processes required for goal-directed behavior. DLPFC dysfunction manifests as: impaired working memory (holding and manipulating information), poor planning and organization, reduced cognitive flexibility (perseveration, difficulty switching tasks), decreased abstract reasoning, poor judgment and decision-making, and apathy/reduced initiative. Neuropsychiatric conditions affecting DLPFC include frontotemporal dementia, schizophrenia (hypofrontality), ADHD, major depression, and traumatic brain injury. Assessment tools for executive dysfunction include Trail Making Test Part B, Wisconsin Card Sorting Test, and Frontal Assessment Battery. Option A is incorrect—the orbitofrontal cortex (ventromedial prefrontal cortex) is responsible for emotional regulation, impulse control, social behavior, and decision-making involving reward/punishment. Orbitofrontal damage causes disinhibition, impulsivity, inappropriate social behavior, and emotional lability rather than the working memory and planning deficits described. Option C is incorrect—the parietal cortex processes sensory information, spatial awareness, attention, and visuospatial functions, not executive functions like planning and working memory. Parietal damage causes neglect syndromes, apraxia, and spatial deficits. Option D is incorrect—the occipital cortex is the primary visual processing center. Occipital damage causes visual field deficits, cortical blindness, and visual agnosia, not executive dysfunction. PMHNPs must understand neuroanatomical correlates of cognitive symptoms to localize deficits and guide differential diagnosis. (Sources: Stahl's Essential Psychopharmacology—Prefrontal Cortex Circuits; Neuropsychiatry and Behavioral Neurology Textbooks; DSM-5-TR Neurocognitive Disorders; Frontal Lobe Syndrome Clinical Features; Executive Function Neuroanatomy)"
+  },
+  {
+    "id": "373",
+    "recall": "GREATEST SUICIDE RISK ASIAN MALE 65 CHRONIC SI",
+    "domain": "Diagnosis and Treatment",
+    "question": "A PMHNP is conducting a suicide risk assessment training for psychiatric nurses and presents four patient scenarios, asking which patient statistically has the HIGHEST suicide completion risk based on demographic factors. Which patient should the PMHNP identify?",
+    "options": [
+      "A 68-year-old Asian American female with chronic suicidal ideation and depression",
+      "A 70-year-old Asian American male with chronic suicidal ideation and depression",
+      "A 16-year-old Asian American female with recent suicidal ideation",
+      "A 25-year-old white male with intermittent suicidal ideation"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Elderly males have the highest suicide completion rates across all demographic groups, with risk increasing significantly with age, particularly after age 65. Option B is correct because suicide epidemiology consistently demonstrates that older males (65+) have the highest suicide completion rates, with white males over 85 having the highest rate of any demographic group. Risk factors multiplicatively combine: male gender (3-4 times higher completion rate than females), older age (rates increase with each decade after 65), chronic suicidal ideation (indicates persistent suicide risk), and depression (present in >90% of elderly suicides). Asian American males over 65 also show elevated risk, though lower than white males in the same age group. Elderly suicide is characterized by high lethality (more violent methods, higher intent, lower rescue potential), lower warning signs, comorbid medical illness, social isolation, and access to lethal means. Protective factors are fewer in elderly populations. Option A is incorrect—while elderly Asian American females with chronic SI have elevated risk compared to general population, females have significantly lower completion rates than males across all age groups, as females more often use less immediately lethal methods. Option C is incorrect—while Asian American female adolescents have concerning suicide attempt rates (particularly higher than other ethnic groups), their completion rates remain significantly lower than elderly males. Adolescent attempts often have lower lethality and higher rescue potential. Option D is incorrect—while young white males do have elevated suicide risk compared to young females and some ethnic groups, their completion rates are substantially lower than elderly males (65+). Suicide rates in males increase progressively with age. The PMHNP must assess all patients for suicide risk while recognizing that demographic factors inform statistical risk stratification and resource allocation. (Sources: CDC Suicide Statistics by Age, Gender, and Ethnicity; American Association of Suicidology Demographic Data; DSM-5-TR Suicide Risk Assessment; Geriatric Suicide Prevention Guidelines; SAMHSA Suicide Prevention Resource Center)"
+  }
+]

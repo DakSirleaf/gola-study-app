@@ -1,0 +1,16 @@
+[
+  {
+    "id": "101",
+    "recall": "NEW PROVIDER MANY ERRORS",
+    "domain": "Advanced Practice Skills",
+    "question": "A newly hired PMHNP in an outpatient psychiatric clinic discovers multiple documentation errors across patient charts during their first week, including missing informed consent forms, incomplete mental status exams, and absent suicide risk assessments. What should be the PMHNP's first action?",
+    "options": [
+      "Implement mandatory staff training on documentation standards",
+      "Conduct a systematic assessment and evaluation of the errors",
+      "Report the staff members to administration immediately",
+      "Initiate disciplinary action for non-compliant staff"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Quality improvement follows the Plan-Do-Study-Act (PDSA) cycle. Before implementing interventions, the PMHNP must first assess the scope, patterns, and root causes of the documentation errors. This systematic evaluation identifies whether errors stem from knowledge deficits, system issues, or individual performance problems. Option A is premature—training may not address the underlying cause. Option C bypasses the assessment phase and damages team relationships. Option D is punitive without understanding causation. The Joint Commission (TJC) emphasizes evidence-based quality improvement requiring thorough assessment before intervention. (Source: TJC National Patient Safety Goals, ANA Scope and Standards for Psychiatric-Mental Health Nursing)"
+  }
+]

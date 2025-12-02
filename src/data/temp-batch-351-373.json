@@ -1,0 +1,301 @@
+[
+  {
+    "id": "351",
+    "recall": "SNIFFING ACETONE SEND ER TOXIC",
+    "question": "A patient says he feels \"funny\" after sniffing acetone. NP should:",
+    "options": [
+      "Give fluids",
+      "Treat at home",
+      "Refer to ER immediately",
+      "Start antidepressant"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Acetone inhalation is toxic and requires emergency evaluation."
+  },
+  {
+    "id": "352",
+    "recall": "DECREASED LIBIDO CHECK TESTOSTERONE",
+    "question": "A patient reports reduced libido. First lab to order?",
+    "options": [
+      "Cortisol",
+      "Testosterone",
+      "Progesterone",
+      "Potassium"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Low testosterone is a common, correctable cause of decreased libido."
+  },
+  {
+    "id": "353",
+    "recall": "KAVA KAVA REDUCES LEVODOPA EFFECTIVENESS",
+    "question": "Which herbal supplement decreases the effectiveness of levodopa?",
+    "options": [
+      "Ginseng",
+      "Kava kava",
+      "St. John's Wort",
+      "Valerian"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Kava kava interferes with dopamine pathways and reduces levodopa's effect."
+  },
+  {
+    "id": "354",
+    "recall": "MOOD STABILIZER LESS WEIGHT GAIN LAMICTAL",
+    "question": "Which mood stabilizer is preferred for a patient concerned about weight gain?",
+    "options": [
+      "Depakote",
+      "Lithium",
+      "Lamictal",
+      "Zyprexa"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Lamotrigine is weight-neutral, unlike lithium and Depakote which often contribute to weight gain."
+  },
+  {
+    "id": "355",
+    "recall": "WEIGHT NEUTRAL ANTIPSYCHOTIC LATUDA ABILIFY GEODON",
+    "question": "A patient refuses medications that cause weight gain. Which antipsychotic is appropriate?",
+    "options": [
+      "Olanzapine",
+      "Risperidone",
+      "Latuda",
+      "Clozapine"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Latuda, Geodon, and Abilify are weight-neutral; Olanzapine and Clozapine cause significant gain."
+  },
+  {
+    "id": "356",
+    "recall": "MOST WEIGHT NEUTRAL ANTIPSYCHOTIC ABILIFY",
+    "question": "Which antipsychotic is MOST weight-neutral?",
+    "options": [
+      "Zyprexa",
+      "Clozapine",
+      "Abilify",
+      "Seroquel"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Abilify is one of the most weight-neutral atypicals."
+  },
+  {
+    "id": "357",
+    "recall": "MARITAL CONFLICT DEPRESSION SHORT TERM IPT",
+    "question": "A client with depression related to marital conflict prefers short-term therapy (3–4 months). Best choice?",
+    "options": [
+      "Exposure therapy",
+      "Interpersonal therapy",
+      "Psychodynamic therapy",
+      "EMDR"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Interpersonal therapy (IPT) is time-limited and focuses on relationship issues."
+  },
+  {
+    "id": "358",
+    "recall": "ALZHEIMER MMSE 27 TO 26 TYPICAL PROGRESSION",
+    "question": "A patient diagnosed with Alzheimer's scores 27 last year and 26 this year on MMSE. Interpretation?",
+    "options": [
+      "Severe dementia",
+      "Misdiagnosis",
+      "Progression consistent with Alzheimer's disease",
+      "Rapid decline requiring hospitalization"
+    ],
+    "correctAnswer": 2,
+    "rationale": "A 1-point annual decline is typical in mild Alzheimer's disease."
+  },
+  {
+    "id": "359",
+    "recall": "FIRST PSYCHOTIC EPISODE INVEGA FIRST LINE",
+    "question": "What is first-line pharmacologic treatment for a first episode of psychosis?",
+    "options": [
+      "Haldol",
+      "Thorazine",
+      "Celexa",
+      "Invega"
+    ],
+    "correctAnswer": 3,
+    "rationale": "Second-generation antipsychotics like Invega have fewer EPS effects than older FGAs."
+  },
+  {
+    "id": "360",
+    "recall": "AFTER EPS INCREASED RISK TARDIVE DYSKINESIA",
+    "question": "A patient with EPS is at increased risk for developing:",
+    "options": [
+      "OCD",
+      "Tardive dyskinesia",
+      "PTSD",
+      "Hypothyroidism"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Past EPS increases TD risk, especially with dopamine-blocking agents."
+  },
+  {
+    "id": "361",
+    "recall": "PARKINSON SYMPTOMS NIGROSTRIATAL DOPAMINE DEPLETION",
+    "question": "Parkinson-like side effects from antipsychotics are primarily due to:",
+    "options": [
+      "Excess serotonin",
+      "Dopamine depletion in the nigrostriatal pathway",
+      "Excess norepinephrine",
+      "Increased GABA"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Dopamine blockade disrupts the movement pathway, producing EPS."
+  },
+  {
+    "id": "362",
+    "recall": "PARKINSONISM ACETYLCHOLINE IMBALANCE EXCESSIVE",
+    "question": "In antipsychotic-induced Parkinsonism, which neurotransmitter becomes relatively excessive?",
+    "options": [
+      "Glutamate",
+      "Acetylcholine",
+      "Serotonin",
+      "Dopamine"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Dopamine decreases → relative acetylcholine excess → Parkinsonian symptoms."
+  },
+  {
+    "id": "363",
+    "recall": "FOSTER CHILD ISOLATION AUTISM SPECTRUM DISORDER",
+    "question": "A foster child shows isolation and limited interaction. Most likely diagnosis?",
+    "options": [
+      "RAD",
+      "ADHD",
+      "Autism spectrum disorder",
+      "OCD"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Social withdrawal, poor response, and limited engagement suggest ASD."
+  },
+  {
+    "id": "364",
+    "recall": "PGE1 ALPROSTADIL RAPID ABSORPTION",
+    "question": "Patient education for PGE1 (Alprostadil) includes:",
+    "options": [
+      "Absorbs slowly",
+      "Absorbs gradually",
+      "Absorbs rapidly",
+      "Does not absorb systemically"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Prostaglandin E1 used for erectile dysfunction is rapidly absorbed."
+  },
+  {
+    "id": "365",
+    "recall": "PGE1 INJECTION ADMINISTERED SLOWLY",
+    "question": "How should PGE1 be administered?",
+    "options": [
+      "Rapid injection",
+      "Slowly injected into penis/urethra",
+      "Subcutaneous only",
+      "Taken orally"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Absorption is rapid, but administration must be slow to prevent pain and tissue injury."
+  },
+  {
+    "id": "366",
+    "recall": "SURGEON ETHICAL TEACH ALL PATIENTS EQUAL EDUCATION",
+    "question": "A surgeon wants to educate \"certain\" patients only about pre-op medication risks. Ethically, the NP should emphasize:",
+    "options": [
+      "Only high-risk patients get counseling",
+      "All patients must receive equal education",
+      "No education is required",
+      "Delegate to family"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Justice and informed consent require equal education for all patients."
+  },
+  {
+    "id": "367",
+    "recall": "HOMICIDAL IDEATION BURN HOUSE NOTIFY STAFF LAW",
+    "question": "A patient says the group home is poisoning him and he plans to burn the house down. Best response?",
+    "options": [
+      "Challenge his beliefs",
+      "Notify group home staff and law enforcement immediately",
+      "Reassure him",
+      "Distract him"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Imminent homicidal intent → duty to protect + law enforcement notification."
+  },
+  {
+    "id": "368",
+    "recall": "NATIVE AMERICAN SUICIDE NATURAL BALANCE WORLDVIEW",
+    "question": "A 19-year-old Native American completes suicide. A cultural factor contributing may be:",
+    "options": [
+      "High dopamine levels",
+      "Suicide fully encouraged",
+      "A worldview where death is connected to nature/balance",
+      "No spiritual beliefs"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Spiritual connection to nature + historical trauma influence suicide risk."
+  },
+  {
+    "id": "369",
+    "recall": "AUTISTIC NOT RESPOND NAME MIRROR NEURON DEFICIT",
+    "question": "Failure to respond to name in autism is associated with dysfunction of:",
+    "options": [
+      "Amygdala",
+      "Mirror neuron system",
+      "Hypothalamus",
+      "Brainstem"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Mirror neuron dysfunction affects social attention and response."
+  },
+  {
+    "id": "370",
+    "recall": "MEDICATION WITHOUT CONSENT INFORMED CONSENT VIOLATED",
+    "question": "NP assesses a patient, chooses a medication, and faxes it to the pharmacy without patient agreement. Which right is violated?",
+    "options": [
+      "Confidentiality",
+      "Informed consent",
+      "Beneficence",
+      "Fidelity"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Patients must agree to treatment before prescriptions are issued."
+  },
+  {
+    "id": "371",
+    "recall": "HUNTINGTON DISEASE GENETIC RISK 50 PERCENT",
+    "question": "A boy fears he inherited Huntington's disease after his father died from it. NP should explain:",
+    "options": [
+      "It cannot be inherited",
+      "He has 25–50% genetic risk",
+      "Genetic testing is prohibited",
+      "Children cannot develop concern"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Huntington's is autosomal dominant → 50% risk; education reduces anxiety."
+  },
+  {
+    "id": "372",
+    "recall": "FRONTAL CORTEX EXECUTIVE FUNCTIONING DORSOLATERAL",
+    "question": "Which frontal cortex region is responsible for executive functioning?",
+    "options": [
+      "Orbitofrontal",
+      "Dorsolateral",
+      "Parietal",
+      "Occipital"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Dorsolateral PFC manages planning, working memory, and decision-making."
+  },
+  {
+    "id": "373",
+    "recall": "GREATEST SUICIDE RISK ASIAN MALE 65 CHRONIC SI",
+    "question": "Who is at highest suicide risk?",
+    "options": [
+      "Asian female 65+ with chronic SI",
+      "Asian male 65+ with chronic SI",
+      "Asian teen female",
+      "White male age 25"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Elderly males have the highest suicide completion rates."
+  }
+]

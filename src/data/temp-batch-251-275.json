@@ -1,0 +1,352 @@
+[
+  {
+    "id": "251",
+    "recall": "FAX LABS REHAB CONTINUITY OF CARE",
+    "domain": "Advanced Practice Skills",
+    "question": "A 28-year-old male with opioid use disorder is discharged from your outpatient clinic to an inpatient rehabilitation facility on Friday afternoon. On Monday morning, his laboratory results return showing elevated liver enzymes (AST 185 U/L, ALT 210 U/L), positive hepatitis C antibody, and a creatinine of 1.8 mg/dL. The patient has already been admitted to the rehabilitation facility and is no longer under your direct care. What is the MOST appropriate action for the PMHNP to take?",
+    "options": [
+      "Provide the laboratory results directly to the patient only and document in the chart",
+      "Hold the results in the patient's file until his next scheduled outpatient follow-up appointment",
+      "Fax or securely transmit the laboratory results to the receiving rehabilitation facility immediately",
+      "Discard the results since the patient is no longer under your care"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Continuity of care is a fundamental principle in healthcare delivery and is especially critical for patients with substance use disorders transitioning between levels of care. The PMHNP has a professional and ethical obligation to ensure that clinically significant laboratory findings are communicated to the current treatment team to inform ongoing medical management. Option C is correct because faxing or securely transmitting results to the receiving facility ensures seamless care coordination, allows the rehab team to monitor for potential hepatotoxicity from medications, and addresses the patient's hepatitis C and renal function abnormalities. Option A is inappropriate because the patient may not understand the clinical significance or be able to relay the information accurately to providers. Option B delays critical information that could affect treatment decisions, violating the standard of care. Option D is unethical and potentially dangerous, as it abandons the patient and withholds vital health information. The ANA Code of Ethics emphasizes the nurse's responsibility to promote continuity of care, and HIPAA permits disclosure of protected health information for treatment purposes without additional patient authorization. (Source: ANA Code of Ethics Provision 2, HIPAA Privacy Rule 45 CFR §164.506, SAMHSA guidelines on care coordination)"
+  },
+  {
+    "id": "252",
+    "recall": "COLLABORATE OB PRENATAL MENTAL HEALTH ACCESS",
+    "domain": "Advanced Practice Skills",
+    "question": "A PMHNP working in a community mental health center notices that pregnant patients frequently report difficulty accessing timely mental health services due to transportation barriers, scheduling conflicts with prenatal appointments, and fear of stigma. The PMHNP wants to develop a sustainable model to improve mental health access for this vulnerable population. What is the BEST action to address this systems-level barrier?",
+    "options": [
+      "Avoid involvement in prenatal care settings to maintain clear professional boundaries",
+      "Collaborate with obstetric providers to establish integrated behavioral health services within prenatal clinics",
+      "Provide mental health care independently without coordinating with obstetric providers to ensure patient autonomy",
+      "Refer all pregnant patients to their primary care physicians for mental health management"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Integrated care models that embed behavioral health services within obstetric settings have been shown to significantly improve access, reduce stigma, enhance treatment adherence, and improve maternal-infant outcomes. Option B is correct because interprofessional collaboration between PMHNPs and obstetric providers creates a patient-centered care model that addresses the unique needs of pregnant individuals, reduces barriers to mental health treatment, and aligns with the Triple Aim of improving patient experience, population health, and reducing costs. This approach is strongly supported by ACOG guidelines on screening and managing perinatal mental health conditions. Option A is incorrect because appropriate collaboration does not violate professional boundaries; rather, it strengthens comprehensive care. Option C fragments care and increases the risk of adverse outcomes, as mental health conditions during pregnancy require coordination with obstetric management (e.g., medication safety, delivery planning). Option D inappropriately delegates specialized psychiatric care to primary care providers who may lack expertise in perinatal psychiatry. The PMHNP role emphasizes leadership in developing innovative care delivery models and reducing health disparities. (Source: ACOG Committee Opinion 757: Screening for Perinatal Depression, ANA Scope and Standards for Psychiatric-Mental Health Nursing, SAMHSA framework for integrated care)"
+  },
+  {
+    "id": "253",
+    "recall": "INTERVIEW AGGRESSIVE PATIENT SAFETY POSITIONING",
+    "domain": "Advanced Practice Skills",
+    "question": "A 34-year-old male with a history of intermittent explosive disorder and recent methamphetamine use presents to the psychiatric emergency department for evaluation. He appears agitated, is pacing the room, speaking loudly, and making intermittent threatening statements. The PMHNP prepares to conduct a clinical interview. What is the MOST appropriate safety measure regarding physical positioning during the interview?",
+    "options": [
+      "Sit between the patient and the exit to prevent the patient from leaving abruptly",
+      "Conduct the interview in an isolated locked room to ensure privacy and prevent interruptions",
+      "Sit closest to the exit with security staff or other team members nearby and visible",
+      "Stand directly over the patient to establish authority and demonstrate control of the situation"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Personal safety is paramount when interviewing potentially aggressive or violent patients. The PMHNP must position themselves to allow for rapid exit if the patient becomes violent, while also ensuring access to assistance. Option C is correct because sitting closest to the exit prevents entrapment, allows the clinician to leave quickly if threatened, and having staff nearby provides immediate intervention capability if needed. This is a core principle of crisis intervention and workplace violence prevention. Option A is dangerous because it blocks the clinician's escape route and increases the risk of physical harm. Option B isolates the clinician from assistance and creates an environment where violence could escalate without intervention—locked rooms should never be used for high-risk interviews. Option D is threatening and provocative, likely to escalate agitation; additionally, standing over a patient is a power posture that can be perceived as confrontational. The Occupational Safety and Health Administration (OSHA) provides guidelines for healthcare workplace violence prevention that emphasize environmental safety, positioning, and access to assistance. (Source: OSHA Guidelines for Preventing Workplace Violence for Healthcare Workers, ANA Position Statement on Violence Prevention, Emergency Nurses Association clinical practice guidelines)"
+  },
+  {
+    "id": "254",
+    "recall": "CN VII FACIAL NERVE PUFF CHEEKS",
+    "domain": "Scientific Foundation",
+    "question": "A 62-year-old female with major depressive disorder presents for follow-up after starting amitriptyline 4 weeks ago. During the neurological examination, the PMHNP asks the patient to puff out her cheeks, raise her eyebrows, and smile. The patient is unable to puff out the left side of her face, and her left nasolabial fold appears flattened. Which cranial nerve is being assessed with this maneuver, and what condition is most likely present?",
+    "options": [
+      "Cranial nerve III (oculomotor); the patient likely has oculomotor palsy",
+      "Cranial nerve V (trigeminal); the patient likely has trigeminal neuralgia",
+      "Cranial nerve VII (facial); the patient likely has Bell's palsy",
+      "Cranial nerve XII (hypoglossal); the patient likely has hypoglossal nerve damage"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Cranial nerve VII, the facial nerve, innervates the muscles of facial expression, including those that allow a patient to puff out their cheeks, close their eyes tightly, wrinkle their forehead, and smile. Option C is correct because the inability to puff out one side of the face, combined with flattening of the nasolabial fold, is classic for unilateral facial nerve palsy, most commonly Bell's palsy (idiopathic facial nerve paralysis). Bell's palsy typically presents with sudden onset unilateral facial weakness, affecting both upper and lower facial muscles. Option A is incorrect because CN III controls eye movements and pupil constriction, not facial expressions. Option B is incorrect because CN V provides sensation to the face and motor function to muscles of mastication, not facial expression. Option D is incorrect because CN XII controls tongue movements, not facial muscles. The PMHNP must be able to distinguish peripheral facial nerve palsies (which affect both upper and lower face) from central lesions such as stroke (which spare the forehead due to bilateral cortical innervation of upper facial muscles). This case also highlights the importance of ruling out stroke in patients presenting with facial asymmetry. (Source: Bates' Guide to Physical Examination, neuroanatomy references, American Academy of Neurology practice parameters)"
+  },
+  {
+    "id": "255",
+    "recall": "DISULFIRAM ANTABUSE AVOID ALCOHOL",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 45-year-old male with alcohol use disorder, severe, is being started on disulfiram (Antabuse) 250 mg daily as part of his relapse prevention plan. He has been abstinent from alcohol for 5 days and is motivated to maintain sobriety. What is the MOST essential patient education the PMHNP must provide before initiating this medication?",
+    "options": [
+      "Disulfiram immediately reduces cravings for alcohol and works within the first 24 hours",
+      "Avoid ALL products containing alcohol, including cough syrups, mouthwash, sauces, and hand sanitizers",
+      "Small amounts of wine or beer can be consumed safely while taking disulfiram",
+      "Disulfiram is only effective when combined with naltrexone or acamprosate"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Disulfiram works by inhibiting aldehyde dehydrogenase, the enzyme responsible for metabolizing acetaldehyde (a toxic byproduct of alcohol metabolism). When a patient on disulfiram consumes any alcohol, acetaldehyde accumulates, causing a severe reaction characterized by flushing, nausea, vomiting, headache, dyspnea, hypotension, and potentially cardiovascular collapse. Option B is correct because patients must be educated to avoid ALL sources of alcohol, including hidden sources such as over-the-counter cough and cold medications, mouthwash, vinegars, sauces (e.g., soy sauce, Worcestershire sauce), certain desserts, and alcohol-based hand sanitizers or topical products. Failure to avoid these products can trigger dangerous disulfiram-alcohol reactions. Option A is incorrect because disulfiram does not reduce cravings; it works as a deterrent by producing aversive effects if alcohol is consumed. Option C is dangerously incorrect and could lead to a life-threatening reaction—no amount of alcohol is safe with disulfiram. Option D is incorrect because disulfiram is effective as monotherapy, though it can be combined with other treatments in some cases. The FDA black box warning emphasizes the risk of severe reactions and the need for comprehensive patient education. (Source: FDA prescribing information for disulfiram, SAMHSA TIP 49: Incorporating Alcohol Pharmacotherapies Into Medical Practice, Stahl's Essential Psychopharmacology)"
+  },
+  {
+    "id": "256",
+    "recall": "CN XII HYPOGLOSSAL TONGUE MOVEMENT",
+    "domain": "Scientific Foundation",
+    "question": "A 58-year-old male with schizophrenia has been treated with haloperidol 10 mg twice daily for the past 8 years. During the mental status examination, the PMHNP observes fasciculations and atrophy on the left side of the patient's tongue. To formally assess cranial nerve function, the PMHNP asks the patient to stick out his tongue. Which cranial nerve is being assessed with this examination technique?",
+    "options": [
+      "Cranial nerve V (trigeminal)",
+      "Cranial nerve VII (facial)",
+      "Cranial nerve IX (glossopharyngeal)",
+      "Cranial nerve XII (hypoglossal)"
+    ],
+    "correctAnswer": 3,
+    "rationale": "Cranial nerve XII, the hypoglossal nerve, is responsible for motor innervation of the tongue, controlling tongue protrusion, retraction, and lateral movements. Option D is correct because asking the patient to stick out their tongue is the standard method for assessing CN XII function. Normally, the tongue should protrude in the midline; deviation to one side indicates weakness on that side (the tongue deviates toward the side of the lesion). In this case, the fasciculations and atrophy suggest possible lower motor neuron pathology or tardive dyskinesia affecting the tongue. Option A is incorrect because CN V provides sensory innervation to the face and motor innervation to the muscles of mastication (chewing), not tongue movement. Option B is incorrect because CN VII controls facial expression muscles, not the tongue. Option C is incorrect because CN IX (along with CN X) controls pharyngeal muscles and contributes to swallowing and the gag reflex, but not tongue protrusion. The PMHNP must be proficient in cranial nerve examination as part of comprehensive neurological assessment, particularly in patients on long-term antipsychotic therapy who are at risk for movement disorders such as tardive dyskinesia, which can affect the tongue. (Source: Bates' Guide to Physical Examination and History Taking, neurological examination references, APA practice guidelines for schizophrenia)"
+  },
+  {
+    "id": "257",
+    "recall": "TOENAIL FUNGUS KOH TESTING FIRST",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 54-year-old female presents to the PMHNP for medication management of her depression. During the visit, she mentions that her right great toenail has become thick, yellow, and brittle over the past year. She asks if you can prescribe something for it. What is the FIRST step the PMHNP should take before initiating treatment?",
+    "options": [
+      "Start oral terbinafine (Lamisil) 250 mg daily for 12 weeks immediately",
+      "Order baseline liver function tests (LFTs) before starting antifungal therapy",
+      "Scrape the nail and send clippings for potassium hydroxide (KOH) preparation and fungal culture",
+      "Start empiric oral antibiotics such as cephalexin for presumed bacterial infection"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Before initiating treatment for suspected onychomycosis (fungal nail infection), it is essential to confirm the diagnosis with laboratory testing. Option C is correct because obtaining a nail scraping or clipping for KOH preparation and fungal culture confirms the presence of fungal elements before committing the patient to a lengthy (12-16 week) course of oral antifungal therapy, which carries risks of hepatotoxicity, drug interactions, and cost. Many conditions mimic onychomycosis, including psoriasis, lichen planus, trauma, and bacterial infections, so clinical appearance alone is insufficient for diagnosis. KOH preparation can provide rapid microscopic confirmation of fungal hyphae, while culture identifies the specific organism. Option A is premature because starting terbinafine without confirming the diagnosis exposes the patient to unnecessary risks and costs. Option B is an important step before starting terbinafine, but it is not the FIRST step—diagnosis must be confirmed before ordering baseline labs for treatment. Option D is incorrect because the presentation (thick, yellow, brittle nail) is classic for fungal infection, not bacterial. PMHNPs practicing at the full scope of their license often manage common dermatologic complaints and must adhere to evidence-based diagnostic protocols. (Source: American Academy of Dermatology guidelines for onychomycosis, UpToDate clinical practice guidelines, FDA prescribing information for terbinafine)"
+  },
+  {
+    "id": "258",
+    "recall": "CHERRY URINE MYOGLOBINURIA RHABDOMYOLYSIS",
+    "domain": "Scientific Foundation",
+    "question": "A 26-year-old male with schizoaffective disorder taking clozapine 400 mg daily presents to the emergency department with severe muscle pain, weakness, and confusion after participating in an intense CrossFit workout in hot weather. He reports that his urine has turned a dark cherry-red color. Vital signs show temperature 101.2°F, heart rate 118 bpm, and blood pressure 142/88 mmHg. What laboratory test is MOST critical to order immediately?",
+    "options": [
+      "Complete blood count (CBC) with differential",
+      "Serum myoglobin level and creatine kinase (CK)",
+      "Serum prolactin level",
+      "Thyroid-stimulating hormone (TSH)"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Cherry-red or cola-colored urine following intense physical exertion, especially in hot conditions, is highly suggestive of rhabdomyolysis—a potentially life-threatening condition characterized by skeletal muscle breakdown and release of intracellular contents (myoglobin, creatine kinase, electrolytes) into the bloodstream. Option B is correct because measuring serum myoglobin and creatine kinase (CK) levels confirms the diagnosis of rhabdomyolysis. Myoglobin released from damaged muscle is filtered by the kidneys and causes the characteristic dark urine; myoglobin is nephrotoxic and can precipitate acute kidney injury. CK levels are typically markedly elevated (often >5,000 U/L). This patient is at particularly high risk due to clozapine use (which can cause metabolic effects), heat exposure, and strenuous exercise. Option A (CBC) is not specific for rhabdomyolysis. Option C (prolactin) would be relevant if neuroleptic malignant syndrome (NMS) were suspected, but the clinical presentation is more consistent with exertional rhabdomyolysis. Option D (TSH) is not emergently indicated. Additional critical labs include electrolytes (to assess for hyperkalemia), renal function (BUN/creatinine), and urinalysis (for myoglobinuria). Treatment involves aggressive IV hydration to prevent renal failure. (Source: Harrison's Principles of Internal Medicine, UpToDate guidelines on rhabdomyolysis, FDA safety warnings on antipsychotics and heat exposure)"
+  },
+  {
+    "id": "259",
+    "recall": "DEPAKOTE DARK URINE CHECK LFT",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 32-year-old female with bipolar I disorder has been maintained on divalproex sodium (Depakote) 1000 mg twice daily for the past 18 months with good mood stabilization. She calls the office reporting that over the past week, her urine has become dark brown, and she has been feeling more fatigued than usual. She denies fever, dysuria, or flank pain. What is the MOST appropriate laboratory test to order immediately?",
+    "options": [
+      "Complete blood count (CBC) to assess for infection or anemia",
+      "Liver function tests (AST, ALT, bilirubin, alkaline phosphatase)",
+      "Thyroid-stimulating hormone (TSH) to evaluate for hypothyroidism",
+      "Blood urea nitrogen (BUN) and creatinine to assess renal function"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Dark brown or tea-colored urine in a patient taking valproate (Depakote) is a red flag for potential hepatotoxicity, which can manifest as elevated liver enzymes, hyperbilirubinemia (causing dark urine), and in severe cases, hepatic failure. Option B is correct because liver function tests (LFTs) including AST, ALT, bilirubin, and alkaline phosphatase must be ordered immediately to assess for drug-induced liver injury. Valproate carries an FDA black box warning for hepatotoxicity, particularly in children under 2 years and patients on polytherapy, but it can occur at any age. Dark urine suggests conjugated hyperbilirubinemia (bilirubinuria), which occurs when the liver is unable to properly process bilirubin. Associated symptoms may include jaundice, right upper quadrant pain, nausea, and fatigue. Option A is not the priority given the clinical picture. Option C might explain fatigue but does not account for dark urine. Option D would be appropriate if the patient had risk factors for renal impairment, but dark brown urine is more characteristic of hepatic dysfunction than renal disease (which typically causes concentrated yellow-amber urine). If LFTs are significantly elevated, valproate must be discontinued immediately. The PMHNP must educate patients to report signs of hepatotoxicity and ensure regular monitoring. (Source: FDA prescribing information for divalproex sodium, Stahl's Essential Psychopharmacology, hepatology references)"
+  },
+  {
+    "id": "260",
+    "recall": "ERYTHROMYCIN CARBAMAZEPINE INTERACTION REDUCE DOSE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 40-year-old male with bipolar disorder is maintained on carbamazepine (Tegretol) 400 mg twice daily with a therapeutic serum level of 8 mcg/mL. He develops acute bronchitis and his primary care provider prescribes erythromycin 500 mg four times daily for 10 days. Three days later, the patient calls reporting severe dizziness, diplopia, ataxia, and nausea. What is the MOST appropriate intervention?",
+    "options": [
+      "Increase the carbamazepine dose to overcome the interaction",
+      "Discontinue erythromycin immediately and switch to a different antibiotic",
+      "Reduce the carbamazepine dose and monitor serum levels closely",
+      "Switch from carbamazepine to lithium carbonate"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Erythromycin is a potent inhibitor of CYP3A4, the enzyme responsible for metabolizing carbamazepine. When erythromycin is added to carbamazepine therapy, carbamazepine metabolism is inhibited, leading to rapid accumulation and elevated serum levels, which can cause toxicity. Option C is correct because the patient is exhibiting classic signs of carbamazepine toxicity (dizziness, diplopia, ataxia, nausea), and the carbamazepine dose must be reduced immediately to prevent further toxicity. Serum carbamazepine levels should be obtained urgently and monitored closely. Once erythromycin is completed, carbamazepine levels will decrease, and the dose may need to be increased back to baseline. Option A is incorrect and dangerous—increasing the dose would worsen toxicity. Option B addresses the interaction but may not be feasible if the antibiotic course is necessary; a better approach is to switch to a non-interacting antibiotic (e.g., azithromycin, which has less CYP3A4 inhibition, or doxycycline) and reduce carbamazepine. Option D is an overreaction and destabilizes the patient's mood disorder. The PMHNP must be vigilant about drug-drug interactions, particularly with CYP450 inhibitors and inducers. Macrolide antibiotics (erythromycin, clarithromycin) are strong CYP3A4 inhibitors, while azithromycin is a safer alternative. (Source: Stahl's Essential Psychopharmacology, Flockhart CYP450 Drug Interaction Table, FDA prescribing information for carbamazepine)"
+  },
+  {
+    "id": "261",
+    "recall": "SMOKING CESSATION ZYPREXA DECREASE DOSE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 48-year-old female with schizophrenia has been stable on olanzapine (Zyprexa) 20 mg nightly for the past 3 years. She is a heavy smoker (1.5 packs per day) and recently enrolled in a smoking cessation program. After 4 weeks of abstinence from cigarettes, she presents reporting increased sedation, weight gain of 8 pounds, and difficulty waking up in the morning. What pharmacokinetic change has most likely occurred, and what is the appropriate intervention?",
+    "options": [
+      "Smoking cessation has decreased olanzapine levels; increase the dose",
+      "Smoking cessation has increased olanzapine levels; decrease the dose",
+      "Smoking cessation has no effect on olanzapine levels; maintain the current dose",
+      "Smoking cessation requires addition of lithium for mood stabilization"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Cigarette smoking induces CYP1A2, the enzyme responsible for metabolizing olanzapine and several other psychiatric medications (including clozapine, duloxetine, and some tricyclic antidepressants). When a patient who smokes heavily stops smoking, CYP1A2 induction gradually subsides over 1-2 weeks, resulting in decreased metabolism of olanzapine and increased serum drug levels. Option B is correct because the patient is now experiencing symptoms consistent with increased olanzapine exposure (sedation, weight gain, difficulty waking), and the olanzapine dose should be reduced by approximately 25-30% to compensate for the loss of CYP1A2 induction. Failure to adjust the dose may result in excessive sedation, metabolic side effects, and increased fall risk. Option A is incorrect and opposite—smoking cessation increases, not decreases, drug levels. Option C is incorrect because smoking status significantly affects olanzapine pharmacokinetics. Option D is not indicated. The PMHNP should anticipate this interaction when patients quit smoking and proactively adjust doses to maintain therapeutic levels while minimizing side effects. Conversely, if a patient resumes smoking, olanzapine doses may need to be increased. This is a critical pharmacokinetic principle for the ANCC exam. (Source: Stahl's Essential Psychopharmacology, FDA prescribing information for olanzapine, Flockhart CYP450 Drug Interaction Table)"
+  },
+  {
+    "id": "262",
+    "recall": "TEGRETOL REDUCES FLONASE EFFECTIVENESS",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 36-year-old male with bipolar disorder type I is maintained on carbamazepine (Tegretol) 600 mg twice daily. He sees his allergist for seasonal allergic rhinitis and is prescribed fluticasone nasal spray (Flonase). After 6 weeks of daily use, he reports that his nasal congestion and sneezing have not improved at all, despite adherence to the medication. Which medication is MOST likely responsible for the reduced effectiveness of fluticasone?",
+    "options": [
+      "Lithium carbonate",
+      "Lamotrigine (Lamictal)",
+      "Carbamazepine (Tegretol)",
+      "Divalproex sodium (Depakote)"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Carbamazepine (Tegretol) is a potent inducer of multiple cytochrome P450 enzymes, including CYP3A4, which is responsible for metabolizing many medications, including corticosteroids such as fluticasone. Option C is correct because carbamazepine significantly increases the metabolism of fluticasone, reducing its systemic and local therapeutic effects. This enzyme induction can reduce the effectiveness of inhaled and nasal corticosteroids, oral contraceptives, anticoagulants, immunosuppressants, antiretrovirals, and many other medications. The patient's allergist should be informed of the carbamazepine use, and alternative treatments such as antihistamines, leukotriene inhibitors (montelukast), or higher doses of intranasal corticosteroids may be considered. Option A is incorrect because lithium does not significantly affect CYP450 enzymes. Option B is incorrect because lamotrigine is not a CYP450 inducer. Option D is incorrect because valproate is a CYP enzyme inhibitor, not an inducer. The PMHNP must counsel patients on the broad effects of enzyme-inducing medications and coordinate care with other specialists to adjust medication regimens accordingly. This is a high-yield concept for the ANCC exam. (Source: Stahl's Essential Psychopharmacology, Flockhart CYP450 Drug Interaction Table, pharmacology references)"
+  },
+  {
+    "id": "263",
+    "recall": "PERFORMANCE ANXIETY ALBUTEROL SSRI NOT BETA BLOCKER",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 29-year-old female graduate student with a history of asthma presents requesting treatment for performance anxiety related to public presentations. She reports palpitations, tremor, and sweating before speaking in front of her class. She uses albuterol inhaler 2 puffs as needed for asthma exacerbations approximately 3 times per week. She requests a beta-blocker because her roommate uses propranolol for similar symptoms. What is the BEST pharmacologic maintenance therapy for this patient?",
+    "options": [
+      "Propranolol 10-20 mg as needed before presentations",
+      "Sertraline 25 mg daily, titrated to 50-100 mg daily",
+      "Clonazepam 0.5 mg as needed before presentations",
+      "Imipramine 25 mg daily titrated to 150 mg daily"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Performance anxiety (a subtype of social anxiety disorder) can be treated with either as-needed beta-blockers (for infrequent performance situations) or daily SSRIs (for more pervasive or frequent anxiety). However, in this patient with asthma who requires regular albuterol use, beta-blockers are contraindicated. Option B is correct because selective serotonin reuptake inhibitors (SSRIs) such as sertraline are first-line treatments for social anxiety disorder and performance anxiety, are safe in patients with asthma, and do not interact with beta-agonists like albuterol. SSRIs reduce overall anxiety and can be used long-term. Option A is contraindicated because beta-blockers (even selective beta-1 blockers like metoprolol) can cause bronchoconstriction and antagonize the bronchodilating effects of albuterol, potentially triggering life-threatening asthma exacerbations. Even cardioselective beta-blockers carry this risk. Option C (benzodiazepine) may provide acute relief but is not ideal for maintenance therapy due to risks of dependence, tolerance, and cognitive impairment. Option D (TCA) is a third-line option with significant anticholinergic and cardiac side effects. The PMHNP must always assess for comorbid medical conditions and contraindications before prescribing psychiatric medications. (Source: FDA prescribing information for beta-blockers, APA Practice Guideline for the Treatment of Patients with Panic Disorder, pulmonary pharmacology references)"
+  },
+  {
+    "id": "264",
+    "recall": "INTERFERON WELLBUTRIN LEXAPRO INCREASE SSRI",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 44-year-old male with chronic hepatitis C and comorbid major depressive disorder is being treated with pegylated interferon-alpha therapy by his hepatologist. His psychiatric medications include bupropion (Wellbutrin) 150 mg twice daily and escitalopram (Lexapro) 10 mg daily, which previously controlled his depression well. Four weeks after starting interferon, he reports worsening depressed mood, anhedonia, fatigue, and passive suicidal ideation. What is the MOST appropriate intervention?",
+    "options": [
+      "Discontinue interferon therapy immediately to prevent further mood deterioration",
+      "Increase escitalopram (Lexapro) to 20 mg daily and reassess in 2-4 weeks",
+      "Decrease bupropion (Wellbutrin) to 150 mg daily to reduce activation",
+      "Start an atypical antipsychotic such as quetiapine for augmentation"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Interferon-alpha therapy is well-known to cause or exacerbate depression in 30-50% of patients, likely due to its effects on serotonin, dopamine, and inflammatory cytokines. Patients with pre-existing depression are at particularly high risk. Option B is correct because increasing the SSRI dose (escitalopram from 10 mg to 20 mg daily) addresses the interferon-induced depression while allowing the patient to continue necessary antiviral treatment. SSRIs have been shown in clinical trials to be effective in preventing and treating interferon-associated depression. Close monitoring for suicidal ideation is essential. Option A is incorrect because discontinuing interferon may compromise treatment of the patient's hepatitis C, which could have serious long-term consequences; psychiatric management should be optimized first in collaboration with the hepatologist. Option C is incorrect because bupropion is not causing the problem—interferon is—and reducing bupropion may worsen depression. Option D is premature; optimizing antidepressant therapy is the first step before adding augmentation strategies. Some hepatologists use prophylactic antidepressants before starting interferon in high-risk patients. The PMHNP must be knowledgeable about medication-induced psychiatric side effects and coordinate care with other specialists. (Source: FDA prescribing information for interferon-alpha, literature on interferon-induced depression, APA practice guidelines)"
+  },
+  {
+    "id": "265",
+    "recall": "ACCUTANE WELLBUTRIN MOOD DESTABILIZATION RISK",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 22-year-old male college student presents to the PMHNP for treatment of major depressive disorder. He reports low mood, difficulty concentrating, and decreased motivation for the past 8 weeks. His medical history is significant for severe nodular acne, for which he was started on isotretinoin (Accutane) 60 mg daily by his dermatologist 3 months ago. The PMHNP is considering starting bupropion (Wellbutrin) for depression. What is the PRIMARY concern when prescribing bupropion in this patient?",
+    "options": [
+      "Increased risk of hyperthyroidism due to drug interaction",
+      "Increased risk of mood destabilization, suicidal ideation, or worsening depression",
+      "Increased risk of developing type 2 diabetes mellitus",
+      "Increased risk of severe hypertension and hypertensive crisis"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Isotretinoin (Accutane) carries an FDA black box warning for psychiatric adverse effects, including depression, mood changes, psychosis, suicidal ideation, suicide attempts, and completed suicide. The exact mechanism is unclear but may involve alterations in serotonin and dopamine pathways. Option B is correct because the PMHNP must be highly cautious when treating a patient on isotretinoin for depression, as the combination of isotretinoin's psychiatric risks and initiation of antidepressant therapy creates a complex clinical picture. Close monitoring for worsening mood, emergence of suicidal thoughts, and behavioral changes is critical. Some experts recommend avoiding isotretinoin in patients with active depression or coordinating with dermatology to consider alternative acne treatments. If bupropion is started, the patient requires frequent follow-up (weekly initially) to assess response and safety. Option A is incorrect—neither medication significantly affects thyroid function. Option C is incorrect—neither medication increases diabetes risk. Option D is incorrect—while bupropion can cause mild increases in blood pressure in some patients, isotretinoin does not interact to cause hypertensive crisis. The PMHNP must obtain a thorough medication history, including dermatologic and other specialty medications, and understand their psychiatric implications. (Source: FDA prescribing information for isotretinoin, FDA MedWatch safety alerts, dermatology and psychiatry literature on isotretinoin psychiatric effects)"
+  },
+  {
+    "id": "266",
+    "recall": "DEPAKOTE LAMICTAL SJS RISK DOUBLES LEVELS",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 38-year-old female with bipolar I disorder is currently taking divalproex sodium (Depakote) 1500 mg daily with good mood stabilization. Due to persistent depressive symptoms, the PMHNP decides to add lamotrigine (Lamictal) using the standard titration schedule. What serious adverse reaction is the patient at INCREASED risk for when combining these two medications?",
+    "options": [
+      "Excessive weight gain and metabolic syndrome",
+      "Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN)",
+      "Hypothyroidism and thyroid dysfunction",
+      "Leukocytosis and elevated white blood cell count"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Lamotrigine carries a black box warning for serious dermatologic reactions, including Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN), which are life-threatening conditions characterized by widespread blistering, skin sloughing, and mucosal involvement. Option B is correct because valproate (Depakote) inhibits the glucuronidation of lamotrigine, effectively doubling lamotrigine serum levels and significantly increasing the risk of SJS/TEN. When lamotrigine is combined with valproate, the starting dose must be reduced by 50% and the titration schedule must be slower to minimize this risk. The standard lamotrigine dose escalation is 25 mg every other day for 2 weeks, then 25 mg daily for 2 weeks, then gradual increases—but when combined with valproate, the initial dose is often 12.5 mg daily or every other day. Patients must be educated to immediately report any rash, fever, or mucosal lesions, and lamotrigine must be discontinued at the first sign of rash unless the rash is clearly not drug-related. Option A is incorrect—while both medications can cause weight gain, this is not the primary concern. Option C is incorrect—hypothyroidism is not associated with this combination. Option D is incorrect—leukocytosis is not a known risk. The PMHNP must be proficient in complex medication regimens and dosing adjustments to prevent serious adverse events. (Source: FDA prescribing information for lamotrigine, Stahl's Essential Psychopharmacology, black box warnings)"
+  },
+  {
+    "id": "267",
+    "recall": "ODD FIRM CONSISTENT PARENTING FIRST LINE",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 9-year-old boy is brought to the PMHNP by his parents for evaluation of persistent defiant and argumentative behavior at home and school over the past 8 months. He frequently loses his temper, argues with adults, refuses to comply with rules, and deliberately annoys his siblings. He does not exhibit physical aggression or cruelty to animals. His teacher reports he is academically capable but frequently disruptive. What is the FIRST-LINE treatment for oppositional defiant disorder (ODD)?",
+    "options": [
+      "Selective serotonin reuptake inhibitor (SSRI) such as fluoxetine",
+      "Atypical antipsychotic such as risperidone to reduce irritability",
+      "Parent management training (PMT) and behavioral interventions focused on firm, consistent parenting skills",
+      "Stimulant medication such as methylphenidate to improve behavior"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Oppositional defiant disorder (ODD) is characterized by a pattern of angry/irritable mood, argumentative/defiant behavior, and vindictiveness lasting at least 6 months. The first-line evidence-based treatment for ODD is psychosocial intervention, not medication. Option C is correct because parent management training (PMT), behavioral parent training, and family-based interventions have the strongest evidence base for treating ODD. These interventions teach parents to use positive reinforcement, consistent consequences, clear expectations, and effective communication strategies. Children respond best when caregivers provide structure, predictability, and appropriate limit-setting. Cognitive-behavioral therapy (CBT) for the child may also be beneficial. Option A is incorrect—SSRIs are not indicated for ODD unless there is comorbid anxiety or depression. Option B is incorrect—antipsychotics are reserved for severe aggression or when ODD co-occurs with other conditions like autism or intellectual disability, and they carry significant metabolic and neurological risks. Option D is incorrect—stimulants are indicated for ADHD, not ODD, although treating comorbid ADHD may improve oppositional behavior. The PMHNP should assess for comorbid conditions (ADHD, anxiety, learning disorders) and coordinate multimodal treatment. (Source: DSM-5-TR diagnostic criteria, APA practice parameters for disruptive behavior disorders, evidence-based psychotherapy guidelines)"
+  },
+  {
+    "id": "268",
+    "recall": "13 YEAR OLD ANXIETY 6 MONTHS GAD",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 13-year-old African American female presents with her mother to the PMHNP for evaluation of persistent anxiety. Six months ago, there was a drive-by shooting in her neighborhood that she witnessed from her window. Since that time, she reports excessive worry about her safety, her family's safety, school performance, and her health. She has difficulty concentrating, feels restless, experiences muscle tension, and has trouble falling asleep. She denies re-experiencing the shooting, nightmares about the event, or avoidance of reminders. What is the MOST appropriate diagnosis?",
+    "options": [
+      "Posttraumatic stress disorder (PTSD)",
+      "Adjustment disorder with anxious mood",
+      "Generalized anxiety disorder (GAD)",
+      "Acute stress disorder (ASD)"
+    ],
+    "correctAnswer": 2,
+    "rationale": "The DSM-5-TR criteria for generalized anxiety disorder (GAD) require excessive anxiety and worry about multiple events or activities, occurring more days than not for at least 6 months, with difficulty controlling the worry. In children, only one associated symptom is required (versus three in adults): restlessness, fatigue, difficulty concentrating, irritability, muscle tension, or sleep disturbance. Option C is correct because this patient meets criteria for GAD: duration of 6 months, excessive and generalized worry (not limited to the traumatic event), multiple associated symptoms (concentration difficulty, restlessness, muscle tension, insomnia), and functional impairment. The worry has generalized beyond the shooting incident to include school, health, and family safety. Option A (PTSD) is incorrect because the patient lacks the core PTSD symptom clusters: intrusion symptoms (flashbacks, nightmares), avoidance of trauma-related stimuli, negative alterations in cognition/mood, and hyperarousal specifically related to the traumatic event. She is not re-experiencing the shooting or avoiding reminders. Option B (adjustment disorder) is incorrect because the duration exceeds 6 months and the symptoms are more pervasive than expected for an adjustment disorder. Option D (ASD) is incorrect because ASD occurs within 3 days to 1 month after trauma exposure. Treatment for GAD in adolescents includes cognitive-behavioral therapy (CBT) as first-line, with SSRIs (e.g., sertraline, fluoxetine) if symptoms are moderate to severe. (Source: DSM-5-TR, APA practice guidelines for anxiety disorders in children and adolescents)"
+  },
+  {
+    "id": "269",
+    "recall": "RELUCTANT CHILD OPEN ENDED QUESTIONS",
+    "domain": "Psychotherapy and Related Theories",
+    "question": "A 10-year-old boy is brought to the PMHNP by his parents for evaluation of school refusal and social withdrawal. During the initial interview, the child sits quietly, avoids eye contact, provides one-word answers, and appears reluctant to engage. The PMHNP wants to facilitate communication and build rapport. What is the MOST effective interviewing technique to use with this child?",
+    "options": [
+      "Closed-ended questions that require only yes or no answers to reduce pressure",
+      "Direct yes/no questions to make the interview faster and less anxiety-provoking",
+      "Open-ended questions that encourage the child to express thoughts and feelings in his own words",
+      "Forced-choice questions that limit the child's responses to two options"
+    ],
+    "correctAnswer": 2,
+    "rationale": "When interviewing children and adolescents, especially those who are reluctant, anxious, or withdrawn, open-ended questions are the most effective technique for facilitating communication, building therapeutic alliance, and gathering meaningful clinical information. Option C is correct because open-ended questions such as 'Tell me about what's been happening at school' or 'What do you like to do for fun?' encourage children to express themselves in their own words, provide richer narrative detail, and convey respect for the child's perspective. Open-ended questions also help the clinician assess the child's developmental level, language skills, and emotional state. This approach aligns with child-centered and trauma-informed interviewing principles. Option A and B (closed-ended and yes/no questions) are less effective because they elicit minimal information, can feel interrogative, and may increase the child's anxiety or shut down communication. While closed-ended questions have a role in gathering specific information, they should not dominate the interview with a reluctant child. Option D (forced-choice questions) is similarly limiting. Additional rapport-building strategies include using developmentally appropriate language, incorporating play or drawing, validating the child's feelings, ensuring confidentiality (with appropriate limits), and allowing silence without pressure. The PMHNP should also assess for trauma, bullying, learning disabilities, and family stressors that may contribute to school refusal. (Source: APA practice parameters for child psychiatric evaluation, child development and interviewing references, trauma-informed care principles)"
+  },
+  {
+    "id": "270",
+    "recall": "ACE INHIBITOR CARDIAC FAILURE HYPERTENSION",
+    "domain": "Scientific Foundation",
+    "question": "A 58-year-old male with a history of major depressive disorder and recently diagnosed heart failure with reduced ejection fraction (HFrEF) presents to the PMHNP for medication management. His cardiologist has started him on lisinopril 10 mg daily and metoprolol succinate 25 mg daily. The patient asks the PMHNP to explain why he needs to take lisinopril. What is the PRIMARY indication for ACE inhibitors such as lisinopril?",
+    "options": [
+      "Treatment of gastroesophageal reflux disease (GERD) and peptic ulcer disease",
+      "Treatment of heart failure and hypertension by reducing afterload and preventing cardiac remodeling",
+      "Treatment of asthma and chronic obstructive pulmonary disease (COPD)",
+      "Treatment of rheumatoid arthritis and inflammatory joint disease"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Angiotensin-converting enzyme (ACE) inhibitors such as lisinopril, enalapril, and ramipril are cornerstone medications in the treatment of heart failure with reduced ejection fraction (HFrEF) and hypertension. Option B is correct because ACE inhibitors work by blocking the conversion of angiotensin I to angiotensin II, a potent vasoconstrictor. This leads to vasodilation (reduced afterload), decreased aldosterone secretion (reduced sodium and water retention), and prevention of pathological cardiac remodeling. In heart failure, ACE inhibitors improve symptoms, reduce hospitalizations, and decrease mortality. They are also first-line agents for hypertension. Common side effects include dry cough (due to bradykinin accumulation), hyperkalemia, and angioedema (rare but serious). Option A is incorrect—ACE inhibitors are not used for GERD; proton pump inhibitors (PPIs) and H2 blockers are used. Option C is incorrect—ACE inhibitors are not bronchodilators; they can actually cause cough and should be used cautiously in patients with reactive airway disease. Option D is incorrect—ACE inhibitors are not used for arthritis. The PMHNP must have a solid understanding of common cardiovascular medications, as many psychiatric patients have medical comorbidities. Additionally, ACE inhibitors may interact with lithium (increasing lithium levels) and NSAIDs (reducing antihypertensive efficacy and increasing renal risk). (Source: American Heart Association guidelines for heart failure management, pharmacology references, FDA prescribing information)"
+  },
+  {
+    "id": "271",
+    "recall": "FAMILY CRISIS REVIEW PAST COPING MECHANISMS",
+    "domain": "Psychotherapy and Related Theories",
+    "question": "A family of four (parents and two adolescent children) presents to the PMHNP for an initial crisis intervention session following the sudden job loss of the primary breadwinner and eviction from their home. The family appears overwhelmed, disorganized, and reports feeling hopeless about their situation. What is the FIRST priority intervention in crisis therapy with this family?",
+    "options": [
+      "Teach the family new, advanced coping strategies they have never tried before",
+      "Review and assess the family's past and current coping mechanisms to identify strengths and resources",
+      "Refer the family immediately to intensive long-term family therapy",
+      "Explore the family's financial situation and childhood experiences in detail"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Crisis intervention is a time-limited, goal-directed approach focused on restoring the individual or family to their pre-crisis level of functioning as quickly as possible. The foundational principle of crisis intervention is to build on existing strengths and coping mechanisms rather than introducing entirely new strategies during acute distress. Option B is correct because the FIRST step in crisis intervention is to assess what coping strategies the family has used successfully in the past (e.g., problem-solving, support from extended family, religious involvement, community resources) and what they are currently using. This assessment identifies resilience factors, natural supports, and adaptive mechanisms that can be reinforced and mobilized immediately. Helping the family recognize their existing strengths reduces feelings of helplessness and empowers them to take action. Option A is incorrect because teaching brand-new coping strategies during acute crisis can overwhelm an already distressed family and is less effective than reinforcing what has worked before. Option C is premature—crisis intervention is the appropriate initial treatment; long-term therapy may be needed later but is not the first step. Option D is too exploratory and not appropriate for the acute crisis phase, which requires immediate stabilization and problem-solving. Additional crisis intervention components include ensuring safety, providing psychoeducation, connecting to concrete resources (housing, financial assistance), and developing a short-term action plan. (Source: Crisis Intervention Models and Theories, APA guidelines on brief therapy, family therapy references)"
+  },
+  {
+    "id": "272",
+    "recall": "STIMULANTS SCHIZOPHRENIA POTENTIATE DOPAMINE",
+    "domain": "Scientific Foundation",
+    "question": "A 32-year-old male with schizophrenia, stable on risperidone 4 mg twice daily, presents to the PMHNP with complaints of difficulty concentrating, low energy, and decreased motivation. He wonders if he has ADHD and requests a trial of stimulant medication. He denies current hallucinations or delusions. Why must the PMHNP use extreme caution when considering stimulant therapy in patients with schizophrenia?",
+    "options": [
+      "Stimulants decrease GABA levels and cause severe sedation in patients with schizophrenia",
+      "Stimulants potentiate dopamine release in the brain and can exacerbate psychotic symptoms such as hallucinations and delusions",
+      "Stimulants excessively increase serotonin levels and cause serotonin syndrome",
+      "Stimulants cause severe orthostatic hypotension and increase fall risk in patients on antipsychotics"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The dopamine hypothesis of schizophrenia posits that psychotic symptoms (positive symptoms such as hallucinations and delusions) result from excessive dopaminergic activity in the mesolimbic pathway. Antipsychotic medications work primarily by blocking dopamine D2 receptors, thereby reducing this hyperactivity. Option B is correct because stimulant medications (methylphenidate, amphetamines) work by increasing synaptic dopamine and norepinephrine, which can directly counteract the effects of antipsychotic medications and precipitate or worsen psychotic symptoms. While some evidence suggests that carefully selected patients with schizophrenia and comorbid ADHD may tolerate low-dose stimulants if they are stable on antipsychotics, this must be approached with extreme caution, close monitoring, and often consultation with a specialist. Alternative treatments for attentional and motivational symptoms should be considered first, including optimizing the antipsychotic regimen (e.g., switching to an agent with fewer negative symptom effects like aripiprazole), addressing substance use, treating comorbid depression, and considering non-stimulant ADHD medications (atomoxetine, bupropion). Option A is incorrect—stimulants do not primarily affect GABA or cause sedation. Option C is incorrect—stimulants increase dopamine and norepinephrine, not serotonin, and do not typically cause serotonin syndrome alone. Option D is incorrect—orthostatic hypotension is more commonly associated with antipsychotics, not stimulants. (Source: Stahl's Essential Psychopharmacology, dopamine hypothesis of schizophrenia, APA practice guidelines for schizophrenia)"
+  },
+  {
+    "id": "273",
+    "recall": "NIGHT TERRORS NO RECALL NON REM SLEEP",
+    "domain": "Diagnosis and Treatment",
+    "question": "A 6-year-old girl is brought to the PMHNP by her parents who report that for the past 6 months, she has been waking up 1-2 hours after falling asleep, screaming inconsolably, appearing terrified, with her eyes open but seeming unaware of her surroundings. The episodes last 5-10 minutes, and she does not remember them the next morning. She goes back to sleep without difficulty after the episodes. What is the MOST likely diagnosis?",
+    "options": [
+      "Nightmares (dream anxiety disorder)",
+      "Night terrors (sleep terrors)",
+      "Posttraumatic stress disorder (PTSD)",
+      "Separation anxiety disorder"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Night terrors (also called sleep terrors) are a parasomnia occurring during non-REM (slow-wave) sleep, typically in the first third of the night (1-3 hours after sleep onset). They are most common in children aged 3-8 years. Option B is correct because the key features of night terrors include: sudden arousal with screaming or crying, intense fear with autonomic signs (tachycardia, sweating, dilated pupils), appearing awake but being unresponsive to comforting, no memory of the episode upon awakening, and occurrence during non-REM sleep. Children typically return to sleep after the episode and have no recollection in the morning. Night terrors are distinct from nightmares and do not indicate psychopathology; they are often associated with sleep deprivation, stress, or fever, and most children outgrow them. Option A (nightmares) is incorrect because nightmares occur during REM sleep (later in the night), the child is easily awakened and comforted, and the child usually remembers the frightening dream content. Option C (PTSD) is less likely in the absence of a known traumatic event, and PTSD nightmares typically involve re-experiencing specific trauma content that the child can recall. Option D (separation anxiety) does not explain the episodic nocturnal screaming with amnesia. Management includes reassurance, sleep hygiene, ensuring safety during episodes (removing hazards), and scheduled awakenings if episodes are predictable. Pharmacotherapy is rarely needed. (Source: DSM-5-TR, ICSD-3 International Classification of Sleep Disorders, pediatric sleep medicine references)"
+  },
+  {
+    "id": "274",
+    "recall": "4 YEAR OLD MAGICAL THINKING PREOPERATIONAL STAGE",
+    "domain": "Scientific Foundation",
+    "question": "A 4-year-old boy is brought to the PMHNP by his mother, who is concerned that he talks about elaborate dreams involving monsters under his bed and magical creatures that he believes are real. He also insists that his stuffed animals have feelings and need to eat dinner with him. The mother worries he might be developing a thought disorder. What is the MOST appropriate response by the PMHNP?",
+    "options": [
+      "Diagnose early-onset schizophrenia and refer for antipsychotic medication evaluation",
+      "Reassure the mother that magical thinking, animism, and rich fantasy play are developmentally normal for a 4-year-old child in the preoperational stage",
+      "Order an MRI of the brain to rule out structural abnormalities",
+      "Start low-dose risperidone to prevent progression of psychotic symptoms"
+    ],
+    "correctAnswer": 1,
+    "rationale": "According to Jean Piaget's theory of cognitive development, children aged 2-7 years are in the preoperational stage, characterized by symbolic thinking, egocentrism, animism (attributing life and feelings to inanimate objects), and magical thinking (believing that thoughts can cause external events). Option B is correct because the behaviors described—believing in monsters, attributing feelings to stuffed animals, and having a rich fantasy life—are entirely normal and expected for a 4-year-old child. These represent healthy cognitive and imaginative development, not psychopathology. The PMHNP should provide psychoeducation to the parent about normal developmental milestones and reassure her that these behaviors will evolve as the child matures and develops concrete operational thinking (around age 7-11). Option A is incorrect and could cause harm—early-onset schizophrenia is exceedingly rare before age 5 and would present with disorganized behavior, social withdrawal, and deterioration in functioning, not developmentally appropriate fantasy play. Option C (MRI) is not indicated in the absence of neurological signs or developmental regression. Option D is inappropriate and harmful—antipsychotics are not indicated for normal development and carry significant risks in young children. The PMHNP should assess for any true developmental delays, language concerns, or social impairments, but in this case, the behavior is typical. (Source: Piaget's stages of cognitive development, child development references, DSM-5-TR childhood psychotic disorders)"
+  },
+  {
+    "id": "275",
+    "recall": "ALCOHOL DEHYDROGENASE MEN WOMEN INTOXICATION",
+    "domain": "Scientific Foundation",
+    "question": "A 28-year-old female patient with alcohol use disorder asks the PMHNP why she becomes intoxicated more quickly than her male friends when drinking the same amount of alcohol, even though they have similar body weights. What is the PRIMARY physiological reason for this difference in alcohol metabolism between men and women?",
+    "options": [
+      "Women have a higher percentage of total body water than men, which increases alcohol distribution",
+      "Men have higher levels of gastric alcohol dehydrogenase enzyme, leading to greater first-pass metabolism of alcohol",
+      "Women metabolize alcohol more rapidly than men due to higher hepatic enzyme activity",
+      "Men absorb alcohol more slowly from the gastrointestinal tract than women"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Gender differences in alcohol metabolism are well-established and have significant clinical implications for intoxication, health consequences, and substance use treatment. Option B is correct because men have significantly higher levels of gastric alcohol dehydrogenase (ADH), the enzyme that metabolizes alcohol in the stomach before it enters the bloodstream (first-pass metabolism). As a result, men metabolize a greater proportion of ingested alcohol before systemic absorption, leading to lower blood alcohol concentrations compared to women who consume the same amount. Additionally, women have a lower percentage of total body water and higher percentage of body fat compared to men of similar weight, which results in higher blood alcohol concentrations because alcohol is water-soluble and distributes less in fatty tissue. These combined factors mean that women achieve higher blood alcohol levels than men after consuming equivalent amounts of alcohol, leading to faster intoxication and greater risk of alcohol-related organ damage (liver disease, cardiomyopathy, brain damage). Option A is backward—women have less body water, not more, which contributes to higher BAC. Option C is incorrect—women metabolize alcohol more slowly, not faster. Option D is incorrect—absorption rates are similar, but first-pass metabolism differs. This knowledge is critical for the PMHNP when screening, assessing, and educating patients about alcohol use, particularly in women. (Source: NIAAA research on gender differences in alcohol metabolism, pharmacology references, SAMHSA guidelines)"
+  }
+]

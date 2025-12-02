@@ -1,0 +1,327 @@
+[
+  {
+    "id": "276",
+    "recall": "DISSEMINATED ENCEPHALOMYELITIS ASSESS ASYMMETRY",
+    "question": "A patient suspected of acute disseminated encephalomyelitis should first be assessed for:",
+    "options": [
+      "Symmetrical reflexes.",
+      "Asymmetry in motor function or sensation.",
+      "Visual hallucinations.",
+      "Cardiac abnormalities."
+    ],
+    "correctAnswer": 1,
+    "rationale": "ADEM presents with motor/sensory asymmetry due to CNS demyelination."
+  },
+  {
+    "id": "277",
+    "recall": "MORO REFLEX DISAPPEARS 4 MONTHS",
+    "question": "The Moro (startle) reflex normally disappears by:",
+    "options": [
+      "1 month.",
+      "2 months.",
+      "4 months.",
+      "8 months."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Persistence beyond 4 months suggests neurological abnormality."
+  },
+  {
+    "id": "278",
+    "recall": "GRASP REFLEX 2 YEAR OLD ABNORMAL",
+    "question": "A 2-year-old still exhibiting grasp reflex indicates:",
+    "options": [
+      "Normal development.",
+      "Sign of giftedness.",
+      "Neurological abnormality requiring evaluation.",
+      "Trauma response."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Primitive reflexes should disappear by 6 months; persistence suggests delay."
+  },
+  {
+    "id": "279",
+    "recall": "ADHD PARENT ANXIOUS STOP TEACHING ADDRESS ANXIETY",
+    "question": "A parent becomes anxious during ADHD teaching. What should NP do?",
+    "options": [
+      "Continue teaching.",
+      "Stop teaching and address parent's anxiety.",
+      "Increase stimulant dose.",
+      "Call CPS."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Parent anxiety interferes with understanding; address it to improve engagement."
+  },
+  {
+    "id": "280",
+    "recall": "CHILD EXCESS CALORIES STAFF DIETICIAN MANAGER",
+    "question": "A child in residential care receives excess calories due to staff. NP should:",
+    "options": [
+      "Ignore it.",
+      "Report staff to HR.",
+      "Meet with dietician and discuss with manager.",
+      "Reduce child's meals alone."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Interdisciplinary correction ensures safe nutritional care."
+  },
+  {
+    "id": "281",
+    "recall": "T TEST COMPARE MEANS TWO GROUPS",
+    "question": "A T-test is used to:",
+    "options": [
+      "Compare means between two groups.",
+      "Compare three or more groups.",
+      "Measure correlation between variables.",
+      "Evaluate reliability of scales."
+    ],
+    "correctAnswer": 0,
+    "rationale": "T-test examines difference between two group means; ANOVA for ≥3 groups."
+  },
+  {
+    "id": "282",
+    "recall": "ANTIBIOTIC ANTIPSYCHOTIC INTERACTION DECREASE DOSE",
+    "question": "A patient stabilized on antipsychotics is given 14-day antibiotic. Best action?",
+    "options": [
+      "Increase antipsychotic.",
+      "Decrease antipsychotic dose.",
+      "Stop antibiotic.",
+      "Do nothing."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Some antibiotics inhibit antipsychotic metabolism."
+  },
+  {
+    "id": "283",
+    "recall": "WORKING PHASE THERAPY IDENTIFY GOALS",
+    "question": "A patient in working phase reports anxiety and insomnia. NP should:",
+    "options": [
+      "Terminate therapy.",
+      "Identify and refine treatment goals.",
+      "Restart orientation phase.",
+      "Refer out immediately."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Working phase focuses on goals, interventions, insight building."
+  },
+  {
+    "id": "284",
+    "recall": "IV DRUG USE COGNITIVE DECLINE HIV TEST",
+    "question": "A patient with long-term IV drug use shows cognitive decline. Appropriate test?",
+    "options": [
+      "CT head.",
+      "HIV test.",
+      "B12 level.",
+      "CBC."
+    ],
+    "correctAnswer": 1,
+    "rationale": "HIV-associated neurocognitive disorder common in long-term IV use."
+  },
+  {
+    "id": "285",
+    "recall": "ANTACIDS REDUCE ANTIPSYCHOTIC ABSORPTION 2 HOURS",
+    "question": "What teaching is appropriate for patients taking antacids and antipsychotics?",
+    "options": [
+      "Take together for better absorption.",
+      "Avoid antacids within 2 hours of antipsychotics.",
+      "Increase antipsychotic dose.",
+      "Stop antacids permanently."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Antacids reduce gastric absorption of antipsychotics."
+  },
+  {
+    "id": "286",
+    "recall": "75 YEAR OLD DISORIENTED HALLUCINATIONS UTI FIRST",
+    "question": "A 75-year-old is wandering, confused, hallucinating. What should NP do FIRST?",
+    "options": [
+      "Increase antipsychotic.",
+      "Order urine analysis.",
+      "Start SSRI.",
+      "Begin memory testing."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Delirium in elderly commonly caused by UTI; rule out medical causes first."
+  },
+  {
+    "id": "287",
+    "recall": "GRIEF IDEALIZATION DEFENSE MECHANISM",
+    "question": "A client grieving describes deceased husband as \"perfect and flawless,\" ignoring past conflicts. Defense mechanism?",
+    "options": [
+      "Projection.",
+      "Idealization.",
+      "Intellectualization.",
+      "Regression."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Idealization: attributing exaggerated positive qualities to manage emotional pain."
+  },
+  {
+    "id": "288",
+    "recall": "FOSTER CARE MINIMAL EMOTION RAD",
+    "question": "A young child in foster care shows minimal emotional expression and limited interest in food. Diagnosis?",
+    "options": [
+      "Autism spectrum disorder.",
+      "Reactive attachment disorder.",
+      "Separation anxiety.",
+      "PTSD."
+    ],
+    "correctAnswer": 1,
+    "rationale": "RAD arises from early neglect; leads to emotional withdrawal, difficulty bonding."
+  },
+  {
+    "id": "289",
+    "recall": "AUTISM MIRROR NEURONS IMPAIRED",
+    "question": "A child with autism shows decreased responsiveness to parents. This may relate to:",
+    "options": [
+      "Excess serotonin.",
+      "Impaired mirror neuron activity.",
+      "Low dopamine.",
+      "Increased oxytocin."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Research links autism with altered mirror neuron system."
+  },
+  {
+    "id": "290",
+    "recall": "OSTEOPOROSIS PREVENTION WEIGHT BEARING EXERCISE",
+    "question": "Which recommendation helps prevent osteoporosis?",
+    "options": [
+      "Avoid weight-bearing exercise.",
+      "Increase caffeine intake.",
+      "Weight-bearing exercise, no smoking.",
+      "Stop calcium intake."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Weight-bearing exercise strengthens bone; smoking/excess caffeine increase loss."
+  },
+  {
+    "id": "291",
+    "recall": "FRONTAL LOBE INJURY INAPPROPRIATE SOCIAL BEHAVIOR",
+    "question": "A patient with frontal lobe injury is MOST likely to show:",
+    "options": [
+      "Auditory hallucinations.",
+      "Inappropriate social behavior.",
+      "Vision loss.",
+      "Ataxia."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Frontal lobe lesions disrupt executive functioning, inhibition, social judgment."
+  },
+  {
+    "id": "292",
+    "recall": "MENTAL HEALTH BUSINESS PRIORITIZE QUALITY",
+    "question": "When starting mental-health business, PMHNP should prioritize:",
+    "options": [
+      "Quantity of services.",
+      "Quality of care delivery.",
+      "Minimal documentation.",
+      "Avoiding collaboration."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Quality drives trust, safety, sustainability."
+  },
+  {
+    "id": "293",
+    "recall": "INCAPACITATED NO FAMILY ETHICS COMMITTEE",
+    "question": "A patient is incapacitated with no family decision-maker. NP should:",
+    "options": [
+      "Make decisions independently.",
+      "Consult ethics committee.",
+      "Assign guardian without approval.",
+      "Begin treatment without consent."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Ethics committees guide complex capacity/surrogacy decisions."
+  },
+  {
+    "id": "294",
+    "recall": "CHILD BIPOLAR PSYCHOTHERAPY FIRST LINE",
+    "question": "What is FIRST-line treatment for child with bipolar depression?",
+    "options": [
+      "High-dose SSRI.",
+      "Mood stabilizer immediately.",
+      "Psychotherapy before medications.",
+      "Stimulants."
+    ],
+    "correctAnswer": 2,
+    "rationale": "For children, psychotherapy foundational; pharmacology added based on severity."
+  },
+  {
+    "id": "295",
+    "recall": "IMMIGRANT LANGUAGE BARRIER TRAINED INTERPRETER",
+    "question": "A newly immigrated patient does not understand NP. Best action?",
+    "options": [
+      "Speak louder.",
+      "Use family as interpreter.",
+      "Request trained medical interpreter.",
+      "Give written instructions only."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Certified interpreters prevent miscommunication, protect privacy."
+  },
+  {
+    "id": "296",
+    "recall": "ALZHEIMER EARLIEST SIGN MEMORY IMPAIRMENT",
+    "question": "The earliest sign of Alzheimer's disease is typically:",
+    "options": [
+      "Hallucinations.",
+      "Motor decline.",
+      "Memory impairment.",
+      "Aphasia."
+    ],
+    "correctAnswer": 2,
+    "rationale": "Short-term memory loss most consistent early feature."
+  },
+  {
+    "id": "297",
+    "recall": "MALPRACTICE CASE EHR DOCUMENTATION EXAMINED",
+    "question": "In malpractice case, what record will be examined closely?",
+    "options": [
+      "Verbal recollection.",
+      "EHR documentation.",
+      "Patient beliefs.",
+      "NP personal notes at home."
+    ],
+    "correctAnswer": 1,
+    "rationale": "EHR documentation is primary legal evidence of patient care."
+  },
+  {
+    "id": "298",
+    "recall": "DIABETIC NEUROPATHIC PAIN GABAPENTIN",
+    "question": "Which medication is appropriate for diabetic neuropathic pain?",
+    "options": [
+      "Prozac.",
+      "Neurontin (Gabapentin).",
+      "Haldol.",
+      "Benadryl."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Gabapentinoids first-line for neuropathic pain (FDA)."
+  },
+  {
+    "id": "299",
+    "recall": "STAFF READINESS FOR CHANGE WRITTEN SURVEYS",
+    "question": "How can hospital staff readiness for change be assessed?",
+    "options": [
+      "By assuming readiness.",
+      "Through written staff surveys.",
+      "Forcing change quickly.",
+      "Eliminating dissent."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Surveys measure readiness, barriers, attitudes."
+  },
+  {
+    "id": "300",
+    "recall": "NMS FROM RISPERDAL AVOID ZYPREXA",
+    "question": "A patient who developed NMS from Risperdal should avoid which antipsychotic?",
+    "options": [
+      "Abilify.",
+      "Zyprexa.",
+      "Clozapine.",
+      "Latuda."
+    ],
+    "correctAnswer": 1,
+    "rationale": "Zyprexa has higher NMS association; avoid similar agents."
+  }
+]

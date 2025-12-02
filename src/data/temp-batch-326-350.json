@@ -1,0 +1,327 @@
+[
+  {
+    "id": "326",
+    "recall": "SCHIZOPHRENIFORM SOCIAL SKILLS TRAINING INTERVENTION",
+    "question": "A patient with schizophreniform disorder is at risk of transitioning to schizophrenia. Best early intervention?",
+    "options": [
+      "Long-term hospitalization",
+      "Group social skills training",
+      "ECT",
+      "Stop all medications"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Social skills training reduces functional decline and supports long-term outcomes."
+  },
+  {
+    "id": "327",
+    "recall": "ACUTE STRESS DISORDER VS ADJUSTMENT DISORDER TRAUMA",
+    "question": "Which finding supports acute stress disorder rather than adjustment disorder?",
+    "options": [
+      "Symptoms appear after 4 months",
+      "Triggered by trauma with dissociation",
+      "Triggered by minor stressor",
+      "No functional impairment"
+    ],
+    "correctAnswer": 1,
+    "rationale": "ASD follows trauma and includes dissociation; adjustment disorder does not."
+  },
+  {
+    "id": "328",
+    "recall": "MEDICATION INDUCED PARKINSONISM DOPAMINE DEPLETION",
+    "question": "Medication-induced parkinsonism is caused by:",
+    "options": [
+      "Increased dopamine",
+      "Decreased dopamine in nigrostriatal pathway",
+      "Increased glutamate",
+      "Increased serotonin"
+    ],
+    "correctAnswer": 1,
+    "rationale": "EPS results from dopamine blockade in the movement pathway."
+  },
+  {
+    "id": "329",
+    "recall": "PCP FALSE POSITIVE EFFEXOR TOXICOLOGY",
+    "question": "A toxicology screen is positive for PCP. Which medication commonly causes this?",
+    "options": [
+      "Zoloft",
+      "Effexor",
+      "Lithium",
+      "Depakote"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Effexor and its metabolites frequently produce false positives for PCP."
+  },
+  {
+    "id": "330",
+    "recall": "19 YEAR OLD NATIVE AMERICAN SUICIDE CULTURAL BELIEF",
+    "question": "A 19-year-old Native American died by suicide. Which cultural factor may contribute?",
+    "options": [
+      "Suicide fully accepted as normal",
+      "Holistic worldview viewing death as part of natural balance",
+      "High serotonin levels",
+      "Prohibition on healing rituals"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Cultural beliefs around nature, balance, and historical trauma affect suicide rates."
+  },
+  {
+    "id": "331",
+    "recall": "ADOLESCENT GENDER IDENTITY CONFIDENTIALITY SAFETY",
+    "question": "A 13-year-old discloses gender identity concerns but fears parental reaction. Best NP response?",
+    "options": [
+      "Immediately inform parents",
+      "Validate feelings and maintain confidentiality unless safety is at risk",
+      "Recommend inpatient admission",
+      "Discourage discussion of gender"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Autonomy and safety guide care; confidentiality is maintained unless self-harm is present."
+  },
+  {
+    "id": "332",
+    "recall": "ENCOPRESIS ASSESS PARENT UNDERSTANDING FIRST",
+    "question": "A child presents with encopresis. FIRST action?",
+    "options": [
+      "Start laxatives immediately",
+      "Assess parental understanding and toileting routine",
+      "Order CT scan",
+      "Hospitalize child"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Behavioral patterns and parent knowledge must be assessed prior to intervention."
+  },
+  {
+    "id": "333",
+    "recall": "CORE PTSD SYMPTOMS INTRUSION FLASHBACKS",
+    "question": "Which symptom cluster is essential for diagnosing PTSD?",
+    "options": [
+      "Euphoria",
+      "Intrusion symptoms (e.g., flashbacks)",
+      "Obsessions",
+      "Pressured speech"
+    ],
+    "correctAnswer": 1,
+    "rationale": "PTSD requires intrusion, avoidance, negative mood/cognition, and arousal symptoms following trauma."
+  },
+  {
+    "id": "334",
+    "recall": "RESIDENTIAL TO IOP ALCOHOL SELF MEDICATE BARRIER",
+    "question": "Which factor would be a barrier to stepping down to a lower level of care?",
+    "options": [
+      "He will see a therapist twice weekly",
+      "Using alcohol to self-medicate depression",
+      "New treatment environment",
+      "Structured group meetings"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Using alcohol to manage depression indicates unstable coping skills and high relapse risk, making a lower level of care unsafe."
+  },
+  {
+    "id": "335",
+    "recall": "BORDERLINE PERSONALITY DISORDER DEPRESSION SSRI",
+    "question": "A client with borderline personality disorder presents with depressive symptoms. What medication is appropriate?",
+    "options": [
+      "MAOI",
+      "TCA",
+      "SSRI",
+      "SNRI"
+    ],
+    "correctAnswer": 2,
+    "rationale": "SSRIs are first-line for depression in BPD due to safety and tolerability."
+  },
+  {
+    "id": "336",
+    "recall": "CHRONIC PAIN AFRAID MEDICATION ACUPUNCTURE",
+    "question": "A patient with chronic pain refuses medications. What is an appropriate alternative?",
+    "options": [
+      "Force medication trial",
+      "Acupuncture discussion",
+      "Start opioids",
+      "Dismiss patient"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Non-pharmacologic pain modalities such as acupuncture help patients fearful of medication."
+  },
+  {
+    "id": "337",
+    "recall": "SCOPE VS STANDARDS STATE VS ANA",
+    "question": "Scope of practice for a PMHNP is defined by:",
+    "options": [
+      "The ANA",
+      "Federal law",
+      "The state",
+      "The workplace"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Each state determines NP scope; ANA defines standards of care."
+  },
+  {
+    "id": "338",
+    "recall": "SCHIZOPHRENIA SOCIALIZATION TERTIARY PREVENTION",
+    "question": "Encouraging socialization for a patient with schizophrenia is an example of:",
+    "options": [
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Crisis intervention"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Tertiary prevention reduces disability in established illness."
+  },
+  {
+    "id": "339",
+    "recall": "CHILD SCHOOLMATE DIED NORMALIZE GRIEF",
+    "question": "When educating children after the death of a peer, the PMHNP should:",
+    "options": [
+      "Avoid discussing grief",
+      "Tell them to stop crying",
+      "Normalize the grieving process",
+      "Focus only on academics"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Normalizing grief provides support and reduces anxiety."
+  },
+  {
+    "id": "340",
+    "recall": "70 YEAR OLD ANXIETY HIPPOCAMPUS",
+    "question": "Which brain structure is most associated with anxiety disorders?",
+    "options": [
+      "Frontal cortex",
+      "Hippocampus",
+      "Brainstem",
+      "Occipital lobe"
+    ],
+    "correctAnswer": 1,
+    "rationale": "The hippocampus regulates fear memory and plays a role in anxiety."
+  },
+  {
+    "id": "341",
+    "recall": "SCHIZOPHRENIA ANATOMY ENLARGED VENTRICLES",
+    "question": "Which structural brain change is associated with schizophrenia?",
+    "options": [
+      "Reduced ventricles",
+      "Enlarged ventricles",
+      "Enlarged cerebellum",
+      "Thickened cortex"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Enlarged ventricles are a well-established neuroanatomical finding in schizophrenia."
+  },
+  {
+    "id": "342",
+    "recall": "SCHIZOPHRENIA CONCRETE THINKING FLAT AFFECT",
+    "question": "Which finding aligns with schizophrenia?",
+    "options": [
+      "Abstract thinking and full affect",
+      "Concrete thinking and flat affect",
+      "Hyperverbal and euphoric",
+      "Euphoric with flight of ideas"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Schizophrenia commonly features concrete thinking and flat affect."
+  },
+  {
+    "id": "343",
+    "recall": "FAMILY CRISIS WORK CALMEST MEMBER",
+    "question": "In a family crisis, the PMHNP should first:",
+    "options": [
+      "Medicate everyone",
+      "Ignore family dynamics",
+      "Identify the calmest member to anchor intervention",
+      "Begin with the most distressed member"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Working with the family's stabilizing figure helps re-establish order."
+  },
+  {
+    "id": "344",
+    "recall": "NICOTINE GROUP WANTS QUIT OFFER 1 ON 1 THERAPY",
+    "question": "A client in nicotine cessation group wants to discontinue due to discomfort discussing issues. Best step?",
+    "options": [
+      "Terminate him",
+      "Start Wellbutrin immediately",
+      "Offer 1:1 interpersonal therapy",
+      "Tell him to continue regardless"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Some clients benefit from individualized support before group participation."
+  },
+  {
+    "id": "345",
+    "recall": "BEFORE DBT MINDFULNESS FIRST",
+    "question": "Before beginning DBT skill work, the FIRST step is:",
+    "options": [
+      "Assign homework",
+      "Begin mindfulness exercises",
+      "Start exposure therapy",
+      "Explore trauma"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Mindfulness is the foundation of DBT and precedes other modules."
+  },
+  {
+    "id": "346",
+    "recall": "12 YEAR OLD ICE WATER CONCRETE OPERATIONS PIAGET",
+    "question": "A 12-year-old explaining ice → water shows which Piaget stage?",
+    "options": [
+      "Preoperational",
+      "Concrete operations",
+      "Formal operations",
+      "Sensory-motor"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Understanding conservation and reversible processes is concrete operations."
+  },
+  {
+    "id": "347",
+    "recall": "12 YEAR OLD ABSTRACT THINKING FORMAL OPERATIONS",
+    "question": "A 12-year-old completes abstract school projects. Piaget stage?",
+    "options": [
+      "Preoperational",
+      "Concrete operations",
+      "Formal operations",
+      "Sensory-motor"
+    ],
+    "correctAnswer": 2,
+    "rationale": "Formal operations involves abstract, hypothetical reasoning."
+  },
+  {
+    "id": "348",
+    "recall": "22 MONTH OLD GRASP REFLEX ABNORMAL NEUROLOGY",
+    "question": "A 22-month-old grabs your finger with a primitive reflex. Best action?",
+    "options": [
+      "Reassure as normal",
+      "Neurology referral or x-ray",
+      "Teach milestones",
+      "Ignore"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Grasp reflex should fade by 5–6 months; persistence is abnormal."
+  },
+  {
+    "id": "349",
+    "recall": "7 YEAR OLD RULE FOLLOWING INDUSTRY VS INFERIORITY",
+    "question": "A 7-year-old distressed because peers \"don't follow rules.\" Erikson stage?",
+    "options": [
+      "Autonomy vs shame",
+      "Initiative vs guilt",
+      "Industry vs inferiority",
+      "Identity vs role confusion"
+    ],
+    "correctAnswer": 2,
+    "rationale": "This stage centers on rules, productivity, and competence."
+  },
+  {
+    "id": "350",
+    "recall": "LEWY BODY DEMENTIA VISUAL HALLUCINATIONS",
+    "question": "Which symptom suggests Lewy body dementia?",
+    "options": [
+      "Pure memory loss only",
+      "Visual hallucinations",
+      "No cognitive fluctuation",
+      "Elevated creatinine"
+    ],
+    "correctAnswer": 1,
+    "rationale": "Visual hallucinations are characteristic of LBD."
+  }
+]
